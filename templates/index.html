@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taxi Demand Prediction</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+            width: 100%;
+            max-width: 800px;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .header h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .header p {
+            color: #6b7280;
+            font-size: 1.1rem;
+        }
+
+        .form-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin-bottom: 30px;
+        }
+
+        .form-group label {
+            display: block;
+            font-weight: 600;
+            color: #374151;
+            margin-bottom: 8px;
+        }
+
+        .form-group input,
+        .form-group select {
+            width: 100%;
+            padding: 15px 20px;
+            border: 2px solid #e5e7eb;
+            border-radius: 12px;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            background: #ffffff;
+            color: #374151;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus {
+            border-color: #667eea;
+            box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+        }
+
+        .submit-btn {
+            width: 100%;
+            padding: 18px;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            font-size: 1.1rem;
+            font-weight: 600;
+            border: none;
+            border-radius: 12px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+        }
+
+        .submit-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(102, 126, 234, 0.3);
+        }
+
+        .result {
+            text-align: center;
+            margin-top: 30px;
+            padding: 25px;
+            background: linear-gradient(135deg, #10b981, #059669);
+            color: white;
+            border-radius: 15px;
+            font-size: 1.3rem;
+            font-weight: 600;
+            box-shadow: 0 10px 25px rgba(16, 185, 129, 0.2);
+        }
+
+        .taxi-icon {
+            font-size: 3rem;
+            color: #fbbf24;
+            margin-bottom: 15px;
+        }
+
+        .error-message {
+            text-align: center;
+            color: #dc2626;
+            background-color: #fee2e2;
+            border: 1px solid #fca5a5;
+            padding: 10px 15px;
+            border-radius: 10px;
+            font-weight: 600;
+            margin-top: 15px;
+            display: none;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="header">
+            <i class="fas fa-taxi taxi-icon"></i>
+            <h1>Taxi Demand Prediction</h1>
+            <p>Get accurate predictions for taxi demand based on various factors</p>
+        </div>
+
+        <form id="taxiForm" method="POST">
+            <div class="form-grid">
+                <div class="form-group">
+                    <label>Hour of Day (0–23)</label>
+                    <input type="number" id="hour_of_day" name="hour_of_day" min="0" max="23" placeholder="e.g., 14" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Day of Week</label>
+                    <select name="day_of_week" required>
+                        <option value="">Select day...</option>
+                        <option>Sunday</option>
+                        <option>Monday</option>
+                        <option>Tuesday</option>
+                        <option>Wednesday</option>
+                        <option>Thursday</option>
+                        <option>Friday</option>
+                        <option>Saturday</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Is Holiday?</label>
+                    <select name="is_holiday" required>
+                        <option value="">Select...</option>
+                        <option>No</option>
+                        <option>Yes</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Temperature (°C, 10–40)</label>
+                    <input type="number" id="temperature" name="temperature" step="0.1" min="10" max="40"
+                        placeholder="e.g., 25.5" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Rainfall (mm, 0–14.8)</label>
+                    <input type="number" id="rainfall" name="rainfall" step="0.1" min="0" max="14.8"
+                        placeholder="e.g., 2.5" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Weather Condition</label>
+                    <select name="weather_condition" required>
+                        <option value="">Select weather...</option>
+                        <option>Clear</option>
+                        <option>Cloudy</option>
+                        <option>Drizzle</option>
+                        <option>Foggy</option>
+                        <option>Rainy</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Special Event</label>
+                    <select name="special_event" required>
+                        <option value="">Select event...</option>
+                        <option>No</option>
+                        <option>Religious Event</option>
+                        <option>New Year Parade</option>
+                        <option>Concert</option>
+                        <option>Public Festival</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Location</label>
+                    <select name="location" required>
+                        <option value="">Select location...</option>
+                        <option>Jawalakhel</option>
+                        <option>Koteshwor</option>
+                        <option>Bhaktapur</option>
+                        <option>Baneshwor</option>
+                        <option>New Road</option>
+                        <option>Kalanki</option>
+                        <option>Thamel</option>
+                        <option>Pulchowk</option>
+                        <option>Pashupatinath</option>
+                        <option>Durbar Marg</option>
+                    </select>
+                </div>
+            </div>
+
+            <button type="submit" class="submit-btn"><i class="fas fa-chart-line"></i> Predict Taxi Demand</button>
+        </form>
+
+        <div id="errorMessage" class="error-message"></div>
+
+        {% if prediction %}
+        <div class="result">
+            <i class="fas fa-taxi"></i>
+            Predicted Taxi Demand: {{ prediction | round(0) | int }} vehicles
+        </div>
+        {% endif %}
+    </div>
+
+    <script>
+        document.getElementById("taxiForm").addEventListener("submit", function (e) {
+            const hour = parseFloat(document.getElementById("hour_of_day").value);
+            const temp = parseFloat(document.getElementById("temperature").value);
+            const rain = parseFloat(document.getElementById("rainfall").value);
+            const errorDiv = document.getElementById("errorMessage");
+
+            let errorText = "";
+
+            if (hour < 0 || hour > 23) {
+                errorText += "Hour must be between 0 and 23.<br>";
+            }
+            if (temp < 10 || temp > 40) {
+                errorText += "Temperature must be between 10°C and 40°C.<br>";
+            }
+            if (rain < 0 || rain > 14.8) {
+                errorText += "Rainfall must be between 0 mm and 14.8 mm.<br>";
+            }
+
+            if (errorText) {
+                e.preventDefault();
+                errorDiv.innerHTML = errorText;
+                errorDiv.style.display = "block";
+            } else {
+                errorDiv.style.display = "none";
+            }
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Taxi Demand Prediction</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f2f5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+        .container {
+            background-color: #fff;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+            width: 700px;
+        }
+        h2 {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+        form {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px 30px;
+        }
+        label {
+            flex: 1 0 150px;
+            font-weight: bold;
+            margin-top: 8px;
+        }
+        input, select {
+            flex: 2 0 200px;
+            padding: 6px 8px;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+        }
+        .submit-btn {
+            width: 100%;
+            padding: 10px;
+            margin-top: 20px;
+            background-color: #007BFF;
+            color: white;
+            font-size: 16px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+        .submit-btn:hover {
+            background-color: #0056b3;
+        }
+        .result {
+            text-align: center;
+            margin-top: 20px;
+            font-size: 18px;
+            font-weight: bold;
+            color: #28a745;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Taxi Demand Prediction</h2>
+        <form method="POST">
+            <label>Hour of Day:</label>
+            <input type="number" name="hour_of_day" min="0" max="23" required>
+
+            <label>Day of Week:</label>
+            <select name="day_of_week" required>
+                <option>Sunday</option>
+                <option>Monday</option>
+                <option>Tuesday</option>
+                <option>Wednesday</option>
+                <option>Thursday</option>
+                <option>Friday</option>
+                <option>Saturday</option>
+            </select>
+
+            <label>Is Holiday?</label>
+            <select name="is_holiday" required>
+                <option>No</option>
+                <option>Yes</option>
+            </select>
+
+            <label>Temperature (°C):</label>
+            <input type="number" name="temperature" step="0.1" required>
+
+            <label>Rainfall (mm):</label>
+            <input type="number" name="rainfall" step="0.1" required>
+
+            <label>Weather Condition:</label>
+            <select name="weather_condition" required>
+                <option>Clear</option>
+                <option>Cloudy</option>
+                <option>Drizzle</option>
+                <option>Foggy</option>
+                <option>Rainy</option>
+            </select>
+
+            <label>Special Event:</label>
+            <select name="special_event" required>
+                <option>No</option>
+                <option>Religious Event</option>
+                <option>New Year Parade</option>
+                <option>Concert</option>
+                <option>Public Festival</option>
+            </select>
+
+            <label>Location:</label>
+            <select name="location" required>
+                <option>Jawalakhel</option>
+                <option>Koteshwor</option>
+                <option>Bhaktapur</option>
+                <option>Baneshwor</option>
+                <option>New Road</option>
+                <option>Kalanki</option>
+                <option>Thamel</option>
+                <option>Pulchowk</option>
+                <option>Pashupatinath</option>
+                <option>Durbar Marg</option>
+            </select>
+
+            <input type="submit" value="Predict Taxi Demand" class="submit-btn">
+        </form>
+
+        {% if prediction %}
+        <div class="result">
+            Predicted Taxi Demand: {{ prediction | round(0) }}
+        </div>
+        {% endif %}
+    </div>
+</body>
+</html>

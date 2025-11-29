@@ -1,0 +1,3001 @@
+hour_of_day,day_of_week,is_holiday,temperature,rainfall,humidity,weather_condition,special_event,location,taxi_demand
+15,3,1,20.6,1.5,76.0,Cloudy,None,Jawalakhel,133
+17,2,1,20.2,0.1,83.0,Cloudy,None,Bhaktapur,184
+16,3,0,,0.6,41.0,Drizzle,None,Bhaktapur,141
+21,3,0,20.6,0.7,66.0,Cloudy,None,Pashupatinath,92
+16,2,0,16.5,0.2,70.0,Foggy,Religious Event,New Road,223
+3,2,1,20.5,0.3,79.0,Cloudy,None,Pulchowk,83
+16,6,0,13.0,0.4,69.0,Foggy,None,Jawalakhel,161
+19,1,0,23.4,0.0,87.0,Clear,None,Jawalakhel,147
+0,4,1,31.5,3.3,55.0,Rainy,None,New Road,199
+9,1,0,21.6,0.1,64.0,Foggy,New Year Parade,Pashupatinath,190
+2,6,0,15.5,1.2,52.0,Cloudy,Concert,Pulchowk,146
+16,6,1,22.8,0.4,49.0,Foggy,Concert,Pulchowk,266
+12,5,1,31.6,3.0,86.0,Drizzle,None,Durbar Marg,228
+2,2,0,28.8,0.0,,Foggy,None,Baneshwor,113
+22,5,0,15.7,0.2,59.0,Clear,Religious Event,Baneshwor,216
+16,1,1,23.0,0.7,67.0,Drizzle,None,Koteshwor,191
+18,3,0,20.0,3.2,43.0,Drizzle,None,Baneshwor,233
+21,3,1,28.2,3.0,43.0,Drizzle,None,Thamel,218
+21,5,0,15.4,0.1,83.0,Cloudy,New Year Parade,Durbar Marg,187
+6,1,1,16.0,0.2,56.0,Cloudy,None,Pashupatinath,171
+7,6,0,28.2,2.0,84.0,Drizzle,None,Jawalakhel,199
+0,0,0,25.7,0.7,68.0,Cloudy,None,Durbar Marg,93
+12,0,0,28.8,1.4,66.0,Drizzle,Religious Event,Pashupatinath,199
+9,3,1,16.6,0.0,71.0,Clear,None,Thamel,189
+18,5,0,26.3,0.4,85.0,Clear,None,Pashupatinath,166
+16,6,0,21.3,0.1,,Foggy,None,Bhaktapur,137
+2,4,0,19.3,0.1,86.0,Cloudy,None,Koteshwor,92
+7,4,0,23.1,0.8,49.0,Cloudy,Religious Event,Pulchowk,227
+6,5,1,28.4,0.4,80.0,Cloudy,None,Pulchowk,170
+14,2,0,11.7,0.1,61.0,Cloudy,None,Koteshwor,130
+3,0,0,36.4,1.0,40.0,Drizzle,New Year Parade,Durbar Marg,140
+11,2,0,21.1,0.3,56.0,Foggy,New Year Parade,Jawalakhel,180
+9,5,0,29.1,,65.0,Cloudy,None,Baneshwor,150
+23,4,0,39.4,1.6,52.0,Cloudy,None,New Road,171
+6,5,1,25.0,0.7,54.0,Cloudy,New Year Parade,Baneshwor,256
+20,3,1,17.5,0.0,53.0,Clear,None,Bhaktapur,153
+20,2,0,30.7,0.5,47.0,Foggy,New Year Parade,Baneshwor,225
+2,5,0,13.6,0.6,78.0,Cloudy,None,Bhaktapur,84
+13,1,0,24.8,0.7,58.0,Cloudy,New Year Parade,New Road,211
+6,5,0,18.0,0.0,81.0,Cloudy,Public Festival,Koteshwor,245
+23,1,0,19.8,0.1,42.0,Clear,New Year Parade,Bhaktapur,190
+23,2,1,15.2,0.4,51.0,Cloudy,,Baneshwor,163
+12,6,0,27.0,0.4,74.0,Clear,None,Pashupatinath,134
+11,2,0,17.1,0.2,45.0,Clear,Public Festival,New Road,192
+8,6,0,38.5,1.0,52.0,Cloudy,None,Kalanki,185
+21,6,1,18.3,0.4,52.0,Clear,Religious Event,Bhaktapur,222
+18,2,0,11.4,1.1,85.0,Cloudy,None,New Road,178
+13,4,0,22.9,2.6,84.0,Rainy,None,Kalanki,177
+0,4,0,37.7,0.8,72.0,Cloudy,None,New Road,98
+19,2,0,20.2,0.1,73.0,Foggy,None,Kalanki,177
+10,3,1,15.1,0.1,67.0,Clear,None,Kalanki,150
+21,5,0,24.5,0.6,51.0,Cloudy,None,Thamel,169
+9,2,0,,2.7,72.0,Drizzle,None,Pashupatinath,176
+21,1,1,23.5,0.0,58.0,Foggy,None,Jawalakhel,159
+21,5,1,14.0,0.1,88.0,Clear,Concert,Durbar Marg,258
+4,0,0,24.5,0.8,65.0,Cloudy,None,Baneshwor,81
+14,3,0,26.1,1.4,49.0,Cloudy,None,Bhaktapur,105
+20,5,0,10.4,0.5,48.0,Cloudy,None,Jawalakhel,159
+14,0,0,24.1,1.5,85.0,Cloudy,None,Pashupatinath,118
+21,4,1,,6.6,82.0,Drizzle,Public Festival,Bhaktapur,256
+23,6,1,22.1,1.0,82.0,Cloudy,Religious Event,Jawalakhel,196
+15,5,0,31.1,1.4,74.0,Cloudy,None,Pulchowk,132
+7,2,1,31.4,0.1,70.0,Foggy,None,Bhaktapur,210
+7,3,0,26.1,0.6,75.0,Drizzle,None,New Road,205
+17,3,1,15.4,0.2,80.0,Clear,Public Festival,Koteshwor,269
+22,0,1,30.8,1.4,65.0,Drizzle,Religious Event,Kalanki,238
+13,4,0,29.2,2.1,75.0,Rainy,None,Pashupatinath,163
+0,3,1,22.7,0.9,44.0,Drizzle,Concert,Koteshwor,202
+17,0,1,18.7,0.0,63.0,Clear,None,Bhaktapur,158
+14,1,0,31.8,0.0,41.0,Cloudy,None,Pashupatinath,105
+10,2,1,,0.2,46.0,Cloudy,None,Baneshwor,173
+15,0,0,24.3,0.5,44.0,Clear,New Year Parade,Thamel,196
+7,1,0,15.8,0.4,67.0,Clear,None,Baneshwor,195
+18,1,1,39.5,0.4,56.0,Cloudy,None,Koteshwor,212
+23,5,0,26.9,0.2,61.0,Cloudy,None,Thamel,138
+9,4,1,20.4,0.3,52.0,Foggy,None,Koteshwor,214
+22,6,0,18.2,0.6,73.0,Cloudy,New Year Parade,Koteshwor,205
+1,2,1,32.2,0.3,52.0,Clear,None,New Road,154
+0,6,1,23.0,2.8,40.0,Rainy,None,New Road,201
+20,6,1,,0.3,63.0,Cloudy,None,Jawalakhel,203
+20,2,1,20.4,1.1,59.0,Cloudy,Religious Event,New Road,288
+7,6,0,20.9,0.2,71.0,Cloudy,None,Pashupatinath,189
+18,4,1,30.1,1.0,72.0,Drizzle,None,New Road,231
+5,3,0,31.7,1.4,68.0,Cloudy,None,Koteshwor,105
+22,2,0,20.8,0.5,62.0,Clear,None,Kalanki,115
+15,4,0,23.4,6.5,85.0,Drizzle,None,Thamel,186
+2,2,0,20.7,0.1,45.0,Foggy,None,Koteshwor,92
+11,3,1,22.5,3.7,41.0,Drizzle,None,Pashupatinath,188
+8,2,1,27.2,0.2,45.0,Clear,Religious Event,Baneshwor,279
+23,4,0,28.2,0.7,80.0,Drizzle,Religious Event,Koteshwor,226
+16,4,1,14.2,0.1,77.0,Clear,None,New Road,163
+5,2,0,26.6,0.2,86.0,Cloudy,None,Thamel,76
+17,2,0,30.0,1.1,77.0,Drizzle,Religious Event,Pashupatinath,248
+15,3,1,28.5,0.4,81.0,Clear,None,Pashupatinath,138
+3,6,0,22.5,4.5,59.0,Drizzle,None,Thamel,165
+4,1,1,24.3,1.5,68.0,Drizzle,None,Kalanki,130
+19,4,0,26.8,1.2,54.0,Cloudy,Religious Event,Koteshwor,268
+13,2,0,21.3,0.8,79.0,Drizzle,None,Pulchowk,107
+21,0,0,16.4,0.3,42.0,Clear,None,Bhaktapur,73
+0,3,1,30.4,0.9,45.0,Cloudy,None,Pulchowk,121
+22,2,1,12.1,0.7,70.0,Drizzle,Concert,Kalanki,208
+3,4,0,27.3,0.6,44.0,Cloudy,New Year Parade,Thamel,158
+5,6,1,21.7,2.2,58.0,Drizzle,None,Pulchowk,177
+22,3,1,31.3,8.5,77.0,Drizzle,None,Thamel,207
+13,5,1,27.5,0.0,78.0,Clear,None,Koteshwor,144
+18,0,1,23.6,0.1,64.0,Clear,None,Pashupatinath,208
+8,1,1,18.2,1.3,42.0,Drizzle,None,Kalanki,244
+10,2,0,23.8,1.6,58.0,Cloudy,None,Pashupatinath,131
+9,5,1,14.3,1.0,51.0,Cloudy,None,Pulchowk,176
+10,0,1,24.9,0.0,67.0,Foggy,Public Festival,Kalanki,219
+1,1,1,31.6,1.5,71.0,Cloudy,Concert,Pulchowk,168
+17,1,1,26.8,1.8,85.0,Cloudy,None,Koteshwor,247
+7,5,0,20.9,0.2,87.0,Foggy,None,Kalanki,183
+2,1,0,26.7,0.6,49.0,Drizzle,None,Bhaktapur,104
+15,5,1,29.3,0.2,69.0,Cloudy,Public Festival,Durbar Marg,211
+14,4,0,29.4,2.3,48.0,Rainy,Concert,Baneshwor,245
+8,6,1,38.2,0.9,87.0,Cloudy,Religious Event,Pulchowk,271
+18,4,1,21.3,1.3,83.0,Cloudy,None,New Road,252
+10,4,1,18.6,0.1,58.0,Cloudy,Concert,Koteshwor,214
+12,1,1,15.7,1.8,82.0,Cloudy,Public Festival,Kalanki,193
+21,6,0,29.7,,60.0,Drizzle,None,Koteshwor,183
+10,6,0,30.1,3.4,89.0,Rainy,None,Pashupatinath,189
+0,5,0,32.0,1.6,78.0,Drizzle,None,Pulchowk,125
+10,4,1,11.9,1.5,70.0,Cloudy,Public Festival,New Road,216
+20,5,1,13.4,0.6,70.0,Drizzle,None,Pulchowk,187
+7,5,0,27.4,1.5,78.0,Drizzle,New Year Parade,Pashupatinath,270
+5,5,1,17.8,1.0,67.0,Drizzle,None,Thamel,185
+9,2,1,23.6,,41.0,Clear,None,Kalanki,162
+18,5,0,26.3,0.5,75.0,Clear,None,Kalanki,168
+19,5,0,18.2,0.9,69.0,Drizzle,None,Pulchowk,189
+14,2,0,23.5,1.2,85.0,Cloudy,Concert,Baneshwor,203
+14,2,1,29.0,1.0,71.0,Cloudy,None,Pulchowk,349
+15,0,0,30.1,6.0,47.0,Drizzle,None,Pulchowk,154
+0,6,1,25.2,0.3,89.0,Clear,None,Thamel,161
+19,5,1,29.9,0.2,71.0,Clear,None,New Road,233
+7,5,0,22.6,0.1,47.0,Foggy,Concert,Baneshwor,263
+20,5,0,22.8,0.5,49.0,Cloudy,None,New Road,186
+23,1,0,29.5,0.6,48.0,Cloudy,Concert,Durbar Marg,185
+4,6,1,23.8,0.0,48.0,Clear,None,Pashupatinath,107
+9,5,1,11.3,0.1,63.0,Cloudy,Concert,Durbar Marg,256
+21,5,1,24.1,0.2,65.0,Clear,New Year Parade,Pulchowk,213
+17,0,1,36.0,0.5,44.0,Foggy,Religious Event,Koteshwor,275
+12,6,1,23.1,1.3,43.0,Drizzle,None,Koteshwor,227
+17,2,0,21.2,,50.0,Foggy,Religious Event,Kalanki,215
+3,1,0,15.6,0.3,70.0,Cloudy,New Year Parade,Baneshwor,135
+7,4,0,28.5,0.1,52.0,Cloudy,None,Jawalakhel,117
+13,4,0,28.0,4.5,65.0,Rainy,Public Festival,Pulchowk,215
+1,5,1,21.7,0.4,52.0,Cloudy,None,Durbar Marg,146
+11,0,1,25.4,0.2,41.0,Clear,None,Durbar Marg,149
+3,6,1,14.9,0.1,84.0,Foggy,None,Koteshwor,140
+0,0,1,23.9,0.6,79.0,Drizzle,None,Baneshwor,186
+17,1,0,23.1,0.4,77.0,Cloudy,New Year Parade,Pulchowk,209
+4,1,1,21.5,0.1,54.0,Clear,New Year Parade,Bhaktapur,180
+0,2,0,31.4,0.2,89.0,Clear,None,Thamel,80
+4,5,1,19.1,0.1,45.0,Foggy,,Pashupatinath,123
+11,4,0,20.2,0.4,54.0,Foggy,None,Koteshwor,125
+1,5,1,20.4,4.5,44.0,Rainy,None,Pashupatinath,147
+12,3,0,31.8,0.2,59.0,Foggy,New Year Parade,Baneshwor,205
+10,4,0,24.5,,80.0,Drizzle,None,Koteshwor,134
+17,5,1,27.4,5.3,67.0,Drizzle,None,Koteshwor,267
+13,0,0,23.6,0.2,78.0,Cloudy,None,Durbar Marg,121
+13,2,1,24.0,1.4,52.0,Cloudy,Religious Event,Kalanki,194
+10,5,1,22.3,0.5,54.0,Clear,Public Festival,Baneshwor,217
+2,6,0,17.2,0.4,42.0,Cloudy,,New Road,119
+4,4,0,26.7,0.1,43.0,Foggy,None,New Road,100
+21,6,1,20.2,0.7,69.0,Cloudy,None,New Road,191
+3,4,0,22.1,0.3,57.0,Foggy,None,Baneshwor,102
+11,6,1,12.7,0.0,77.0,Cloudy,None,Kalanki,151
+17,6,0,31.5,0.9,46.0,Drizzle,None,Pulchowk,186
+10,2,0,17.5,0.1,80.0,Clear,None,Kalanki,113
+2,1,0,20.0,0.4,57.0,Foggy,None,Kalanki,75
+13,3,1,27.2,0.3,58.0,Cloudy,None,New Road,174
+18,4,0,16.9,0.2,77.0,Clear,None,Koteshwor,151
+1,5,0,38.0,0.2,67.0,Cloudy,Public Festival,Koteshwor,165
+14,3,1,28.6,0.5,45.0,Foggy,None,Kalanki,147
+3,2,1,26.7,0.1,79.0,Clear,None,Koteshwor,128
+1,0,0,32.4,0.4,84.0,Clear,Religious Event,Pulchowk,122
+10,0,0,22.4,,77.0,Cloudy,None,Kalanki,106
+17,5,0,20.7,0.4,78.0,Clear,None,Thamel,199
+13,0,1,22.3,0.1,82.0,Cloudy,,Koteshwor,162
+12,5,1,22.5,0.3,79.0,Clear,None,New Road,178
+5,6,1,34.4,0.6,72.0,Drizzle,None,Baneshwor,151
+7,3,1,20.4,0.4,52.0,Cloudy,Religious Event,Durbar Marg,254
+10,6,0,23.6,0.4,60.0,Foggy,None,Jawalakhel,127
+16,1,1,29.2,1.5,47.0,Drizzle,None,Bhaktapur,202
+8,1,0,24.2,0.0,83.0,Foggy,None,Pashupatinath,204
+14,6,1,38.6,0.4,74.0,Foggy,None,Pashupatinath,168
+2,3,1,23.1,0.4,70.0,Cloudy,None,New Road,131
+16,0,1,,2.7,86.0,Drizzle,,New Road,228
+9,0,0,19.6,8.4,81.0,Drizzle,None,Thamel,221
+14,6,0,22.5,1.3,83.0,Cloudy,None,Thamel,208
+14,0,1,16.0,0.0,56.0,Foggy,None,Thamel,182
+7,5,1,29.2,0.0,56.0,Foggy,None,Bhaktapur,227
+11,2,1,,0.9,57.0,,New Year Parade,New Road,185
+2,2,0,28.3,,51.0,Cloudy,None,Koteshwor,88
+4,2,0,17.6,0.3,60.0,Cloudy,None,Kalanki,62
+4,4,0,38.3,0.2,69.0,Foggy,None,New Road,94
+4,5,0,31.5,0.3,60.0,Foggy,None,New Road,137
+9,1,0,21.7,2.9,65.0,Drizzle,None,Bhaktapur,159
+4,0,1,21.2,0.1,84.0,Foggy,New Year Parade,New Road,202
+19,1,1,18.1,0.1,41.0,Clear,None,Koteshwor,243
+5,5,1,11.0,0.7,62.0,Cloudy,None,Durbar Marg,128
+14,4,1,25.3,1.2,60.0,Drizzle,None,Pulchowk,157
+15,6,0,23.6,1.0,87.0,Cloudy,None,Pulchowk,123
+12,4,1,20.6,0.2,72.0,Clear,Concert,Pulchowk,189
+1,5,1,23.1,0.6,72.0,Drizzle,New Year Parade,Pulchowk,198
+2,6,0,20.5,0.1,51.0,Cloudy,Concert,Kalanki,146
+2,1,1,23.6,0.5,51.0,Clear,None,Kalanki,98
+16,2,0,19.4,0.6,76.0,Drizzle,None,Thamel,183
+10,0,1,21.0,0.6,50.0,Drizzle,None,Pashupatinath,158
+22,6,0,22.1,4.5,40.0,Drizzle,None,Baneshwor,169
+0,2,0,28.4,0.9,57.0,Cloudy,None,Pulchowk,91
+7,2,0,,0.2,69.0,Clear,None,Koteshwor,186
+14,0,0,23.7,1.6,61.0,,None,Koteshwor,143
+7,5,0,25.9,1.5,78.0,Cloudy,None,New Road,234
+7,4,1,27.0,0.3,41.0,Foggy,Religious Event,Baneshwor,274
+16,4,0,21.8,1.6,71.0,Cloudy,None,Kalanki,135
+11,2,0,36.7,2.1,66.0,Rainy,None,Baneshwor,173
+18,5,1,17.6,0.2,40.0,Clear,None,New Road,210
+20,1,1,25.8,2.1,81.0,Rainy,New Year Parade,Pashupatinath,283
+1,2,0,13.1,0.0,46.0,Clear,Religious Event,Pulchowk,154
+16,3,1,33.3,0.1,85.0,Clear,Concert,Pulchowk,243
+11,6,0,28.4,0.2,65.0,Cloudy,None,New Road,144
+13,3,1,26.4,0.6,59.0,Cloudy,Public Festival,Pashupatinath,192
+11,6,1,14.3,0.2,75.0,,None,Kalanki,173
+19,6,0,29.5,0.5,86.0,Cloudy,None,New Road,173
+21,2,1,28.3,0.5,41.0,Foggy,Concert,Pashupatinath,214
+11,3,0,21.0,0.3,69.0,Foggy,Religious Event,Thamel,182
+2,5,1,26.7,0.7,45.0,Drizzle,Concert,Koteshwor,222
+21,6,1,17.4,0.6,61.0,Drizzle,None,New Road,372
+1,4,0,21.4,3.4,,Drizzle,None,Baneshwor,123
+18,1,1,26.3,0.9,44.0,Cloudy,None,Durbar Marg,223
+3,0,0,30.8,0.3,87.0,Foggy,None,Jawalakhel,60
+3,2,1,25.6,4.1,76.0,Rainy,Religious Event,Pashupatinath,221
+6,0,0,22.1,0.5,74.0,Cloudy,None,Pashupatinath,118
+2,6,1,29.8,0.1,89.0,Foggy,None,Jawalakhel,139
+9,2,0,29.2,0.0,75.0,Cloudy,None,Baneshwor,157
+6,6,0,15.5,0.6,54.0,Cloudy,None,Jawalakhel,147
+18,2,1,28.9,1.8,87.0,Drizzle,None,Kalanki,241
+22,5,1,29.8,0.8,81.0,Cloudy,New Year Parade,Bhaktapur,208
+10,5,0,18.5,1.8,51.0,Cloudy,Religious Event,Bhaktapur,184
+17,5,0,25.9,0.0,55.0,Cloudy,None,Thamel,219
+3,4,0,30.8,0.8,55.0,Drizzle,None,Durbar Marg,133
+11,4,1,19.2,0.1,41.0,Cloudy,None,Jawalakhel,134
+8,1,1,23.1,0.0,83.0,Foggy,None,Koteshwor,225
+18,1,0,36.0,3.1,57.0,Rainy,New Year Parade,Baneshwor,300
+1,5,1,26.5,0.3,63.0,Foggy,None,Thamel,173
+15,5,1,39.7,0.7,60.0,Cloudy,None,Kalanki,154
+9,3,0,16.3,0.7,51.0,Drizzle,None,Pashupatinath,145
+14,1,1,19.3,0.2,51.0,Cloudy,Religious Event,New Road,207
+12,1,1,10.6,0.0,89.0,Cloudy,None,Baneshwor,120
+8,3,0,25.2,0.1,87.0,Clear,None,Kalanki,136
+19,3,0,26.8,0.0,60.0,Cloudy,Religious Event,Durbar Marg,274
+5,3,1,20.3,9.5,51.0,Drizzle,None,Baneshwor,160
+12,4,1,29.1,0.5,70.0,Clear,None,Thamel,141
+1,2,1,20.5,0.5,49.0,Cloudy,None,Baneshwor,116
+13,1,1,35.6,0.2,42.0,Cloudy,None,Kalanki,124
+1,4,0,35.2,0.6,47.0,Cloudy,None,Jawalakhel,50
+14,6,1,22.2,0.1,51.0,Clear,Public Festival,New Road,280
+10,4,1,23.7,0.0,83.0,Clear,None,Kalanki,149
+16,0,0,14.0,0.1,84.0,Clear,Public Festival,Jawalakhel,198
+14,1,0,31.0,0.0,60.0,Foggy,None,Kalanki,131
+19,5,1,27.5,0.2,76.0,Foggy,Public Festival,Koteshwor,282
+9,3,0,24.4,0.6,43.0,Cloudy,Public Festival,Koteshwor,204
+9,6,0,29.9,1.4,64.0,Cloudy,Concert,Thamel,273
+18,3,0,22.9,2.3,68.0,Rainy,Concert,Thamel,305
+18,5,0,19.0,1.1,79.0,Drizzle,None,Kalanki,228
+4,3,0,30.1,2.5,81.0,Drizzle,New Year Parade,Bhaktapur,176
+16,1,1,27.8,2.3,70.0,Drizzle,None,Bhaktapur,190
+14,4,1,37.6,1.0,41.0,Cloudy,None,Durbar Marg,167
+7,2,1,27.4,0.1,56.0,Cloudy,Concert,Pashupatinath,229
+10,3,1,36.4,0.9,65.0,Cloudy,None,Jawalakhel,350
+11,6,0,20.1,0.2,70.0,,None,Baneshwor,145
+11,3,1,21.6,2.0,66.0,Drizzle,None,Jawalakhel,176
+8,4,1,26.7,0.1,78.0,Clear,None,Koteshwor,213
+7,1,0,20.1,0.5,86.0,Foggy,None,Baneshwor,185
+13,2,1,11.5,1.4,74.0,Drizzle,None,Jawalakhel,172
+5,3,1,27.9,0.1,69.0,Foggy,None,Pulchowk,103
+10,2,0,15.2,0.5,,Foggy,None,Jawalakhel,120
+23,5,0,15.4,0.0,56.0,Cloudy,Concert,Thamel,202
+12,6,1,22.3,0.7,74.0,Cloudy,New Year Parade,Pulchowk,184
+18,4,0,39.9,0.3,62.0,Cloudy,None,Jawalakhel,143
+16,3,0,20.3,3.2,74.0,Drizzle,None,Baneshwor,216
+10,1,1,25.5,1.5,47.0,Drizzle,None,New Road,224
+9,4,0,21.5,1.4,60.0,Cloudy,Religious Event,Baneshwor,206
+12,5,0,19.1,2.1,60.0,Rainy,None,Durbar Marg,234
+0,2,1,28.4,0.1,50.0,Cloudy,Religious Event,Pulchowk,156
+18,5,0,27.4,1.0,63.0,Cloudy,New Year Parade,Baneshwor,246
+14,2,0,31.6,0.4,83.0,Foggy,None,Pulchowk,125
+22,0,1,36.9,0.7,71.0,Drizzle,None,Bhaktapur,165
+15,1,1,22.6,0.0,86.0,Cloudy,Public Festival,Jawalakhel,208
+21,6,0,22.2,0.1,46.0,Foggy,New Year Parade,Jawalakhel,202
+14,4,1,20.3,0.3,50.0,Foggy,None,Jawalakhel,16
+18,4,0,23.7,0.2,79.0,Cloudy,Public Festival,Baneshwor,229
+21,1,1,14.7,0.3,40.0,Foggy,None,Thamel,172
+14,1,1,24.7,1.8,54.0,Drizzle,None,Pulchowk,164
+23,0,1,33.9,1.0,78.0,Drizzle,New Year Parade,Thamel,244
+13,2,0,11.6,0.1,89.0,Clear,Public Festival,Thamel,186
+9,3,0,17.1,0.3,70.0,Foggy,Public Festival,New Road,237
+12,3,1,18.1,0.8,65.0,Drizzle,Concert,New Road,271
+3,1,1,16.3,0.2,41.0,Foggy,New Year Parade,Thamel,197
+9,3,1,19.9,1.7,74.0,Drizzle,None,New Road,219
+4,2,0,22.0,0.1,48.0,Clear,Public Festival,Koteshwor,154
+0,1,0,20.6,0.0,86.0,Clear,None,Pashupatinath,58
+19,5,0,15.8,0.4,75.0,Foggy,None,Pashupatinath,190
+7,4,0,22.0,0.2,80.0,Clear,None,Pulchowk,165
+7,6,1,21.6,1.1,67.0,Drizzle,None,Bhaktapur,242
+21,4,0,27.0,1.5,76.0,Cloudy,None,Jawalakhel,139
+18,5,0,19.1,0.1,52.0,Foggy,None,New Road,199
+20,5,1,35.8,0.5,64.0,Foggy,None,Bhaktapur,182
+9,3,0,25.8,2.5,51.0,Rainy,Religious Event,Bhaktapur,228
+14,0,1,27.5,0.1,41.0,Foggy,None,Kalanki,153
+7,2,0,25.2,0.3,83.0,Foggy,None,Pashupatinath,178
+11,0,0,16.4,0.2,58.0,Cloudy,None,Koteshwor,133
+19,0,0,29.8,0.0,83.0,Foggy,Concert,Pashupatinath,201
+6,6,1,34.5,0.3,83.0,Clear,None,Durbar Marg,240
+23,0,1,28.5,0.3,53.0,Foggy,None,Durbar Marg,187
+12,1,1,24.2,0.5,71.0,Cloudy,None,New Road,162
+9,2,1,28.3,0.3,75.0,Cloudy,None,Pashupatinath,159
+10,1,1,29.8,0.1,83.0,Cloudy,None,Durbar Marg,155
+23,1,0,28.9,0.4,57.0,Foggy,Public Festival,Pulchowk,157
+4,1,1,20.9,1.7,52.0,Cloudy,None,Durbar Marg,149
+15,4,1,33.1,0.2,78.0,Cloudy,Public Festival,Pashupatinath,166
+5,5,1,16.1,0.1,65.0,Clear,Public Festival,Bhaktapur,175
+17,5,0,15.1,0.9,61.0,Drizzle,New Year Parade,Thamel,294
+13,1,0,20.6,0.1,48.0,Foggy,None,Durbar Marg,124
+16,3,1,10.6,0.7,73.0,Cloudy,New Year Parade,Thamel,263
+17,4,1,22.1,0.4,83.0,Clear,None,Pulchowk,183
+17,2,0,20.9,0.2,53.0,Clear,None,Baneshwor,175
+16,1,0,29.0,0.0,46.0,Foggy,None,New Road,159
+8,6,1,16.8,1.4,55.0,Cloudy,Public Festival,Koteshwor,291
+7,5,0,23.0,2.2,88.0,Rainy,New Year Parade,Baneshwor,310
+12,3,1,18.1,6.1,71.0,Rainy,None,Bhaktapur,197
+2,3,1,30.3,0.3,73.0,Foggy,New Year Parade,Jawalakhel,186
+1,1,0,20.0,0.1,55.0,Cloudy,None,Baneshwor,70
+21,2,0,25.1,1.8,,Cloudy,None,Durbar Marg,159
+18,1,1,20.1,0.3,83.0,Cloudy,None,Durbar Marg,218
+18,6,1,36.8,1.4,74.0,Cloudy,Concert,Baneshwor,286
+16,5,1,17.5,0.5,83.0,Clear,None,Baneshwor,193
+10,4,1,38.6,0.6,73.0,Drizzle,None,Pashupatinath,156
+15,1,1,21.0,2.2,59.0,Drizzle,None,Koteshwor,183
+21,3,0,33.2,3.7,42.0,Rainy,New Year Parade,Pulchowk,234
+4,3,0,31.7,1.0,83.0,Cloudy,None,Baneshwor,90
+0,2,1,34.8,1.1,60.0,Cloudy,None,Baneshwor,156
+5,3,1,22.6,2.2,80.0,,None,New Road,195
+17,0,1,24.1,3.4,46.0,Rainy,None,Kalanki,259
+2,5,0,23.2,0.0,56.0,Foggy,None,Bhaktapur,80
+8,2,1,27.7,1.0,62.0,Drizzle,None,Kalanki,180
+8,3,1,21.3,0.9,51.0,Drizzle,None,Durbar Marg,237
+23,5,1,25.0,0.5,63.0,Cloudy,None,Pulchowk,139
+0,3,1,23.3,4.0,65.0,Drizzle,None,Kalanki,143
+20,4,0,26.8,0.2,59.0,Cloudy,None,Durbar Marg,154
+15,2,0,26.1,1.5,70.0,Cloudy,None,Pashupatinath,130
+18,6,0,34.4,1.6,40.0,Cloudy,None,Kalanki,198
+11,0,0,17.9,0.0,72.0,Foggy,New Year Parade,Pashupatinath,171
+22,1,1,38.5,0.0,86.0,Foggy,None,Kalanki,150
+21,3,0,27.0,0.1,64.0,Clear,None,Bhaktapur,91
+22,3,1,14.6,0.8,66.0,Cloudy,Public Festival,Koteshwor,195
+12,4,1,14.7,0.5,75.0,Cloudy,New Year Parade,Baneshwor,200
+7,5,1,16.8,0.1,74.0,Foggy,None,Koteshwor,211
+20,5,1,23.6,0.4,75.0,Cloudy,None,Baneshwor,197
+8,1,0,21.6,6.6,64.0,Drizzle,None,Koteshwor,210
+22,4,0,36.1,0.4,42.0,Clear,None,Pulchowk,112
+13,0,0,24.0,0.9,84.0,Cloudy,None,Pashupatinath,102
+6,4,1,24.6,0.1,70.0,Cloudy,None,Pashupatinath,172
+10,0,1,23.5,0.2,51.0,Foggy,None,New Road,170
+20,0,0,26.7,0.2,81.0,Foggy,None,Bhaktapur,167
+10,4,1,19.3,2.0,62.0,Drizzle,Concert,Bhaktapur,222
+20,5,1,26.2,0.4,76.0,Clear,Concert,Pashupatinath,234
+18,3,1,11.4,0.0,72.0,Foggy,None,Pulchowk,201
+22,6,0,19.1,0.4,51.0,Foggy,None,New Road,186
+6,3,0,29.9,2.2,46.0,Drizzle,None,New Road,174
+19,3,1,20.4,0.3,61.0,Cloudy,None,Pashupatinath,194
+19,1,1,24.9,0.1,45.0,Foggy,None,Baneshwor,231
+7,2,0,25.9,0.4,,Cloudy,Public Festival,Kalanki,193
+19,1,1,23.0,0.1,65.0,Clear,None,Jawalakhel,174
+22,5,0,16.0,0.8,51.0,Cloudy,None,Bhaktapur,135
+10,6,1,19.8,0.4,56.0,Cloudy,Public Festival,Bhaktapur,211
+6,6,1,22.7,2.2,89.0,Drizzle,Public Festival,Pashupatinath,290
+15,1,0,21.0,0.3,43.0,,None,Pulchowk,134
+7,4,1,23.4,1.6,48.0,Cloudy,None,Pashupatinath,185
+17,4,0,18.0,0.1,62.0,Cloudy,Religious Event,Jawalakhel,219
+1,6,1,26.3,0.2,73.0,Cloudy,None,Durbar Marg,136
+9,6,0,20.1,9.8,86.0,Drizzle,None,Baneshwor,198
+14,6,0,23.1,0.9,66.0,Drizzle,Religious Event,Koteshwor,213
+20,3,0,26.3,0.1,81.0,Clear,New Year Parade,Koteshwor,213
+11,4,1,26.7,0.6,41.0,Cloudy,Religious Event,Pulchowk,173
+18,2,0,20.4,0.0,86.0,Cloudy,Religious Event,Bhaktapur,196
+22,6,0,23.3,0.2,59.0,Clear,Concert,Kalanki,217
+15,1,1,25.2,5.0,64.0,Drizzle,None,Baneshwor,188
+12,4,1,39.8,1.0,50.0,Cloudy,Religious Event,Koteshwor,203
+0,6,0,30.3,4.1,80.0,Drizzle,Public Festival,Durbar Marg,247
+13,6,0,29.1,0.7,44.0,Cloudy,None,Pulchowk,102
+10,4,0,27.7,0.8,88.0,Cloudy,New Year Parade,Thamel,184
+3,5,1,19.6,,46.0,Drizzle,Concert,Pashupatinath,236
+14,0,1,26.5,0.1,65.0,Foggy,Religious Event,Bhaktapur,200
+8,0,1,28.0,0.1,58.0,Clear,None,Bhaktapur,192
+1,3,1,,0.2,65.0,Cloudy,New Year Parade,Thamel,185
+6,3,0,21.6,0.1,72.0,Foggy,None,Pashupatinath,148
+0,0,1,19.8,0.1,43.0,Cloudy,Public Festival,Baneshwor,155
+7,3,0,21.7,0.3,42.0,Clear,None,Pulchowk,146
+4,3,0,16.8,0.2,45.0,Clear,None,Thamel,93
+19,5,0,27.7,0.1,65.0,Cloudy,Concert,Kalanki,206
+19,5,1,24.4,0.4,61.0,Clear,Concert,Baneshwor,298
+18,5,1,22.6,1.1,62.0,Cloudy,None,Bhaktapur,212
+7,2,0,21.2,0.9,76.0,Cloudy,New Year Parade,Pulchowk,192
+6,4,0,28.8,0.0,60.0,Cloudy,None,Durbar Marg,149
+15,3,0,18.9,0.7,46.0,Cloudy,None,Baneshwor,119
+16,0,1,30.7,0.1,40.0,Clear,None,Koteshwor,165
+13,2,0,25.7,1.2,82.0,Drizzle,None,Baneshwor,164
+0,2,0,11.5,0.3,47.0,Clear,Public Festival,Jawalakhel,147
+9,5,1,24.7,0.9,59.0,Cloudy,None,Jawalakhel,162
+17,4,0,29.2,0.8,84.0,Drizzle,None,Jawalakhel,192
+6,6,0,28.8,0.1,82.0,Cloudy,None,Baneshwor,355
+23,6,0,10.6,1.2,63.0,Drizzle,None,Kalanki,186
+3,3,0,37.9,0.5,70.0,,Concert,Baneshwor,178
+0,5,0,11.0,0.4,,Clear,None,New Road,121
+16,4,1,,0.0,44.0,Cloudy,None,Pulchowk,180
+23,0,0,34.3,0.0,43.0,Cloudy,None,Baneshwor,107
+8,5,0,22.2,0.9,78.0,Cloudy,None,Thamel,219
+15,6,0,33.2,0.1,48.0,Clear,None,Baneshwor,149
+18,5,0,26.5,0.2,41.0,Foggy,None,Thamel,204
+0,1,0,19.2,6.9,54.0,Drizzle,None,Bhaktapur,129
+5,6,0,23.3,0.5,46.0,Clear,None,Kalanki,109
+23,2,1,19.2,0.7,72.0,Cloudy,None,Thamel,151
+5,1,0,31.6,3.2,54.0,Rainy,Religious Event,Pulchowk,195
+10,0,1,24.7,0.5,69.0,Cloudy,None,Koteshwor,161
+9,5,0,27.2,0.3,56.0,Cloudy,None,Pashupatinath,153
+6,5,0,28.9,0.1,58.0,Clear,New Year Parade,Durbar Marg,213
+17,2,0,32.3,1.4,52.0,Drizzle,Public Festival,Pulchowk,225
+3,1,0,19.7,0.4,84.0,Cloudy,Concert,Pulchowk,104
+2,0,0,29.4,4.0,82.0,Drizzle,None,Baneshwor,153
+18,0,0,30.9,0.6,77.0,Drizzle,None,Thamel,223
+13,5,0,25.9,0.7,72.0,Cloudy,None,New Road,147
+12,5,1,,0.4,89.0,Cloudy,None,Baneshwor,168
+6,1,0,25.9,0.9,50.0,Drizzle,None,Pashupatinath,148
+10,3,0,30.1,0.9,76.0,Drizzle,None,Pashupatinath,159
+8,6,0,17.6,0.2,68.0,Clear,Religious Event,Koteshwor,271
+1,1,1,25.3,1.0,71.0,Drizzle,Religious Event,Kalanki,170
+16,0,1,29.2,0.0,52.0,Clear,None,Kalanki,167
+14,4,0,20.9,2.4,44.0,Drizzle,None,Bhaktapur,164
+3,0,0,18.1,0.4,76.0,Clear,None,Kalanki,63
+11,5,0,32.3,0.1,57.0,Clear,None,Baneshwor,149
+6,5,1,15.1,0.7,41.0,Drizzle,Religious Event,Baneshwor,301
+1,3,0,26.2,0.1,87.0,Foggy,None,Kalanki,58
+15,0,1,20.1,0.7,83.0,Drizzle,None,Bhaktapur,138
+8,2,1,29.9,0.2,62.0,Clear,None,Koteshwor,213
+7,5,1,26.3,1.0,60.0,Cloudy,Public Festival,Thamel,295
+2,2,1,25.4,0.0,70.0,Cloudy,None,Jawalakhel,112
+7,5,0,19.3,1.8,64.0,Cloudy,None,Pashupatinath,181
+11,4,1,27.0,0.1,68.0,Cloudy,None,New Road,187
+19,1,0,32.1,0.6,80.0,Drizzle,Public Festival,Jawalakhel,263
+11,6,0,19.0,0.9,64.0,Drizzle,None,Durbar Marg,191
+8,4,0,25.6,0.8,65.0,Cloudy,None,Bhaktapur,140
+5,1,1,28.8,0.1,56.0,Foggy,None,New Road,127
+18,4,0,18.3,0.5,76.0,Cloudy,None,Bhaktapur,147
+15,0,0,25.0,1.4,72.0,Drizzle,None,Thamel,202
+16,3,0,35.7,0.1,60.0,Foggy,None,Bhaktapur,123
+10,5,0,36.8,0.2,68.0,Clear,None,Koteshwor,126
+22,1,0,27.2,0.2,41.0,,None,Kalanki,110
+18,0,1,20.5,0.9,53.0,Cloudy,None,Bhaktapur,151
+23,3,1,38.8,0.2,61.0,Clear,Religious Event,Durbar Marg,227
+21,4,0,30.2,,49.0,Drizzle,Religious Event,Bhaktapur,212
+5,5,0,24.8,0.3,44.0,Foggy,None,Koteshwor,140
+10,6,0,20.9,0.3,61.0,Cloudy,None,Baneshwor,153
+7,2,1,17.4,0.5,46.0,Foggy,New Year Parade,New Road,296
+14,0,1,26.3,0.5,87.0,Clear,Religious Event,Pulchowk,180
+3,5,0,13.7,1.2,52.0,Cloudy,None,Kalanki,91
+5,3,1,21.8,2.8,62.0,Drizzle,None,Baneshwor,152
+15,6,0,15.9,1.2,46.0,Cloudy,None,Thamel,169
+9,0,1,30.6,0.3,57.0,Clear,None,Bhaktapur,163
+12,1,0,18.4,1.4,42.0,Cloudy,None,Koteshwor,141
+15,5,0,23.9,0.6,76.0,Drizzle,None,Kalanki,128
+5,0,0,31.3,0.3,88.0,,Public Festival,Jawalakhel,138
+23,5,1,32.2,0.2,45.0,Cloudy,None,Thamel,173
+12,4,1,18.8,1.0,68.0,Drizzle,None,Kalanki,146
+2,2,1,22.9,0.1,83.0,Clear,None,Bhaktapur,95
+20,2,0,27.9,1.6,44.0,Drizzle,None,Kalanki,172
+15,3,1,16.9,,48.0,Foggy,None,Bhaktapur,138
+11,3,1,21.2,0.5,67.0,Cloudy,None,Pashupatinath,160
+14,2,0,21.2,0.4,80.0,Foggy,None,Baneshwor,125
+2,5,1,29.0,0.4,52.0,Foggy,None,Thamel,159
+12,6,1,20.3,0.8,77.0,Drizzle,None,Baneshwor,173
+12,6,0,28.2,1.1,83.0,Drizzle,Public Festival,Bhaktapur,226
+5,1,0,,0.3,89.0,Clear,None,Kalanki,69
+6,6,0,38.2,0.4,64.0,Cloudy,New Year Parade,Baneshwor,213
+12,4,1,22.1,0.5,81.0,Cloudy,None,Thamel,179
+22,4,1,24.5,0.1,66.0,,None,Koteshwor,141
+18,4,0,14.3,0.8,68.0,Drizzle,Religious Event,Kalanki,252
+8,3,1,23.5,4.9,66.0,Rainy,None,Kalanki,258
+4,4,1,12.4,0.6,79.0,Cloudy,Religious Event,Durbar Marg,197
+1,5,1,38.1,0.2,89.0,Cloudy,None,Pulchowk,108
+9,2,1,12.1,0.1,49.0,Clear,None,Pashupatinath,164
+10,2,1,12.3,0.3,70.0,Clear,None,Kalanki,146
+23,3,1,11.3,1.1,80.0,Drizzle,None,Jawalakhel,182
+12,1,0,21.3,2.1,73.0,Rainy,Concert,Thamel,250
+7,0,1,19.5,0.1,84.0,Cloudy,Religious Event,New Road,252
+14,4,1,10.2,0.4,66.0,Foggy,None,New Road,171
+15,4,1,25.8,1.1,43.0,Cloudy,None,New Road,167
+11,1,1,22.9,0.9,67.0,Cloudy,None,Thamel,168
+5,6,0,25.7,0.2,63.0,Foggy,None,Durbar Marg,127
+8,5,1,15.4,0.3,81.0,Foggy,None,Bhaktapur,234
+20,1,0,20.0,0.1,75.0,Cloudy,None,Pulchowk,116
+22,5,1,22.9,,77.0,Cloudy,Public Festival,Pulchowk,223
+6,3,1,27.1,1.9,57.0,Drizzle,None,New Road,228
+17,5,1,39.6,0.5,46.0,Foggy,None,Baneshwor,253
+10,2,1,33.5,0.2,74.0,Cloudy,Religious Event,Durbar Marg,213
+4,4,0,22.6,0.2,72.0,Foggy,None,New Road,117
+21,1,0,27.7,1.4,55.0,Cloudy,None,Kalanki,135
+12,3,0,29.1,1.0,78.0,Cloudy,Concert,Jawalakhel,140
+20,6,1,35.8,0.5,53.0,Foggy,None,Bhaktapur,194
+21,4,0,31.2,,62.0,Clear,None,Pulchowk,114
+23,6,0,29.2,1.0,67.0,Drizzle,None,Durbar Marg,178
+23,6,1,19.6,1.1,42.0,Cloudy,None,Koteshwor,189
+9,3,0,28.4,5.0,54.0,Rainy,New Year Parade,Pashupatinath,248
+6,4,0,30.8,2.8,80.0,Drizzle,None,Bhaktapur,181
+4,1,1,18.3,,76.0,Drizzle,None,Bhaktapur,163
+2,3,1,19.2,1.0,45.0,Cloudy,,Thamel,117
+14,2,0,25.6,0.4,44.0,Foggy,Public Festival,Baneshwor,166
+4,4,1,26.4,0.7,54.0,Cloudy,None,Pashupatinath,90
+12,0,0,26.1,0.0,85.0,Foggy,None,Thamel,151
+10,6,0,18.9,1.1,49.0,Drizzle,None,Durbar Marg,208
+7,5,1,21.6,0.1,79.0,Clear,None,Jawalakhel,206
+18,2,0,24.9,1.0,,Drizzle,None,Pulchowk,167
+14,5,1,18.9,3.6,69.0,Rainy,None,Pashupatinath,223
+11,6,0,27.4,1.1,68.0,Cloudy,None,Durbar Marg,179
+19,3,1,17.531479632393694,0.3,61.0,Cloudy,None,Pashupatinath,194
+16,1,0,30.3,0.3,55.0,Foggy,New Year Parade,Kalanki,222
+20,2,0,19.0,1.1,62.0,Drizzle,New Year Parade,Thamel,254
+22,0,1,26.5,2.0,69.0,Cloudy,None,Pulchowk,134
+15,5,0,22.7,0.1,59.0,Foggy,New Year Parade,Pulchowk,206
+13,5,0,29.8,0.5,87.0,Foggy,None,Bhaktapur,157
+13,6,0,17.6,0.5,43.0,Cloudy,None,Baneshwor,149
+15,1,0,25.1,0.2,63.0,Foggy,Religious Event,Kalanki,171
+9,1,0,20.7,1.9,54.0,Drizzle,Public Festival,New Road,228
+7,0,0,13.1,0.4,40.0,Clear,Public Festival,Bhaktapur,231
+2,6,0,18.6,0.4,54.0,Cloudy,None,Pashupatinath,76
+9,2,1,24.0,0.3,44.0,Clear,New Year Parade,Pulchowk,206
+11,6,1,22.8,,83.0,Drizzle,None,Thamel,229
+0,6,0,22.4,0.6,89.0,Cloudy,None,Pashupatinath,79
+19,2,0,27.9,0.3,60.0,Cloudy,None,Kalanki,140
+12,3,1,30.7,2.5,70.0,Drizzle,Concert,Baneshwor,268
+4,5,0,29.3,0.9,40.0,Drizzle,None,Koteshwor,121
+15,6,1,24.5,0.0,52.0,Foggy,None,New Road,197
+19,0,0,27.6,0.2,59.0,Cloudy,None,Kalanki,140
+14,0,0,29.1,0.2,46.0,Foggy,None,Jawalakhel,137
+23,4,0,21.4,0.0,57.0,Foggy,None,Koteshwor,127
+3,3,0,31.2,2.2,73.0,Drizzle,Public Festival,Bhaktapur,187
+17,4,0,10.2,0.5,85.0,Foggy,Public Festival,Pashupatinath,198
+5,0,1,32.3,1.0,76.0,Drizzle,None,Pulchowk,120
+1,4,0,20.0,0.0,61.0,Cloudy,New Year Parade,Pashupatinath,113
+14,6,1,14.4,0.3,68.0,Cloudy,None,Baneshwor,140
+15,5,0,20.9,0.5,82.0,Cloudy,,Jawalakhel,130
+17,0,0,33.8,0.3,73.0,Foggy,None,Pashupatinath,150
+10,2,0,26.8,0.3,79.0,Cloudy,None,Koteshwor,103
+19,3,1,29.5,3.9,85.0,Rainy,None,Durbar Marg,252
+0,2,1,31.6,0.2,70.0,Foggy,,Baneshwor,119
+1,1,1,25.6,0.6,58.0,Cloudy,None,Koteshwor,111
+6,1,0,20.0,4.4,57.0,Rainy,None,Durbar Marg,206
+22,2,0,20.2,0.1,72.0,Clear,New Year Parade,Pashupatinath,143
+14,5,0,19.0,,55.0,Drizzle,None,Thamel,213
+17,3,1,25.2,0.5,,Foggy,None,Bhaktapur,223
+3,3,1,20.0,1.3,41.0,Cloudy,Concert,Pulchowk,168
+12,2,1,25.1,6.6,59.0,Rainy,None,Koteshwor,203
+22,5,1,20.5,0.7,62.0,Drizzle,None,Koteshwor,189
+22,2,1,19.3,1.2,45.0,Drizzle,None,New Road,203
+22,0,1,30.4,1.8,81.0,Cloudy,Religious Event,Kalanki,213
+0,4,0,24.8,0.2,88.0,Cloudy,None,Thamel,71
+6,2,0,26.8,0.4,47.0,Foggy,None,Thamel,147
+22,6,1,23.3,0.4,78.0,Foggy,None,Pashupatinath,161
+3,4,0,22.2,0.6,49.0,Drizzle,None,Pulchowk,108
+22,5,0,18.8,0.8,53.0,Cloudy,None,New Road,150
+17,0,0,26.9,0.4,46.0,Clear,None,Pashupatinath,162
+7,5,1,21.7,0.5,64.0,,Religious Event,Pashupatinath,279
+5,5,0,23.5,0.5,50.0,Clear,New Year Parade,Kalanki,163
+1,3,1,27.9,0.0,63.0,Clear,None,Pulchowk,77
+0,2,1,29.5,1.2,76.0,Drizzle,None,New Road,173
+19,0,1,25.5,4.1,46.0,Drizzle,None,New Road,259
+16,1,0,21.9,0.2,83.0,,None,Jawalakhel,144
+17,3,0,38.9,0.1,63.0,Clear,Religious Event,New Road,244
+11,2,0,30.1,,58.0,Drizzle,None,New Road,180
+14,1,0,14.3,0.1,78.0,Foggy,Public Festival,Baneshwor,198
+12,2,1,17.4,0.4,83.0,Foggy,Religious Event,Jawalakhel,168
+16,3,1,24.7,0.3,81.0,Cloudy,Concert,New Road,251
+16,0,0,29.3,0.1,45.0,Foggy,None,Baneshwor,182
+6,5,0,30.0,1.2,82.0,Drizzle,None,Kalanki,187
+20,6,0,22.7,0.5,,Clear,None,New Road,195
+1,0,0,10.3,0.3,74.0,Clear,New Year Parade,Koteshwor,164
+7,2,1,19.9,0.7,57.0,Cloudy,None,Kalanki,196
+10,0,1,22.1,0.2,50.0,Foggy,None,Koteshwor,156
+2,6,0,10.2,0.7,81.0,Cloudy,New Year Parade,Pulchowk,157
+21,2,0,34.8,0.1,77.0,Cloudy,None,Thamel,140
+15,1,0,26.5,0.9,70.0,Cloudy,Religious Event,Bhaktapur,177
+9,5,1,11.3,0.3,43.0,Foggy,Concert,Baneshwor,245
+1,0,1,11.0,0.2,45.0,Cloudy,None,New Road,100
+6,3,0,27.1,1.5,43.0,Drizzle,None,Pulchowk,170
+6,0,0,14.5,0.0,65.0,Foggy,None,Jawalakhel,149
+2,2,0,35.9,0.6,42.0,Drizzle,None,Koteshwor,107
+15,2,1,19.4,0.1,54.0,Foggy,New Year Parade,Pulchowk,194
+19,0,0,36.1,1.3,60.0,Cloudy,None,Koteshwor,185
+21,2,0,29.5,0.1,72.0,Cloudy,Concert,Thamel,199
+10,1,0,31.7,1.9,57.0,Cloudy,Concert,New Road,197
+7,5,0,19.3,1.8,64.0,Cloudy,None,Pashupatinath,185
+9,3,0,28.3,0.3,62.0,Foggy,None,Pulchowk,145
+4,4,0,31.7,0.5,43.0,Foggy,New Year Parade,Baneshwor,143
+0,6,0,28.0,3.5,80.0,Rainy,Religious Event,Jawalakhel,226
+17,3,0,31.1,0.4,47.0,Cloudy,None,Koteshwor,158
+23,6,1,22.5,0.2,46.0,Cloudy,None,Baneshwor,183
+15,6,0,23.6,1.0,87.0,Cloudy,None,Pulchowk,113
+19,5,0,24.4,0.0,77.0,Cloudy,,Koteshwor,180
+18,5,0,21.9,2.5,43.0,Drizzle,,Pashupatinath,215
+7,0,1,,0.0,52.0,Clear,None,Durbar Marg,202
+16,6,1,19.4,0.9,53.0,Cloudy,New Year Parade,Thamel,281
+20,2,0,36.9,0.2,79.0,Foggy,None,Jawalakhel,137
+18,1,1,30.7,0.9,88.0,Cloudy,None,Baneshwor,214
+16,2,1,16.3,0.6,64.0,Cloudy,None,New Road,208
+15,6,1,20.6,0.0,48.0,Foggy,Public Festival,Bhaktapur,205
+7,0,1,25.7,0.5,88.0,Clear,None,New Road,199
+19,5,0,16.6,0.8,72.0,Cloudy,New Year Parade,Pashupatinath,245
+21,3,1,15.7,0.2,87.0,Foggy,None,Kalanki,102
+0,1,0,21.9,0.1,58.0,Foggy,None,Bhaktapur,80
+20,4,0,20.5,0.0,78.0,Clear,None,Bhaktapur,148
+9,6,0,29.9,1.4,64.0,Cloudy,Concert,Thamel,273
+18,5,0,37.0,0.1,72.0,Clear,None,Koteshwor,190
+15,6,1,22.1,1.1,50.0,Drizzle,Concert,Koteshwor,289
+5,4,1,19.4,0.1,72.0,Foggy,Public Festival,Koteshwor,214
+18,0,0,28.3,0.8,72.0,Cloudy,None,Thamel,203
+6,4,1,18.0,1.1,54.0,Drizzle,None,Koteshwor,208
+19,0,0,15.5,0.0,45.0,Cloudy,New Year Parade,Kalanki,183
+16,3,1,22.5,0.0,58.0,Foggy,None,Durbar Marg,201
+14,2,0,21.2,0.4,80.0,Foggy,None,Baneshwor,125
+12,2,0,22.7,0.0,46.0,Clear,None,Durbar Marg,131
+2,2,1,28.1,0.4,69.0,Clear,None,Thamel,90
+18,4,0,10.1,0.3,88.0,Cloudy,Religious Event,Kalanki,240
+11,0,0,22.4,3.0,78.0,Drizzle,None,Jawalakhel,148
+13,4,1,30.4,1.9,46.0,Cloudy,Public Festival,Jawalakhel,206
+17,3,0,25.3,0.0,54.0,Foggy,None,Pulchowk,167
+9,4,1,28.8,1.5,57.0,Drizzle,New Year Parade,Durbar Marg,304
+14,6,0,24.6,0.9,41.0,Drizzle,None,New Road,154
+17,4,0,28.5,0.8,79.0,Cloudy,New Year Parade,Baneshwor,195
+4,3,1,14.5,0.0,51.0,Clear,None,New Road,115
+2,4,0,21.5,1.3,77.0,Cloudy,None,Jawalakhel,74
+9,5,0,29.4,1.4,79.0,Cloudy,None,Durbar Marg,194
+21,6,1,29.9,0.4,,Clear,Concert,Koteshwor,231
+5,5,0,24.5,0.1,47.0,Clear,Concert,Baneshwor,160
+8,6,1,32.4,0.8,68.0,Cloudy,None,Durbar Marg,234
+16,0,0,19.5,0.2,73.0,Foggy,None,Jawalakhel,134
+18,2,1,25.2,0.2,85.0,Clear,None,Durbar Marg,211
+14,3,0,37.8,0.6,43.0,Drizzle,None,Baneshwor,117
+17,0,1,22.9,0.0,71.0,Clear,Religious Event,Jawalakhel,228
+18,2,1,31.4,1.5,52.0,Cloudy,Religious Event,Pashupatinath,257
+21,3,0,25.0,2.3,43.0,Rainy,None,Kalanki,172
+20,6,0,21.9,0.4,61.0,Cloudy,None,New Road,165
+16,4,0,20.9,0.1,62.0,Clear,None,Kalanki,136
+21,5,1,13.6,1.6,49.0,Drizzle,None,New Road,230
+6,4,1,29.3,2.6,75.0,Rainy,None,Durbar Marg,245
+7,5,0,25.2,0.3,69.0,Clear,None,Durbar Marg,209
+19,2,0,11.1,0.5,89.0,Clear,Public Festival,Koteshwor,243
+0,6,0,30.7,5.8,88.0,Drizzle,None,Pashupatinath,131
+18,6,1,25.3,7.6,77.0,Rainy,Religious Event,Kalanki,328
+7,6,0,20.8,0.1,72.0,Foggy,Public Festival,Jawalakhel,226
+1,4,1,27.3,0.4,68.0,Foggy,Public Festival,Baneshwor,189
+22,4,1,20.2,0.0,57.0,Foggy,None,Durbar Marg,198
+12,4,0,,0.1,71.0,Cloudy,None,Pulchowk,89
+5,4,1,27.7,0.7,44.0,Cloudy,None,Koteshwor,98
+10,2,0,24.0,0.1,64.0,Cloudy,None,New Road,118
+11,6,1,25.8,0.3,85.0,Cloudy,,Bhaktapur,17
+3,5,1,29.9,0.0,78.0,Foggy,None,Kalanki,109
+6,1,0,28.6,5.0,87.0,Rainy,None,Pashupatinath,170
+4,6,1,26.1,0.9,79.0,Cloudy,None,Koteshwor,312
+22,1,0,20.4,0.5,52.0,Cloudy,None,Baneshwor,96
+14,5,1,23.8,1.3,45.0,Cloudy,None,Jawalakhel,147
+8,2,0,18.5,0.1,48.0,Clear,None,Koteshwor,175
+6,4,0,37.3,0.2,87.0,Cloudy,None,Jawalakhel,101
+15,6,1,18.7,0.4,77.0,Cloudy,None,Pashupatinath,179
+20,1,0,25.6,,84.0,Cloudy,None,Koteshwor,166
+12,6,0,17.1,0.3,50.0,Clear,None,New Road,148
+10,5,1,22.3,0.5,54.0,Clear,Public Festival,Baneshwor,217
+19,5,1,31.8,0.1,56.0,Cloudy,Religious Event,Koteshwor,274
+16,3,1,16.1,0.0,87.0,Clear,Concert,Durbar Marg,256
+21,2,0,22.6,0.3,,Clear,None,Baneshwor,117
+2,3,0,20.4,0.7,72.0,Cloudy,None,Baneshwor,99
+3,2,0,12.3,1.0,66.0,Cloudy,None,Durbar Marg,86
+23,2,1,15.6,0.1,78.0,Clear,None,Bhaktapur,110
+0,0,1,20.0,0.3,66.0,Cloudy,None,Jawalakhel,84
+8,4,1,19.6,0.1,40.0,Foggy,None,Koteshwor,199
+19,3,1,34.6,1.7,51.0,Cloudy,None,Durbar Marg,248
+17,4,0,29.2,0.8,84.0,Drizzle,None,Jawalakhel,191
+8,1,1,22.7,0.3,55.0,Clear,None,Bhaktapur,197
+11,2,1,14.9,0.6,80.0,Cloudy,Public Festival,Pulchowk,183
+0,6,1,38.0,0.8,89.0,Drizzle,Religious Event,Durbar Marg,212
+13,4,1,28.6,1.0,69.0,Drizzle,None,Kalanki,146
+12,1,1,18.2,0.6,48.0,Cloudy,None,Jawalakhel,133
+19,6,1,35.6,0.4,87.0,Foggy,Religious Event,Kalanki,251
+6,6,0,25.7,0.7,45.0,Drizzle,None,Pashupatinath,181
+19,3,1,25.2,1.4,58.0,Drizzle,None,Bhaktapur,241
+1,4,0,21.9,1.3,74.0,Drizzle,None,Bhaktapur,124
+22,3,0,25.9,1.0,53.0,,None,Pashupatinath,116
+6,2,1,26.9,0.2,88.0,Cloudy,Public Festival,Thamel,253
+10,0,0,22.8,,76.0,Cloudy,New Year Parade,Jawalakhel,169
+15,1,0,29.9,0.2,48.0,,New Year Parade,Durbar Marg,356
+7,5,0,26.8,0.7,59.0,Cloudy,New Year Parade,Jawalakhel,229
+21,1,1,21.3,2.4,80.0,Drizzle,Concert,Thamel,271
+23,4,0,30.9,1.7,42.0,Cloudy,None,Durbar Marg,177
+11,0,0,22.9,0.1,80.0,Clear,None,New Road,135
+0,1,1,18.3,0.3,46.0,Cloudy,New Year Parade,Thamel,168
+18,6,1,28.1,0.6,79.0,Cloudy,Concert,Bhaktapur,244
+15,0,1,13.8,0.5,68.0,Clear,None,Bhaktapur,136
+22,4,0,19.3,0.2,57.0,Cloudy,None,Jawalakhel,90
+20,6,1,26.7,0.8,76.0,Drizzle,None,Kalanki,189
+11,5,0,35.7,0.2,61.0,Clear,None,Pashupatinath,122
+17,2,1,25.3,0.2,42.0,Foggy,None,New Road,233
+10,5,1,32.8,0.6,71.0,Drizzle,None,Bhaktapur,172
+14,2,1,24.0,0.3,77.0,Cloudy,None,Jawalakhel,125
+12,5,0,14.1,0.3,89.0,Foggy,Concert,New Road,217
+23,0,1,16.0,0.4,48.0,Foggy,Concert,Koteshwor,247
+9,2,1,34.1,0.3,57.0,Clear,None,Baneshwor,170
+1,6,0,21.0,0.2,50.0,Clear,None,Pashupatinath,63
+6,0,0,22.0,2.1,88.0,Drizzle,None,Koteshwor,188
+8,0,1,24.1,0.0,43.0,Foggy,New Year Parade,Durbar Marg,283
+20,3,0,19.3,1.8,71.0,Drizzle,None,Kalanki,172
+11,6,0,33.0,0.2,40.0,Foggy,None,Baneshwor,172
+9,0,0,19.2,0.2,53.0,Clear,Public Festival,Durbar Marg,235
+6,4,0,24.0,1.0,87.0,Cloudy,Religious Event,Pashupatinath,181
+22,5,1,18.8,0.6,74.0,Drizzle,Public Festival,Jawalakhel,239
+10,5,0,23.7,0.0,69.0,Cloudy,Religious Event,New Road,205
+13,6,1,39.2,0.3,81.0,Foggy,None,Jawalakhel,140
+6,3,1,23.8,0.6,88.0,Cloudy,None,Kalanki,142
+0,5,0,35.0,1.2,61.0,Drizzle,None,Pulchowk,127
+0,2,0,18.9,0.3,76.0,Cloudy,None,Pulchowk,65
+17,4,0,19.2,,52.0,Clear,None,Bhaktapur,153
+4,2,1,25.7,0.0,49.0,Clear,None,Pulchowk,105
+2,4,1,15.2,0.1,50.0,Foggy,None,New Road,148
+15,1,1,14.1,0.1,43.0,Foggy,None,Thamel,200
+23,6,1,19.1,0.6,44.0,Drizzle,Religious Event,New Road,260
+13,3,0,29.3,0.9,80.0,Drizzle,None,Kalanki,103
+1,2,0,32.3,0.7,76.0,Drizzle,None,Durbar Marg,123
+4,0,1,25.3,0.1,58.0,Foggy,None,Baneshwor,132
+7,3,1,25.5,0.6,58.0,Drizzle,None,Baneshwor,236
+15,4,0,30.5,2.2,79.0,Drizzle,None,Jawalakhel,177
+13,6,0,18.7,,61.0,Cloudy,None,Pashupatinath,108
+12,5,0,21.6,0.5,86.0,,None,Kalanki,117
+10,5,0,10.3,0.2,65.0,Foggy,None,New Road,138
+11,1,1,21.1,0.3,86.0,Foggy,Religious Event,Bhaktapur,208
+11,4,1,21.1,0.5,53.0,Cloudy,None,Durbar Marg,154
+6,5,1,17.4,0.1,43.0,Foggy,New Year Parade,Thamel,288
+7,4,0,37.6,0.8,74.0,Drizzle,None,Baneshwor,179
+9,3,1,11.7,0.2,55.0,Cloudy,None,Jawalakhel,156
+6,1,1,25.5,0.9,57.0,Drizzle,New Year Parade,Kalanki,215
+18,5,0,36.6,0.8,55.0,Drizzle,None,Durbar Marg,207
+22,4,1,17.6,1.4,83.0,Cloudy,New Year Parade,Baneshwor,209
+12,5,1,22.1,0.2,67.0,Clear,None,Kalanki,133
+7,3,0,37.2,0.6,81.0,Cloudy,New Year Parade,Bhaktapur,210
+6,4,1,22.9,0.7,61.0,Drizzle,None,Jawalakhel,163
+9,2,1,27.4,,74.0,Foggy,None,New Road,205
+21,2,1,24.6,0.1,48.0,Clear,Religious Event,Thamel,226
+20,2,1,12.4,0.0,40.0,Foggy,Concert,Bhaktapur,256
+10,3,0,12.5,1.1,,Cloudy,None,Koteshwor,128
+20,5,0,21.1,1.5,70.0,Drizzle,None,Kalanki,185
+9,4,1,21.4,0.1,59.0,Foggy,None,Bhaktapur,158
+18,4,0,29.4,0.5,67.0,Cloudy,Concert,Kalanki,199
+4,5,0,28.3,0.3,67.0,Clear,None,Baneshwor,126
+5,2,0,12.6,0.3,60.0,Cloudy,Public Festival,Kalanki,140
+9,3,1,28.1,0.5,66.0,Clear,None,Bhaktapur,163
+0,6,1,16.8,0.2,47.0,Foggy,None,Thamel,146
+11,0,1,25.4,0.1,59.0,Foggy,Public Festival,New Road,233
+5,6,1,25.1,1.1,40.0,Cloudy,None,Durbar Marg,167
+7,0,1,21.9,0.0,63.0,Cloudy,Concert,Durbar Marg,300
+6,0,0,27.6,0.6,40.0,Cloudy,Public Festival,Durbar Marg,229
+13,3,0,28.1,1.5,81.0,Cloudy,None,Koteshwor,145
+19,4,0,17.3,0.2,79.0,Cloudy,None,Thamel,185
+7,4,1,16.8,0.1,82.0,Foggy,None,Thamel,223
+6,2,1,19.1,1.0,80.0,Cloudy,Religious Event,Pashupatinath,230
+5,3,1,23.5,0.1,43.0,Foggy,None,Bhaktapur,105
+14,6,1,18.1,1.7,43.0,Drizzle,None,Koteshwor,229
+22,4,0,27.1,0.2,58.0,Cloudy,None,Thamel,125
+5,3,0,32.0,1.6,56.0,Drizzle,None,Bhaktapur,130
+22,5,0,13.3,0.2,58.0,Clear,Religious Event,Baneshwor,202
+16,5,1,22.0,0.6,72.0,Cloudy,None,Thamel,195
+5,2,0,25.6,0.0,50.0,Clear,None,Thamel,96
+13,2,1,18.1,3.3,78.0,Drizzle,None,Baneshwor,236
+4,1,0,31.0,0.0,78.0,Clear,None,Pashupatinath,90
+17,6,0,28.5,3.2,65.0,Rainy,None,Pashupatinath,246
+14,3,1,12.1,0.6,71.0,Drizzle,None,Jawalakhel,144
+12,6,1,,1.3,43.0,Drizzle,None,Koteshwor,227
+6,0,0,17.9,1.1,77.0,Drizzle,New Year Parade,Bhaktapur,237
+1,5,1,38.2,0.7,69.0,Drizzle,None,Kalanki,151
+5,1,1,23.7,0.5,47.0,Cloudy,Religious Event,Thamel,189
+2,6,1,29.5,0.6,53.0,Cloudy,New Year Parade,Kalanki,165
+17,0,1,21.4,0.5,61.0,Clear,None,Pulchowk,169
+10,4,1,28.6,0.4,49.0,Foggy,None,Thamel,178
+3,4,0,23.4,3.5,72.0,Drizzle,None,New Road,142
+8,4,1,26.9,0.2,74.0,Foggy,None,Jawalakhel,196
+23,5,1,26.9,0.8,53.0,Drizzle,Concert,Pulchowk,234
+6,0,0,12.9,0.6,50.0,Cloudy,None,Baneshwor,122
+23,6,0,27.3,3.4,78.0,Drizzle,None,New Road,214
+17,6,0,21.4,0.1,44.0,Foggy,None,Pulchowk,170
+8,6,0,28.6,0.0,52.0,Cloudy,None,New Road,221
+0,0,1,20.7,1.1,52.0,Cloudy,New Year Parade,Bhaktapur,166
+6,2,1,27.3,0.8,84.0,Cloudy,None,Pashupatinath,216
+4,5,1,37.8,0.2,85.0,Cloudy,Public Festival,Thamel,197
+16,2,1,18.7,0.0,44.0,Clear,None,New Road,199
+11,0,0,40.0,0.2,77.0,Clear,None,Kalanki,110
+20,4,0,32.0,0.6,42.0,Drizzle,None,Pulchowk,154
+22,6,1,16.2,0.1,41.0,Cloudy,None,Pashupatinath,168
+7,2,1,31.3,0.2,72.0,Clear,None,Bhaktapur,176
+3,2,0,18.5,0.0,78.0,Clear,None,Thamel,120
+15,4,0,15.6,0.9,70.0,Cloudy,Religious Event,New Road,199
+4,6,0,23.5,0.5,83.0,Clear,Public Festival,Kalanki,174
+22,6,0,24.9,0.7,62.0,Cloudy,New Year Parade,New Road,236
+14,0,0,34.1,0.2,51.0,Clear,None,Pulchowk,115
+20,1,1,28.9,0.2,66.0,Clear,None,Jawalakhel,162
+10,6,1,13.2,2.7,89.0,Drizzle,None,Pulchowk,211
+3,0,0,25.7,0.4,42.0,Foggy,None,New Road,118
+8,1,1,21.8,0.6,73.0,Drizzle,None,Koteshwor,233
+10,4,1,12.5,0.3,74.0,Clear,None,Thamel,162
+3,3,0,20.5,0.5,53.0,Cloudy,None,Koteshwor,91
+18,5,1,32.0,0.1,75.0,Cloudy,None,Durbar Marg,214
+22,6,0,24.4,2.2,81.0,Rainy,None,Pashupatinath,187
+3,3,1,27.8,3.6,80.0,Drizzle,None,Durbar Marg,199
+4,6,1,39.2,0.4,64.0,Cloudy,None,New Road,128
+10,3,1,18.6,0.2,86.0,Clear,None,New Road,160
+18,1,0,35.09169265349687,3.1,57.0,Rainy,New Year Parade,Baneshwor,295
+18,1,0,26.2,1.8,57.0,Drizzle,None,Baneshwor,202
+9,4,1,26.5,4.3,84.0,Drizzle,None,Durbar Marg,237
+17,1,1,27.2,0.5,83.0,Clear,None,Koteshwor,202
+1,2,0,13.1,0.0,46.0,Clear,Religious Event,Pulchowk,154
+10,4,0,26.1,0.2,80.0,Foggy,Public Festival,Baneshwor,198
+18,4,1,39.9,0.0,84.0,Foggy,,Pashupatinath,199
+5,2,1,17.0,0.9,43.0,Drizzle,Public Festival,New Road,211
+15,5,0,15.0,0.0,88.0,Clear,New Year Parade,Bhaktapur,190
+21,1,1,38.8,0.0,59.0,Cloudy,None,Pashupatinath,134
+6,1,1,,0.1,51.0,Foggy,None,Kalanki,204
+22,2,0,11.5,0.1,47.0,Foggy,Public Festival,Bhaktapur,171
+9,0,1,24.6,0.7,88.0,Drizzle,Religious Event,Baneshwor,234
+9,6,0,27.0,,54.0,Cloudy,Public Festival,New Road,228
+22,3,1,21.3,0.3,52.0,Cloudy,None,Bhaktapur,150
+15,1,0,18.9,0.5,80.0,Cloudy,Concert,Pulchowk,142
+21,1,0,12.2,0.2,83.0,Clear,None,Bhaktapur,76
+23,3,1,23.5,0.8,46.0,Drizzle,None,Kalanki,152
+14,6,1,23.7,0.4,47.0,Cloudy,None,Jawalakhel,128
+14,3,1,22.3,0.0,62.0,Clear,None,Thamel,176
+18,3,0,26.1,0.9,42.0,Cloudy,Religious Event,Thamel,222
+1,4,1,34.5,0.4,73.0,Clear,None,Baneshwor,85
+4,5,1,28.9,4.0,55.0,Rainy,None,Koteshwor,223
+2,1,1,24.8,1.1,58.0,Cloudy,None,New Road,147
+17,6,0,20.7,1.3,77.0,Cloudy,None,Pashupatinath,140
+18,5,1,29.7,0.9,82.0,Cloudy,Religious Event,Pulchowk,237
+5,0,1,28.1,0.2,62.0,Clear,None,Koteshwor,112
+5,4,0,23.9,1.5,48.0,Drizzle,None,Baneshwor,135
+4,4,0,31.4,0.4,64.0,Cloudy,None,Pulchowk,50
+8,6,1,18.3,0.2,73.0,Foggy,None,Bhaktapur,224
+18,5,0,20.0,1.7,49.0,Cloudy,Religious Event,Durbar Marg,266
+15,1,0,23.7,0.9,54.0,Drizzle,Concert,Pashupatinath,174
+13,6,1,28.9,1.8,68.0,Cloudy,Concert,Durbar Marg,254
+18,5,1,22.0,0.2,44.0,Foggy,None,Baneshwor,220
+2,4,0,19.3,0.1,86.0,Cloudy,None,Koteshwor,94
+15,5,0,25.8,3.7,79.0,Drizzle,None,Bhaktapur,182
+16,6,1,13.3,0.1,83.0,Cloudy,Public Festival,Kalanki,26
+21,0,0,25.0,0.2,40.0,Cloudy,None,Pulchowk,104
+10,2,1,19.4,0.7,47.0,Cloudy,Public Festival,Pashupatinath,195
+21,5,0,21.9,0.2,44.0,Foggy,None,Bhaktapur,147
+10,4,0,10.6,0.2,50.0,Clear,None,Baneshwor,124
+16,0,1,24.8,1.2,63.0,Drizzle,Religious Event,Durbar Marg,313
+1,0,0,12.3,0.3,61.0,Foggy,Concert,Koteshwor,13
+2,6,0,26.4,15.4,78.0,Rainy,Concert,Pulchowk,232
+9,3,0,20.4,0.1,50.0,Cloudy,Religious Event,Pulchowk,179
+5,6,0,26.8,0.4,70.0,Clear,None,New Road,120
+1,2,1,22.5,0.0,41.0,Cloudy,None,Durbar Marg,138
+19,3,0,25.7,1.2,81.0,Drizzle,None,Kalanki,171
+6,4,0,18.7,2.6,45.0,Drizzle,None,Baneshwor,393
+8,6,1,,0.2,48.0,Cloudy,None,Thamel,248
+1,5,1,27.8,0.7,46.0,Drizzle,Public Festival,Koteshwor,212
+0,4,1,28.8,0.5,73.0,Cloudy,None,Baneshwor,126
+17,1,0,23.4,0.1,40.0,Foggy,Public Festival,Baneshwor,246
+18,4,1,36.5,0.4,78.0,Foggy,None,Thamel,214
+20,5,0,20.6,1.6,73.0,Cloudy,None,Pashupatinath,146
+9,5,0,29.0,0.2,70.0,Foggy,None,Kalanki,142
+21,1,1,29.9,5.9,84.0,Rainy,None,New Road,247
+14,1,1,19.3,0.2,51.0,,Religious Event,New Road,217
+6,1,0,26.1,0.2,54.0,Clear,Concert,Pashupatinath,204
+12,0,1,26.7,9.2,55.0,Drizzle,New Year Parade,Thamel,290
+10,0,1,15.1,,62.0,Cloudy,None,Jawalakhel,117
+6,0,0,22.1,0.5,74.0,Cloudy,None,Pashupatinath,118
+17,1,0,22.5,1.4,49.0,Drizzle,Public Festival,Thamel,266
+15,4,0,20.6,1.3,43.0,Drizzle,None,Thamel,158
+9,6,0,31.6,1.2,65.0,Drizzle,New Year Parade,Baneshwor,274
+3,3,0,13.7,0.3,73.0,Clear,None,Kalanki,82
+10,0,0,31.6,1.2,80.0,Drizzle,Concert,New Road,247
+2,0,1,26.4,0.0,40.0,Cloudy,None,New Road,134
+17,1,1,21.2,0.3,84.0,Foggy,None,Baneshwor,198
+20,4,1,28.4,1.2,55.0,Drizzle,None,Thamel,273
+0,1,0,23.8,0.1,57.0,Cloudy,Public Festival,Bhaktapur,138
+6,1,1,24.0,3.6,,Drizzle,None,Bhaktapur,213
+19,5,0,19.3,0.3,54.0,Foggy,None,Baneshwor,230
+20,6,1,31.9,0.3,48.0,Cloudy,None,Durbar Marg,206
+21,0,0,16.4,0.3,42.0,Clear,None,Bhaktapur,79
+19,2,0,30.6,0.8,76.0,Drizzle,None,Durbar Marg,189
+3,6,0,27.2,5.4,81.0,Drizzle,None,Thamel,198
+1,5,1,38.0,0.3,56.0,Clear,None,New Road,24
+1,0,0,15.2,0.9,80.0,Drizzle,Public Festival,Jawalakhel,152
+3,0,0,24.5,0.3,89.0,Foggy,None,Kalanki,66
+6,5,1,18.2,0.0,69.0,Clear,None,Baneshwor,206
+7,5,1,16.5,0.1,68.0,Cloudy,New Year Parade,Pashupatinath,291
+18,3,0,22.1,5.6,80.0,Rainy,None,Koteshwor,239
+14,1,1,27.0,0.0,42.0,Clear,None,Durbar Marg,171
+20,2,1,25.4,0.3,51.0,Cloudy,None,Koteshwor,153
+1,2,0,18.7,0.2,81.0,Cloudy,None,Bhaktapur,74
+10,1,1,27.3,0.3,57.0,Foggy,Concert,Koteshwor,242
+17,6,0,14.9,0.1,44.0,Cloudy,Public Festival,Durbar Marg,252
+18,3,1,29.3,0.3,82.0,Clear,None,Durbar Marg,266
+10,3,0,27.1,0.9,59.0,Drizzle,None,Thamel,135
+1,3,0,24.4,,86.0,Cloudy,None,Baneshwor,90
+14,3,0,10.5,0.3,60.0,Foggy,Public Festival,Durbar Marg,234
+4,2,1,17.4,0.5,88.0,Foggy,New Year Parade,Pashupatinath,195
+21,2,0,19.0,1.1,45.0,Drizzle,Public Festival,Bhaktapur,212
+22,3,0,32.3,1.4,73.0,Cloudy,New Year Parade,Baneshwor,196
+12,5,1,18.3,0.3,81.0,Cloudy,None,Pulchowk,140
+22,3,1,14.6,0.8,66.0,Cloudy,Public Festival,Koteshwor,195
+6,4,0,28.8,0.0,60.0,Cloudy,None,Durbar Marg,141
+10,5,0,36.3,0.5,58.0,Clear,None,New Road,148
+14,4,0,27.1,0.3,73.0,Cloudy,None,Jawalakhel,95
+22,0,0,24.9,0.0,,Cloudy,None,Baneshwor,114
+20,3,0,27.4,0.0,60.0,Cloudy,None,Pulchowk,119
+16,5,1,23.4,1.1,67.0,Drizzle,None,New Road,250
+14,3,0,28.2,6.3,51.0,Drizzle,None,New Road,161
+21,5,0,28.3,1.4,85.0,Cloudy,None,Kalanki,160
+5,2,0,16.0,0.7,66.0,Drizzle,None,Bhaktapur,111
+15,1,0,20.2,0.3,76.0,Cloudy,,Jawalakhel,95
+4,3,1,29.7,1.6,82.0,Cloudy,New Year Parade,Pulchowk,179
+6,0,0,21.5,0.2,85.0,Foggy,None,Kalanki,149
+18,2,1,24.8,1.4,55.0,Cloudy,None,Koteshwor,212
+4,6,1,23.6,0.2,41.0,Cloudy,None,New Road,167
+9,6,0,20.2,0.6,80.0,Cloudy,None,Bhaktapur,134
+19,1,1,29.2,0.3,79.0,Clear,Concert,Bhaktapur,246
+7,0,0,33.2,0.6,46.0,Drizzle,None,New Road,199
+5,1,0,38.8,0.1,71.0,Cloudy,None,Pashupatinath,54
+17,1,1,18.2,0.3,48.0,Clear,None,Pashupatinath,169
+4,3,1,17.6,0.3,77.0,Clear,Religious Event,Pulchowk,337
+18,5,0,18.2,2.2,70.0,Drizzle,Public Festival,Thamel,301
+4,5,0,23.3,0.1,41.0,Clear,None,Durbar Marg,114
+14,2,0,37.4,1.3,60.0,Drizzle,None,Durbar Marg,167
+18,4,0,21.0,0.0,68.0,Clear,None,Jawalakhel,149
+14,5,0,26.2,0.0,79.0,,None,Koteshwor,143
+19,4,0,26.1,0.0,69.0,Cloudy,None,Kalanki,155
+11,3,1,18.2,,75.0,Cloudy,None,Pulchowk,128
+14,6,0,19.1,1.2,58.0,Cloudy,Public Festival,Pashupatinath,190
+9,1,1,24.0,3.6,80.0,Rainy,None,Bhaktapur,286
+6,2,1,24.5,0.1,80.0,Clear,Public Festival,Baneshwor,210
+0,3,1,30.2,0.2,,Clear,None,Koteshwor,110
+4,1,0,28.5,0.1,64.0,Cloudy,None,Thamel,66
+9,6,1,23.5,1.5,48.0,Cloudy,,Thamel,214
+4,2,1,26.0,3.3,78.0,Rainy,Religious Event,Kalanki,222
+5,3,0,14.0,0.2,60.0,Clear,Public Festival,Baneshwor,147
+19,5,1,27.5,0.1,41.0,Foggy,None,Pulchowk,238
+20,5,1,12.9,0.5,52.0,Cloudy,None,Koteshwor,182
+0,4,1,28.85106236395853,3.3,55.0,Rainy,None,New Road,199
+10,3,0,37.7,1.1,54.0,Drizzle,None,New Road,167
+13,5,1,13.6,0.6,81.0,Cloudy,None,Baneshwor,148
+16,1,0,20.1,0.9,59.0,Drizzle,None,New Road,187
+21,6,1,27.2,0.6,53.0,Cloudy,None,Koteshwor,159
+11,6,0,11.2,2.5,47.0,Rainy,None,New Road,219
+15,3,1,23.7,1.0,54.0,Drizzle,None,Jawalakhel,171
+7,6,0,17.0,0.5,60.0,Cloudy,None,Baneshwor,162
+3,6,0,18.5,1.0,50.0,Cloudy,None,New Road,103
+4,6,1,38.7,0.6,81.0,Drizzle,New Year Parade,Baneshwor,242
+7,1,0,15.2,,42.0,Cloudy,None,Bhaktapur,154
+2,3,0,23.3,2.4,54.0,Rainy,Public Festival,Thamel,224
+6,0,0,,1.0,45.0,Cloudy,None,Pulchowk,114
+1,0,1,11.9,1.9,73.0,Drizzle,Concert,Koteshwor,213
+6,1,1,,0.5,,Clear,None,Pulchowk,173
+18,2,1,25.2,0.4,61.0,Foggy,Concert,Jawalakhel,268
+18,0,0,13.4,0.6,51.0,Drizzle,Religious Event,Bhaktapur,223
+17,0,0,24.4,0.7,50.0,Cloudy,None,Koteshwor,186
+5,3,0,15.7,0.7,57.0,Cloudy,Public Festival,Durbar Marg,159
+16,1,1,17.2,1.3,56.0,Cloudy,None,Baneshwor,190
+16,1,1,21.6,0.1,41.0,Foggy,None,Thamel,199
+2,2,1,19.5,0.3,67.0,Cloudy,None,Koteshwor,106
+23,2,1,25.0,1.7,42.0,Cloudy,None,Kalanki,136
+6,6,0,30.5,1.7,68.0,Cloudy,None,Pashupatinath,153
+21,0,1,19.3,1.8,57.0,Drizzle,None,Kalanki,175
+12,5,0,28.8,0.3,47.0,Clear,None,Durbar Marg,140
+10,1,1,17.9,0.6,85.0,Drizzle,Public Festival,Pulchowk,230
+22,6,1,29.1,2.3,73.0,Drizzle,None,Koteshwor,213
+12,3,1,15.0,0.2,50.0,Cloudy,None,Pulchowk,133
+15,3,0,24.9,0.5,69.0,Clear,None,Thamel,152
+2,3,0,23.3,0.2,46.0,Cloudy,None,New Road,76
+4,2,0,11.4,0.9,85.0,Cloudy,Concert,Pulchowk,113
+21,3,1,28.0,0.7,78.0,Cloudy,New Year Parade,Thamel,224
+13,0,1,19.7,0.0,75.0,Cloudy,Public Festival,Pashupatinath,170
+1,0,0,20.3,0.4,82.0,Foggy,None,Kalanki,68
+4,2,1,31.4,1.7,65.0,Drizzle,None,Pashupatinath,141
+21,4,1,23.3,1.9,59.0,Drizzle,None,Kalanki,162
+8,3,1,24.8,0.0,55.0,Cloudy,None,Thamel,209
+18,0,0,30.6,1.0,89.0,Cloudy,New Year Parade,New Road,244
+12,0,1,31.7,0.8,56.0,Cloudy,None,Thamel,147
+21,1,0,25.1,0.6,55.0,Cloudy,None,Baneshwor,95
+9,0,1,17.0,0.5,46.0,Clear,None,Thamel,215
+14,5,1,27.8,2.8,83.0,Drizzle,None,Pashupatinath,205
+18,0,1,25.0,2.6,70.0,Drizzle,None,Baneshwor,238
+15,0,0,32.3,0.9,49.0,Cloudy,None,New Road,103
+5,4,1,22.5,1.7,45.0,Cloudy,None,Baneshwor,173
+17,1,1,30.8,0.0,42.0,Clear,None,Koteshwor,328
+19,5,0,11.6,0.4,67.0,Foggy,None,Baneshwor,214
+18,6,1,29.5,0.1,64.0,Clear,None,Baneshwor,205
+20,6,1,33.8,0.1,55.0,Cloudy,Religious Event,Durbar Marg,277
+13,3,1,29.3,1.7,76.0,Drizzle,Concert,Koteshwor,258
+15,1,1,27.3,0.5,63.0,Foggy,None,Koteshwor,173
+13,4,0,23.3,0.2,85.0,Cloudy,None,Durbar Marg,116
+4,5,1,18.3,0.8,,Cloudy,None,Baneshwor,146
+20,1,1,26.6,0.6,59.0,Cloudy,None,Pulchowk,170
+20,4,0,26.8,0.2,59.0,Cloudy,None,Durbar Marg,154
+3,1,0,21.3,0.3,60.0,Clear,Religious Event,Pashupatinath,133
+15,4,1,31.6,0.9,43.0,Drizzle,None,Pulchowk,140
+4,0,1,26.8,0.4,48.0,Foggy,None,Thamel,109
+23,3,0,16.0,0.1,84.0,Clear,None,Pulchowk,94
+2,3,1,16.2,0.2,72.0,Cloudy,Concert,Durbar Marg,214
+3,4,0,21.2,0.8,87.0,Cloudy,Concert,Koteshwor,133
+3,6,1,33.0,1.5,47.0,Cloudy,Concert,Kalanki,231
+6,1,0,23.7,0.3,56.0,Clear,Public Festival,Kalanki,181
+8,6,0,19.8,1.0,,Cloudy,New Year Parade,New Road,247
+17,3,1,15.9,0.4,69.0,Cloudy,Concert,New Road,280
+15,5,1,37.4,0.4,57.0,Clear,None,Koteshwor,177
+1,6,0,16.2,0.4,85.0,Cloudy,None,Pulchowk,105
+20,5,1,15.9,0.2,47.0,Foggy,Public Festival,Kalanki,246
+0,3,1,31.9,0.0,86.0,Clear,Concert,Pulchowk,142
+6,6,0,28.6,1.8,81.0,Cloudy,Public Festival,Thamel,254
+8,6,0,26.8,3.5,79.0,Drizzle,Religious Event,Kalanki,272
+3,6,0,25.5,1.4,46.0,Drizzle,None,Koteshwor,158
+23,6,1,18.6,1.0,65.0,Drizzle,Concert,Pashupatinath,222
+20,1,0,26.1,5.5,73.0,Rainy,None,New Road,245
+18,0,0,29.3,0.0,89.0,Clear,None,Bhaktapur,153
+19,5,1,21.7,,54.0,Cloudy,None,Bhaktapur,197
+8,1,1,32.9,0.2,42.0,Clear,None,New Road,198
+5,3,1,24.0,1.2,59.0,Drizzle,Concert,Baneshwor,215
+14,1,1,15.7,0.9,81.0,Drizzle,None,Kalanki,133
+19,2,0,18.8,0.2,79.0,Cloudy,None,Koteshwor,189
+3,0,1,26.8,3.1,69.0,Drizzle,None,Durbar Marg,183
+6,6,1,28.3,1.6,67.0,Cloudy,None,Kalanki,174
+6,4,0,32.5,0.4,49.0,Foggy,Public Festival,Bhaktapur,207
+13,6,0,10.9,0.5,78.0,Cloudy,Concert,Koteshwor,176
+14,1,1,27.3,0.2,62.0,Clear,None,Bhaktapur,136
+10,5,1,17.5,0.1,50.0,Foggy,None,Kalanki,156
+23,4,1,16.0,0.4,64.0,Clear,None,Thamel,162
+10,1,1,27.7,0.9,47.0,Drizzle,None,Jawalakhel,144
+19,3,1,19.0,1.7,68.0,Cloudy,None,Jawalakhel,200
+1,4,0,37.6,0.4,87.0,Clear,None,New Road,131
+14,1,0,20.9,1.5,82.0,Cloudy,None,Baneshwor,148
+10,0,0,22.2,0.2,48.0,Cloudy,Public Festival,Pulchowk,135
+8,4,1,27.2,2.3,74.0,Drizzle,Religious Event,Pashupatinath,286
+4,4,1,24.2,0.1,59.0,Clear,None,Durbar Marg,118
+5,0,1,20.1,0.6,72.0,Drizzle,Public Festival,Baneshwor,201
+15,0,1,28.2,0.3,60.0,Foggy,None,Pashupatinath,146
+15,0,0,20.9,0.2,59.0,Cloudy,None,Pulchowk,107
+5,6,0,24.7,0.1,48.0,Foggy,Concert,Koteshwor,189
+0,4,0,25.7,1.3,86.0,Drizzle,None,Pashupatinath,125
+21,0,1,11.1,0.2,57.0,Cloudy,New Year Parade,Kalanki,197
+11,4,0,36.6,0.1,59.0,Clear,None,Pashupatinath,99
+22,5,1,23.7,7.7,49.0,,None,Thamel,226
+10,0,1,34.6,,68.0,Foggy,Concert,Durbar Marg,251
+1,6,1,36.7,0.8,83.0,Drizzle,Public Festival,Baneshwor,222
+12,2,0,17.1,0.3,67.0,Cloudy,None,Durbar Marg,124
+5,3,1,28.1,0.4,89.0,Foggy,Concert,Baneshwor,195
+9,3,1,27.9,0.1,47.0,Foggy,None,New Road,187
+21,0,1,29.2,1.1,85.0,Cloudy,None,Kalanki,170
+15,2,1,17.3,0.3,57.0,Cloudy,Concert,Kalanki,172
+20,3,0,18.9,0.4,48.0,Foggy,None,Pashupatinath,178
+21,1,0,26.0,0.5,77.0,Foggy,None,Jawalakhel,94
+2,2,1,18.4,0.9,79.0,Drizzle,Public Festival,Pulchowk,155
+4,1,1,,0.4,79.0,Foggy,None,Koteshwor,136
+1,4,0,21.0,0.5,64.0,Foggy,None,Kalanki,74
+0,2,0,28.4,0.9,57.0,Cloudy,None,Pulchowk,99
+11,2,0,,0.5,65.0,Clear,Public Festival,Bhaktapur,155
+5,6,1,14.3,0.0,64.0,Clear,None,Pulchowk,134
+10,4,1,18.3,1.8,87.0,Cloudy,None,Bhaktapur,136
+6,1,0,23.5,0.3,44.0,Foggy,None,Jawalakhel,152
+0,0,1,16.1,0.4,84.0,Clear,None,Pashupatinath,131
+14,5,1,20.7,0.0,83.0,Cloudy,None,Koteshwor,184
+11,5,1,31.9,0.8,61.0,Drizzle,None,Thamel,207
+6,0,0,26.2,1.2,68.0,Drizzle,None,Bhaktapur,161
+20,1,1,18.0,0.1,55.0,Clear,None,Pashupatinath,148
+4,3,1,18.3,0.4,61.0,Clear,None,Bhaktapur,89
+23,5,1,19.2,0.4,65.0,Cloudy,None,Pashupatinath,153
+18,1,0,24.3,0.2,60.0,Foggy,Public Festival,Thamel,275
+10,0,0,29.2,5.4,41.0,Drizzle,Religious Event,Thamel,262
+15,3,1,20.2,4.3,62.0,Rainy,New Year Parade,Kalanki,288
+18,2,0,33.6,1.3,89.0,Cloudy,New Year Parade,Pashupatinath,241
+19,5,1,28.1,0.7,83.0,Cloudy,None,Pulchowk,195
+23,1,1,24.4,0.1,82.0,Cloudy,None,Durbar Marg,166
+18,5,1,25.0,2.2,51.0,Rainy,Public Festival,Kalanki,331
+21,5,1,22.4,1.1,50.0,Drizzle,None,Pulchowk,206
+22,5,0,31.7,2.1,86.0,Rainy,None,Bhaktapur,195
+19,3,0,28.7,2.4,88.0,Drizzle,None,Durbar Marg,214
+17,0,0,27.9,0.1,73.0,Cloudy,None,Bhaktapur,364
+1,6,0,24.1,0.4,55.0,Cloudy,None,Durbar Marg,139
+3,4,0,24.0,2.1,77.0,Drizzle,Religious Event,Thamel,192
+17,2,0,14.0,0.1,79.0,Foggy,None,Pashupatinath,13
+3,6,0,23.6,0.2,77.0,Foggy,None,Baneshwor,97
+6,2,0,21.2,0.3,45.0,Foggy,None,Jawalakhel,122
+15,5,0,18.7,0.2,80.0,Foggy,None,Bhaktapur,129
+3,6,0,30.0,3.9,78.0,Drizzle,New Year Parade,Durbar Marg,240
+15,2,1,17.2,0.6,87.0,Drizzle,None,Kalanki,137
+11,5,0,22.5,0.5,65.0,,None,Durbar Marg,183
+4,6,1,19.7,0.7,80.0,Cloudy,Religious Event,Thamel,203
+14,1,0,19.9,0.7,80.0,Drizzle,None,Kalanki,130
+5,3,0,31.2,0.8,82.0,Drizzle,Concert,Koteshwor,380
+22,6,1,28.4,2.3,52.0,Drizzle,Religious Event,New Road,274
+11,0,1,28.1,0.1,42.0,Foggy,None,Durbar Marg,171
+17,4,1,37.0,0.2,,Foggy,None,Durbar Marg,252
+9,0,0,36.7,0.4,49.0,Cloudy,Concert,Jawalakhel,186
+17,2,0,19.1,0.3,81.0,Foggy,None,Jawalakhel,192
+10,6,0,22.4,,45.0,Drizzle,Religious Event,Durbar Marg,242
+9,5,1,20.5,0.2,83.0,Foggy,None,New Road,234
+8,5,1,20.9,0.1,60.0,Clear,New Year Parade,Pashupatinath,266
+9,4,0,26.8,0.6,52.0,Cloudy,Concert,New Road,217
+9,2,0,31.2,0.7,78.0,Drizzle,None,Jawalakhel,134
+18,1,1,18.2,1.6,88.0,Drizzle,None,Kalanki,220
+13,0,0,15.5,0.2,57.0,Cloudy,Public Festival,Durbar Marg,149
+14,0,1,30.3,1.4,65.0,Cloudy,Public Festival,Kalanki,224
+14,5,1,19.9,8.1,52.0,Rainy,None,Bhaktapur,223
+15,5,1,23.9,0.3,61.0,Foggy,None,Jawalakhel,156
+3,5,0,29.0,0.4,81.0,Cloudy,None,Bhaktapur,70
+17,2,0,24.4,0.6,77.0,Drizzle,None,Koteshwor,222
+9,0,0,17.7,,69.0,Cloudy,None,New Road,154
+9,2,1,23.8,0.2,42.0,Clear,None,Koteshwor,180
+13,0,1,24.1,0.3,50.0,Clear,None,Pashupatinath,142
+0,0,1,12.5,0.1,43.0,Clear,None,Koteshwor,130
+9,4,1,34.5,1.3,61.0,Cloudy,None,Koteshwor,195
+4,6,0,22.9,0.9,71.0,Cloudy,Concert,New Road,159
+2,6,1,28.1,0.2,41.0,Clear,Religious Event,Jawalakhel,178
+1,5,1,36.0,0.2,62.0,Foggy,None,Bhaktapur,123
+22,0,1,20.1,0.4,83.0,Foggy,None,Durbar Marg,171
+19,4,0,29.8,0.3,89.0,Cloudy,None,Thamel,202
+3,5,0,21.3,0.1,66.0,Cloudy,Concert,Koteshwor,169
+14,0,1,22.8,0.0,60.0,Foggy,None,Thamel,166
+10,3,0,21.3,3.4,56.0,Rainy,Religious Event,Kalanki,214
+14,2,1,29.0,1.0,71.0,Cloudy,None,Pulchowk,342
+9,1,0,24.7,0.0,49.0,Clear,None,Kalanki,118
+21,1,0,31.1,0.2,60.0,Clear,None,Thamel,312
+10,1,1,38.1,0.3,56.0,Cloudy,None,Baneshwor,145
+1,1,0,16.6,1.5,43.0,Cloudy,None,Jawalakhel,69
+12,0,1,14.8,0.1,79.0,Cloudy,None,Kalanki,114
+2,3,0,19.7,2.0,46.0,Drizzle,New Year Parade,Pulchowk,177
+17,4,0,23.2,0.0,87.0,Foggy,Concert,Pulchowk,217
+18,3,1,13.7,1.0,48.0,Drizzle,Concert,New Road,318
+17,1,0,31.1,4.8,80.0,Drizzle,None,Pashupatinath,206
+19,2,0,23.3,0.1,54.0,Clear,Public Festival,Pulchowk,202
+19,2,1,27.9,0.4,47.0,Foggy,None,Jawalakhel,173
+9,0,0,20.4,0.1,55.0,Cloudy,None,Baneshwor,166
+4,5,1,28.4,2.1,47.0,Rainy,None,New Road,205
+21,2,1,25.7,0.2,58.0,Cloudy,None,New Road,152
+10,1,1,25.5,1.6,87.0,Drizzle,Concert,Thamel,263
+19,3,0,15.3,0.0,48.0,Foggy,None,Jawalakhel,173
+10,5,0,36.8,0.2,68.0,Clear,None,Koteshwor,126
+12,4,0,12.1,0.7,45.0,Drizzle,Public Festival,Baneshwor,202
+11,6,1,39.6,0.2,78.0,Cloudy,None,Thamel,197
+3,3,1,17.9,0.1,86.0,Cloudy,None,Thamel,102
+8,5,1,28.8,1.1,71.0,Drizzle,Religious Event,Durbar Marg,316
+7,3,1,19.5,0.2,47.0,Cloudy,None,Koteshwor,183
+6,0,0,26.4,3.4,59.0,Rainy,Public Festival,Bhaktapur,250
+17,1,0,13.6,0.2,72.0,Foggy,None,Baneshwor,179
+4,2,0,32.0,0.6,58.0,Drizzle,New Year Parade,Jawalakhel,142
+19,2,1,17.0,0.8,49.0,Cloudy,None,Thamel,218
+10,3,1,22.2,1.1,57.0,Drizzle,Public Festival,Pashupatinath,218
+11,4,0,15.8,0.5,52.0,Clear,None,Kalanki,122
+17,3,1,15.8,0.0,47.0,Cloudy,None,Baneshwor,191
+18,6,0,28.7,0.0,64.0,Foggy,None,Baneshwor,201
+7,1,0,22.5,0.2,86.0,Cloudy,None,Baneshwor,179
+0,3,1,18.2,1.1,67.0,Cloudy,Concert,Baneshwor,182
+15,1,1,18.0,0.1,48.0,Cloudy,None,Durbar Marg,156
+2,6,1,15.6,0.7,56.0,Cloudy,None,Baneshwor,143
+1,0,1,39.0,0.7,69.0,Drizzle,New Year Parade,Pashupatinath,176
+1,2,1,13.4,0.7,85.0,Drizzle,New Year Parade,Pulchowk,154
+12,3,0,23.9,0.8,88.0,Drizzle,New Year Parade,Pashupatinath,176
+12,3,1,15.3,1.2,68.0,Cloudy,New Year Parade,Pashupatinath,166
+16,2,0,21.4,0.8,57.0,Drizzle,None,Baneshwor,187
+18,6,0,20.4,0.8,87.0,Cloudy,None,Pashupatinath,166
+23,4,1,24.3,0.7,,Drizzle,None,Thamel,180
+1,1,1,18.7,1.0,73.0,Cloudy,None,Jawalakhel,111
+4,1,1,29.0,0.7,57.0,Cloudy,None,Thamel,107
+16,4,0,21.2,0.4,50.0,Clear,None,Jawalakhel,137
+1,3,1,19.4,,64.0,Drizzle,None,Durbar Marg,136
+2,2,0,30.6,1.5,75.0,Cloudy,None,New Road,76
+18,4,1,25.0,0.3,46.0,Cloudy,None,Baneshwor,211
+14,6,0,29.7,1.6,47.0,Drizzle,Concert,Durbar Marg,237
+14,4,0,25.9,0.5,76.0,Cloudy,None,Kalanki,132
+6,3,0,19.7,0.0,84.0,Cloudy,None,New Road,167
+0,4,0,16.8,0.2,80.0,Cloudy,None,Koteshwor,60
+11,0,0,22.1,1.0,57.0,Drizzle,None,Durbar Marg,177
+8,5,0,37.4,0.0,78.0,Foggy,,Durbar Marg,210
+0,1,1,16.5,0.1,75.0,Clear,Concert,Kalanki,165
+20,6,0,30.7,0.5,49.0,Clear,None,Durbar Marg,189
+11,6,1,27.9,0.5,61.0,Foggy,Public Festival,Baneshwor,216
+3,1,0,29.3,0.6,86.0,Drizzle,None,New Road,94
+10,4,1,15.8,0.6,46.0,Drizzle,Concert,Jawalakhel,217
+9,6,0,26.1,0.4,68.0,Clear,None,Pulchowk,132
+4,6,1,20.7,0.5,88.0,Foggy,None,Pashupatinath,135
+21,4,0,25.9,1.3,78.0,Cloudy,Religious Event,Pashupatinath,160
+16,3,0,33.3,0.5,70.0,Foggy,None,Pashupatinath,145
+22,3,1,,0.4,56.0,Foggy,None,Koteshwor,143
+20,0,0,27.1,0.1,44.0,Clear,None,Durbar Marg,161
+12,1,1,24.1,2.1,61.0,Drizzle,None,New Road,211
+8,4,0,20.2,1.4,86.0,Drizzle,None,Jawalakhel,169
+11,1,0,25.0,0.8,76.0,Cloudy,None,Pashupatinath,99
+13,3,1,22.7,5.1,40.0,Drizzle,None,Thamel,206
+5,3,0,,0.7,64.0,Drizzle,None,Baneshwor,145
+9,6,0,24.7,0.3,61.0,Clear,None,Baneshwor,175
+11,0,0,21.5,,81.0,Clear,Religious Event,Pulchowk,154
+23,6,1,22.6,0.7,43.0,Drizzle,Religious Event,Thamel,255
+9,2,1,26.1,0.3,41.0,Cloudy,New Year Parade,Pashupatinath,232
+20,4,0,21.7,,41.0,Drizzle,None,Durbar Marg,196
+15,1,1,24.3,1.7,68.0,,Religious Event,Durbar Marg,221
+13,6,1,16.6,0.2,44.0,Cloudy,None,Jawalakhel,133
+0,2,0,26.5,1.7,88.0,Cloudy,New Year Parade,Pashupatinath,149
+21,6,1,34.0,0.2,71.0,Clear,None,Kalanki,170
+22,4,1,29.1,0.3,77.0,Foggy,None,Thamel,160
+4,1,1,30.9,0.1,64.0,Cloudy,None,Kalanki,77
+2,4,1,28.7,0.5,67.0,Cloudy,None,Koteshwor,103
+14,5,1,22.8,0.4,65.0,,None,Jawalakhel,136
+5,0,1,11.5,0.0,88.0,Clear,None,Kalanki,120
+9,1,0,21.6,0.6,86.0,Drizzle,None,New Road,155
+16,0,0,31.5,0.1,69.0,Cloudy,None,Baneshwor,137
+4,4,1,30.3,2.1,84.0,Rainy,None,Durbar Marg,206
+4,6,0,32.5,0.1,55.0,Cloudy,Public Festival,Bhaktapur,156
+19,4,1,19.5,0.1,77.0,Foggy,Public Festival,Pulchowk,271
+6,0,0,24.6,0.5,70.0,Clear,Concert,Jawalakhel,188
+10,4,1,24.6,0.3,89.0,Cloudy,None,Baneshwor,146
+9,5,1,24.2,0.1,50.0,Foggy,Religious Event,Kalanki,243
+19,6,0,25.9,0.0,41.0,Clear,None,Koteshwor,217
+23,3,1,24.2,3.4,84.0,Rainy,None,Kalanki,261
+22,0,0,28.7,0.2,81.0,Cloudy,Religious Event,Baneshwor,167
+22,5,0,19.9,5.5,77.0,Drizzle,New Year Parade,New Road,267
+2,6,0,27.3,,53.0,Cloudy,None,Pulchowk,111
+6,4,0,22.7,2.4,78.0,Rainy,None,Pashupatinath,194
+12,2,1,16.0,0.2,54.0,Cloudy,None,Pulchowk,142
+3,5,0,26.1,2.0,72.0,Cloudy,None,Baneshwor,143
+2,4,0,24.1,4.1,49.0,Rainy,None,Pulchowk,127
+5,1,0,24.2,0.1,56.0,Clear,None,Jawalakhel,61
+23,3,0,19.1,0.3,77.0,Foggy,Religious Event,Bhaktapur,196
+14,2,0,18.4,0.0,54.0,Foggy,None,Jawalakhel,95
+6,3,0,15.3,0.3,42.0,Cloudy,Public Festival,Thamel,213
+19,0,0,26.2,,47.0,Rainy,Religious Event,Durbar Marg,335
+6,0,0,23.9,2.4,60.0,Rainy,Religious Event,Durbar Marg,290
+21,5,0,22.6,,74.0,Clear,Concert,Bhaktapur,180
+1,3,0,27.4,1.9,61.0,Cloudy,None,Durbar Marg,116
+19,1,1,25.0,4.8,75.0,Rainy,None,Baneshwor,290
+11,2,0,23.0,0.3,63.0,Cloudy,New Year Parade,Kalanki,165
+6,3,0,15.8,1.7,74.0,Cloudy,None,New Road,163
+1,0,0,25.7,1.1,83.0,Cloudy,Public Festival,Baneshwor,164
+22,4,0,24.1,0.9,67.0,Drizzle,None,Kalanki,97
+21,6,0,29.4,1.0,55.0,,None,New Road,176
+21,3,0,23.9,0.1,54.0,Clear,None,Koteshwor,122
+14,3,0,13.4,0.1,56.0,Clear,None,Baneshwor,147
+9,1,1,29.1,0.2,89.0,Foggy,None,Bhaktapur,150
+11,3,1,28.4,0.3,75.0,Clear,None,Thamel,164
+7,5,1,39.7,0.0,44.0,Clear,None,Thamel,220
+16,6,1,23.7,0.0,41.0,Clear,None,New Road,224
+10,1,0,21.6,0.1,63.0,Foggy,Concert,Koteshwor,175
+12,4,1,15.4,,40.0,,None,Baneshwor,179
+15,0,0,21.4,1.1,61.0,Drizzle,Concert,Baneshwor,199
+5,4,0,20.8,1.1,84.0,Drizzle,None,Pashupatinath,149
+9,1,0,20.0,0.5,86.0,Cloudy,None,Durbar Marg,155
+9,2,1,21.8,0.2,87.0,Cloudy,Public Festival,Baneshwor,243
+11,3,1,17.1,0.4,54.0,,None,Jawalakhel,119
+19,5,1,30.0,0.0,68.0,Cloudy,None,Kalanki,176
+13,6,0,21.7,0.1,61.0,Foggy,None,Jawalakhel,109
+23,1,1,22.4,0.2,55.0,Cloudy,None,Pulchowk,131
+12,4,1,24.5,1.4,56.0,Cloudy,None,Pashupatinath,162
+6,1,0,10.1,0.8,87.0,Drizzle,Religious Event,Pashupatinath,212
+12,3,1,21.8,0.1,88.0,Cloudy,None,Koteshwor,145
+2,3,0,13.9,0.3,74.0,Cloudy,Concert,Durbar Marg,155
+13,2,1,28.3,10.8,54.0,Drizzle,Public Festival,Kalanki,274
+23,1,0,23.7,0.4,88.0,Clear,Religious Event,Thamel,229
+22,5,0,37.1,0.3,70.0,Foggy,None,Bhaktapur,138
+8,1,0,20.4,0.4,89.0,Clear,Public Festival,Kalanki,192
+22,4,0,24.2,0.2,78.0,Cloudy,None,Kalanki,94
+8,5,1,22.9,1.1,79.0,Cloudy,New Year Parade,Baneshwor,283
+20,4,1,22.3,0.8,68.0,Cloudy,Public Festival,Pulchowk,231
+0,1,1,13.6,0.1,65.0,Clear,None,Kalanki,91
+16,3,1,21.7,0.0,72.0,Clear,None,Bhaktapur,116
+22,1,0,31.5,1.7,,,None,Baneshwor,173
+14,4,0,17.1,0.4,83.0,Clear,None,Bhaktapur,129
+6,2,1,23.2,0.2,62.0,Foggy,New Year Parade,Bhaktapur,239
+2,2,0,23.5,4.0,52.0,Rainy,None,New Road,153
+0,4,0,30.5,6.8,62.0,Drizzle,New Year Parade,Thamel,191
+1,2,0,14.8,0.4,74.0,Clear,None,Thamel,114
+12,4,1,18.7,0.1,59.0,Cloudy,Public Festival,New Road,206
+9,0,0,19.6,8.4,81.0,Drizzle,None,Thamel,221
+10,6,0,27.1,0.2,64.0,Foggy,None,Koteshwor,345
+10,6,0,14.6,1.8,60.0,Cloudy,Public Festival,Bhaktapur,191
+0,4,0,28.9,0.4,89.0,Foggy,Concert,New Road,181
+14,4,1,28.0,,44.0,Drizzle,None,New Road,188
+0,5,1,20.2,0.0,69.0,Foggy,None,Pashupatinath,362
+12,5,0,36.8,0.0,82.0,Cloudy,Public Festival,Baneshwor,210
+23,3,1,21.9,0.1,46.0,Foggy,,Jawalakhel,136
+18,6,0,24.3,0.4,46.0,Cloudy,Religious Event,Jawalakhel,213
+14,1,1,14.3,0.1,50.0,Cloudy,Concert,Durbar Marg,244
+6,1,0,13.3,0.2,59.0,Cloudy,New Year Parade,Bhaktapur,174
+10,3,1,29.6,1.5,80.0,Cloudy,New Year Parade,Bhaktapur,192
+17,5,1,17.6,0.8,82.0,Cloudy,New Year Parade,New Road,276
+12,5,1,29.8,0.9,74.0,Drizzle,None,Baneshwor,189
+9,0,0,20.5,0.0,60.0,Cloudy,Concert,Baneshwor,202
+18,2,0,26.6,0.6,78.0,Cloudy,None,Thamel,194
+9,0,0,22.1,1.2,76.0,Cloudy,None,New Road,166
+21,6,0,25.4,2.2,51.0,Rainy,None,Jawalakhel,196
+14,2,0,38.3,0.1,77.0,Clear,None,Pashupatinath,129
+4,4,1,23.5,0.2,63.0,Foggy,New Year Parade,Koteshwor,202
+10,2,0,37.8,0.4,71.0,Foggy,None,Durbar Marg,117
+15,2,1,17.8,0.0,51.0,Cloudy,None,Durbar Marg,130
+23,6,0,12.7,0.4,56.0,Clear,Public Festival,Pulchowk,183
+21,6,0,13.9,0.3,46.0,Foggy,None,Kalanki,125
+21,3,1,28.9,3.3,78.0,Drizzle,None,Pulchowk,189
+9,5,0,19.6,2.1,81.0,Rainy,None,Koteshwor,252
+1,6,1,24.4,1.5,41.0,Drizzle,None,Pashupatinath,174
+21,3,0,28.82615065939944,0.1,64.0,,None,Bhaktapur,85
+6,5,0,32.8,0.0,61.0,,New Year Parade,Bhaktapur,225
+12,3,0,12.0,0.6,79.0,Drizzle,None,Pashupatinath,97
+5,0,0,23.3,0.1,47.0,Foggy,,Bhaktapur,81
+20,5,1,22.0,0.1,72.0,Clear,None,Kalanki,195
+15,2,0,30.2,3.5,71.0,Rainy,Public Festival,Pulchowk,223
+20,5,1,27.7,1.4,70.0,Drizzle,None,Baneshwor,230
+3,3,0,22.5,0.6,45.0,Cloudy,None,Baneshwor,71
+18,1,1,26.9,0.8,89.0,Cloudy,None,Bhaktapur,194
+3,2,0,19.0,0.2,86.0,Cloudy,New Year Parade,Kalanki,136
+17,6,1,24.6,1.9,43.0,Drizzle,Concert,Baneshwor,332
+5,6,0,22.3,,72.0,Foggy,None,New Road,135
+3,0,0,29.7,1.2,61.0,Drizzle,None,Pulchowk,96
+1,0,0,20.8,0.2,81.0,Cloudy,Concert,Kalanki,119
+21,0,0,21.1,0.3,63.0,Clear,Religious Event,Jawalakhel,373
+15,5,1,38.6,0.5,55.0,Foggy,,Durbar Marg,183
+22,0,0,29.6,0.2,63.0,,None,Pulchowk,105
+6,1,0,27.1,0.6,73.0,Cloudy,None,Koteshwor,130
+13,0,1,26.3,0.1,72.0,Cloudy,None,Bhaktapur,143
+12,3,0,20.8,,83.0,Foggy,None,Bhaktapur,113
+17,1,0,29.2,0.0,73.0,Foggy,Concert,New Road,269
+18,5,0,29.5,0.6,61.0,Drizzle,None,Kalanki,199
+12,0,0,12.9,,85.0,Cloudy,None,Baneshwor,96
+21,4,1,22.3,0.7,42.0,Cloudy,None,New Road,156
+10,6,1,20.1,0.4,44.0,Clear,None,Baneshwor,192
+12,1,1,21.3,0.4,49.0,Clear,None,Pulchowk,127
+18,6,1,10.9,0.4,82.0,Foggy,None,Koteshwor,227
+9,4,1,10.3,0.0,68.0,Clear,None,Kalanki,151
+5,2,1,22.9,1.8,53.0,,,Jawalakhel,154
+22,1,0,15.4,0.7,71.0,Cloudy,None,Pulchowk,123
+1,5,1,25.1,0.1,57.0,Foggy,None,Pashupatinath,137
+5,3,1,19.8,0.3,73.0,Foggy,None,Kalanki,92
+16,5,0,22.1,0.8,68.0,Drizzle,Public Festival,New Road,266
+2,5,0,19.3,0.8,75.0,Drizzle,Concert,Koteshwor,199
+1,0,1,22.0,2.0,55.0,Drizzle,Public Festival,Jawalakhel,206
+23,1,1,31.4,0.1,68.0,Foggy,New Year Parade,Kalanki,212
+0,4,0,12.6,0.1,64.0,Foggy,None,Jawalakhel,67
+23,2,0,23.7,0.1,47.0,Foggy,None,Bhaktapur,115
+21,6,0,28.7,0.1,72.0,Clear,None,Bhaktapur,149
+16,2,0,21.3,0.3,74.0,Cloudy,None,New Road,177
+3,2,0,14.6,0.3,60.0,Cloudy,None,Pulchowk,73
+8,1,0,31.8,0.7,54.0,Drizzle,New Year Parade,Pashupatinath,248
+19,6,1,13.8,1.2,53.0,Cloudy,None,Pashupatinath,190
+10,2,1,23.4,0.1,72.0,Clear,None,Bhaktapur,134
+12,2,0,24.2,,55.0,Cloudy,None,Baneshwor,127
+16,4,0,20.6,0.7,44.0,Drizzle,New Year Parade,Bhaktapur,230
+21,2,0,20.0,0.3,72.0,Cloudy,None,New Road,124
+13,1,1,13.0,0.1,48.0,Cloudy,Public Festival,Bhaktapur,210
+4,2,1,18.1,0.6,74.0,Cloudy,Concert,Baneshwor,156
+6,2,0,24.4,0.2,41.0,Cloudy,None,New Road,169
+1,1,0,26.0,3.6,,Drizzle,None,Pashupatinath,118
+17,3,0,23.3,0.6,73.0,Cloudy,None,Kalanki,133
+4,0,0,22.0,0.1,79.0,Clear,None,Jawalakhel,81
+0,6,0,23.7,0.2,71.0,Foggy,Public Festival,Koteshwor,154
+23,0,1,22.3,2.9,86.0,Drizzle,None,Baneshwor,166
+13,1,0,29.1,0.1,83.0,Clear,None,Baneshwor,111
+8,5,0,18.9,0.6,85.0,Drizzle,None,Baneshwor,227
+22,5,0,24.5,0.6,52.0,Drizzle,None,Bhaktapur,166
+12,0,1,17.2,0.9,51.0,Drizzle,None,Koteshwor,153
+6,0,0,27.1,1.0,69.0,Cloudy,None,Durbar Marg,151
+7,2,1,29.5,14.7,50.0,Rainy,None,Thamel,286
+9,0,1,25.3,0.5,88.0,Cloudy,Public Festival,Durbar Marg,245
+10,0,0,21.9,0.1,88.0,,None,New Road,147
+6,2,1,39.3,0.1,54.0,Foggy,None,Bhaktapur,165
+8,3,1,36.3,0.2,44.0,Cloudy,None,Thamel,202
+21,4,0,26.8,2.0,71.0,Cloudy,Religious Event,Koteshwor,182
+16,4,1,29.8,0.9,54.0,Cloudy,None,Kalanki,150
+8,6,0,39.955524620495815,1.0,52.0,Cloudy,None,Kalanki,185
+3,0,0,16.1,0.0,46.0,Foggy,None,Baneshwor,110
+2,4,1,29.9,0.9,62.0,Cloudy,Concert,Jawalakhel,157
+23,1,0,25.6,0.7,48.0,Drizzle,None,Pulchowk,145
+17,2,1,19.0,0.9,66.0,Drizzle,New Year Parade,Pashupatinath,244
+13,4,0,29.9,0.3,80.0,Foggy,None,Bhaktapur,135
+9,0,0,23.9,1.1,60.0,Cloudy,None,Jawalakhel,140
+16,0,0,26.5,2.0,60.0,Cloudy,None,Kalanki,134
+12,4,1,26.0,0.2,65.0,Clear,None,Koteshwor,144
+6,4,0,20.3,6.4,82.0,Drizzle,None,Durbar Marg,206
+9,5,1,21.4,0.1,40.0,Clear,None,Jawalakhel,195
+7,2,0,15.3,0.4,62.0,Cloudy,Religious Event,Thamel,236
+20,1,0,16.3,0.6,62.0,Drizzle,None,Koteshwor,170
+11,2,0,34.6,0.1,80.0,Foggy,,Koteshwor,114
+0,0,1,23.9,0.6,79.0,Drizzle,Concert,Baneshwor,177
+0,6,1,18.6,0.5,81.0,Foggy,Concert,Pulchowk,196
+0,4,0,23.8,0.6,83.0,Cloudy,Concert,Pashupatinath,116
+7,2,1,22.3,0.1,71.0,Foggy,None,Kalanki,224
+4,3,0,23.0,10.9,64.0,Drizzle,None,Pashupatinath,161
+2,3,0,30.8,3.2,62.0,Rainy,Concert,Durbar Marg,216
+18,3,0,34.4,0.4,64.0,Clear,None,Bhaktapur,152
+23,0,0,32.16113415980556,0.0,43.0,Cloudy,None,Baneshwor,116
+13,1,1,21.4,4.9,56.0,Rainy,Concert,Thamel,269
+19,0,1,31.3,,71.0,Drizzle,None,Thamel,238
+20,0,0,20.6,0.1,71.0,Clear,None,Koteshwor,151
+0,6,0,16.7,0.8,51.0,Cloudy,New Year Parade,Durbar Marg,170
+4,3,1,28.9,0.6,60.0,Cloudy,None,Bhaktapur,77
+7,0,1,17.8,0.0,89.0,Clear,New Year Parade,Jawalakhel,226
+9,0,1,23.8,,88.0,Clear,New Year Parade,Durbar Marg,264
+13,3,0,23.5,0.5,52.0,Foggy,None,Kalanki,128
+21,5,0,27.4,1.9,84.0,Drizzle,Concert,Baneshwor,255
+9,2,0,,0.2,52.0,Clear,None,Baneshwor,163
+1,4,0,18.2,0.1,54.0,Cloudy,None,Koteshwor,101
+17,2,0,31.00364030989233,1.1,77.0,Drizzle,Religious Event,Pashupatinath,248
+9,4,1,28.2,0.1,40.0,Clear,None,Pashupatinath,140
+21,2,1,10.1,0.6,81.0,Drizzle,Concert,Bhaktapur,196
+10,1,1,20.1,0.3,79.0,Foggy,Public Festival,Baneshwor,217
+3,4,1,32.5,0.2,58.0,,None,Bhaktapur,101
+5,6,1,35.4,0.8,,Cloudy,None,Pashupatinath,113
+22,3,1,26.6,0.3,84.0,Foggy,Public Festival,Kalanki,213
+17,3,1,28.6,0.0,86.0,Cloudy,None,Kalanki,187
+16,4,0,13.0,0.8,82.0,Drizzle,None,Durbar Marg,188
+0,2,1,,1.5,42.0,Drizzle,None,New Road,171
+11,6,0,31.5,0.5,,Cloudy,None,Jawalakhel,102
+13,1,0,29.4,0.0,47.0,Clear,New Year Parade,Bhaktapur,165
+12,5,0,31.1,2.2,81.0,Drizzle,None,Baneshwor,180
+21,4,0,18.2,1.6,62.0,Drizzle,None,New Road,163
+4,0,0,20.3,0.3,78.0,Clear,None,Kalanki,69
+4,6,0,24.8,0.3,72.0,Foggy,None,Jawalakhel,102
+22,2,1,26.6,0.3,88.0,Foggy,None,Thamel,173
+9,0,0,17.8,0.0,71.0,Foggy,None,Bhaktapur,151
+16,1,0,29.4,7.7,65.0,Drizzle,Public Festival,Jawalakhel,230
+6,4,1,24.6,0.1,70.0,Cloudy,None,Pashupatinath,172
+16,2,0,24.4,2.8,46.0,Rainy,None,Baneshwor,234
+16,3,0,16.3,0.3,82.0,Cloudy,None,Durbar Marg,185
+12,1,0,30.0,0.2,44.0,Cloudy,None,Kalanki,108
+12,1,0,22.6,0.6,45.0,Cloudy,None,Baneshwor,114
+3,0,1,32.5,0.2,79.0,Clear,None,Bhaktapur,109
+17,0,0,18.5,0.6,83.0,Drizzle,Religious Event,Durbar Marg,246
+17,1,0,16.9,1.0,69.0,Cloudy,None,Koteshwor,167
+18,0,1,12.4,0.6,77.0,Drizzle,None,Pulchowk,189
+0,2,1,19.5,1.4,80.0,Drizzle,None,Kalanki,140
+23,2,0,24.3,0.4,59.0,Cloudy,None,Jawalakhel,111
+3,4,0,22.7,0.3,63.0,Foggy,Public Festival,Koteshwor,178
+1,2,0,27.5,0.3,56.0,Foggy,None,Baneshwor,99
+22,1,0,22.4,0.4,51.0,Foggy,None,Jawalakhel,113
+16,5,1,22.7,0.2,51.0,Clear,None,New Road,231
+19,6,1,24.2,0.2,48.0,Foggy,Public Festival,Durbar Marg,276
+6,4,0,15.5,0.2,67.0,Foggy,None,Pashupatinath,134
+3,6,0,23.3,0.2,62.0,Cloudy,None,Baneshwor,103
+15,0,1,25.2,0.1,62.0,Clear,Concert,Baneshwor,220
+17,2,0,21.2,0.1,50.0,Foggy,Religious Event,Kalanki,215
+20,2,0,30.5395657231726,0.5,47.0,Foggy,New Year Parade,Baneshwor,229
+8,6,1,26.4,0.1,75.0,Clear,Public Festival,Thamel,294
+11,6,1,28.9,0.8,68.0,Cloudy,Concert,Pashupatinath,379
+10,2,0,20.9,2.7,42.0,Drizzle,None,Thamel,169
+19,5,0,,0.2,76.0,Foggy,New Year Parade,Bhaktapur,251
+3,2,1,19.8,1.2,46.0,Cloudy,Concert,Kalanki,174
+14,5,0,21.6,0.1,87.0,,None,Jawalakhel,100
+14,0,0,29.6,0.2,86.0,,None,Kalanki,89
+13,1,1,34.0,0.5,89.0,Clear,None,Koteshwor,159
+15,1,1,14.0,0.6,42.0,Cloudy,None,Jawalakhel,130
+4,3,0,19.5,0.1,54.0,Cloudy,None,Koteshwor,107
+12,0,1,,2.8,66.0,Drizzle,None,Durbar Marg,202
+0,6,1,38.7,0.5,80.0,Cloudy,None,Baneshwor,121
+4,0,1,24.5,0.9,45.0,Drizzle,None,Pashupatinath,124
+13,4,0,23.4,0.4,64.0,Clear,New Year Parade,Kalanki,170
+10,6,1,24.4,1.5,68.0,Drizzle,None,Kalanki,185
+15,3,0,18.9,0.4,41.0,Cloudy,Public Festival,Thamel,190
+17,6,0,21.2,0.6,46.0,Drizzle,None,New Road,220
+0,1,1,19.5,0.1,58.0,Cloudy,New Year Parade,Kalanki,159
+8,4,0,21.6,1.3,60.0,Drizzle,None,Koteshwor,206
+3,0,0,27.5,0.4,66.0,Cloudy,Concert,Koteshwor,147
+12,1,1,23.4,0.1,49.0,Clear,New Year Parade,New Road,238
+11,0,1,24.2,0.1,88.0,Foggy,New Year Parade,Pashupatinath,179
+20,3,1,18.3,3.2,79.0,Drizzle,,Jawalakhel,198
+13,4,1,12.2,0.6,72.0,Drizzle,None,New Road,178
+5,4,0,29.0,5.5,74.0,Drizzle,None,Kalanki,112
+20,2,0,22.6,0.1,43.0,Clear,None,Thamel,150
+19,3,0,27.8,1.0,86.0,Drizzle,None,Jawalakhel,164
+18,6,0,39.0,0.1,56.0,Cloudy,None,Pashupatinath,173
+17,3,0,21.0,0.0,64.0,Cloudy,Religious Event,Pashupatinath,206
+13,6,1,15.3,0.7,80.0,Cloudy,Religious Event,Pulchowk,195
+21,2,1,20.1,0.9,58.0,Drizzle,None,Kalanki,160
+1,0,0,25.6,0.1,58.0,Cloudy,Religious Event,New Road,148
+5,4,1,16.6,0.5,46.0,Foggy,Concert,Koteshwor,209
+20,3,0,30.8,1.6,48.0,,Public Festival,Bhaktapur,202
+12,2,0,23.3,3.7,72.0,Rainy,None,Bhaktapur,183
+16,0,1,37.9,1.3,44.0,Drizzle,Concert,Baneshwor,285
+2,0,1,18.2,0.7,77.0,Drizzle,None,Jawalakhel,102
+2,4,1,22.0,0.6,44.0,Drizzle,Religious Event,Bhaktapur,185
+7,5,0,29.3,0.1,56.0,Clear,None,Durbar Marg,204
+23,6,1,31.0,0.5,73.0,Foggy,None,Baneshwor,181
+4,5,0,22.5,0.1,46.0,Clear,None,Koteshwor,318
+9,2,0,24.6,0.9,65.0,Drizzle,None,New Road,182
+6,3,0,31.7,0.2,55.0,Clear,None,Pashupatinath,109
+20,0,0,31.0,0.1,67.0,Cloudy,Public Festival,Bhaktapur,204
+5,2,0,23.9,0.5,52.0,Foggy,None,Koteshwor,115
+1,0,1,23.9,0.9,68.0,,New Year Parade,Bhaktapur,148
+16,5,1,21.4,0.6,50.0,Drizzle,None,Jawalakhel,215
+0,4,0,21.5,1.7,62.0,Cloudy,None,Durbar Marg,117
+0,2,0,17.1,0.2,87.0,Clear,Concert,Pulchowk,142
+21,5,1,24.1,0.2,65.0,Clear,New Year Parade,Pulchowk,205
+17,5,1,30.3,0.9,44.0,Cloudy,None,Kalanki,194
+6,2,0,25.9,0.2,79.0,Foggy,Religious Event,Kalanki,189
+3,4,1,26.7,0.2,62.0,Clear,Public Festival,Kalanki,117
+14,3,1,27.5,0.2,66.0,Foggy,None,Kalanki,137
+13,1,1,30.5,0.6,53.0,,None,Thamel,202
+16,2,1,25.6,1.4,76.0,Cloudy,None,Baneshwor,222
+5,6,1,18.4,1.9,65.0,Drizzle,None,Baneshwor,194
+6,5,1,30.9,0.2,44.0,Clear,New Year Parade,Thamel,256
+10,5,0,21.1,0.0,75.0,Clear,None,New Road,118
+7,4,0,25.5,1.4,52.0,Cloudy,None,Jawalakhel,159
+6,0,1,12.8,0.3,54.0,Foggy,Public Festival,Kalanki,237
+10,6,1,18.7,0.5,72.0,Clear,None,Pashupatinath,150
+15,0,1,19.0,0.6,89.0,Drizzle,None,Bhaktapur,28
+12,1,0,,0.6,40.0,Drizzle,None,Koteshwor,136
+0,3,1,23.5,1.3,88.0,Cloudy,None,Jawalakhel,115
+16,0,1,18.1,0.3,87.0,Clear,None,Kalanki,152
+23,2,1,29.3,0.1,63.0,Cloudy,None,Jawalakhel,132
+10,3,0,24.4,1.7,57.0,Cloudy,Public Festival,Pashupatinath,180
+20,0,1,22.5,0.5,56.0,Clear,None,Thamel,171
+4,0,1,31.1,4.9,50.0,Rainy,None,Durbar Marg,198
+23,6,1,18.0,0.0,52.0,Foggy,Religious Event,Thamel,268
+3,0,1,16.9,,67.0,Cloudy,None,Koteshwor,101
+12,2,0,23.5,0.0,60.0,Foggy,None,Bhaktapur,129
+10,6,0,28.5,2.4,89.0,Drizzle,Concert,Koteshwor,244
+15,5,1,26.6,0.3,82.0,Cloudy,Public Festival,Durbar Marg,212
+2,2,1,20.3,1.1,50.0,Cloudy,None,Durbar Marg,140
+21,5,0,14.7,0.4,87.0,Clear,New Year Parade,Durbar Marg,226
+0,5,0,18.7,0.9,82.0,Cloudy,None,Baneshwor,85
+10,1,1,28.5,,85.0,Foggy,None,Bhaktapur,138
+16,0,0,26.4,0.4,89.0,Cloudy,None,Pashupatinath,114
+19,4,0,21.7,1.1,47.0,Drizzle,None,Kalanki,194
+5,5,1,24.2,0.7,53.0,Drizzle,None,Baneshwor,183
+23,0,0,24.1,1.1,65.0,Cloudy,None,Thamel,159
+15,5,1,35.5,0.4,67.0,Cloudy,None,Jawalakhel,123
+2,2,1,15.3,0.6,41.0,Drizzle,None,Kalanki,123
+16,2,0,26.3,1.5,88.0,Cloudy,None,Thamel,163
+20,3,1,23.3,0.9,89.0,Cloudy,None,Bhaktapur,154
+19,2,1,24.0,0.8,85.0,Drizzle,Concert,Baneshwor,291
+7,0,0,16.1,0.0,57.0,Foggy,None,Baneshwor,166
+17,0,1,19.0,0.6,87.0,Cloudy,None,Baneshwor,212
+7,5,1,18.8,1.5,43.0,Drizzle,None,Durbar Marg,265
+11,5,1,38.7,0.7,72.0,Drizzle,None,Jawalakhel,182
+22,4,1,39.4,0.6,86.0,Drizzle,None,Baneshwor,190
+5,1,1,25.2,,66.0,Clear,Public Festival,Kalanki,163
+10,0,0,29.6,0.5,40.0,Clear,None,Thamel,120
+19,2,1,12.9,0.3,87.0,Cloudy,Public Festival,Baneshwor,241
+1,6,0,34.3,0.5,54.0,Clear,None,Bhaktapur,61
+4,6,0,16.2,0.1,88.0,Cloudy,Religious Event,Pashupatinath,140
+15,5,1,20.5,0.1,79.0,Foggy,None,New Road,180
+14,0,1,24.0,0.0,63.0,Foggy,None,Jawalakhel,153
+21,6,1,23.7,1.0,74.0,Cloudy,New Year Parade,Bhaktapur,17
+21,1,1,18.7,3.1,82.0,Rainy,None,Kalanki,200
+11,1,0,18.5,0.9,76.0,Cloudy,None,Pulchowk,27
+14,4,0,39.6,0.1,51.0,Foggy,None,New Road,154
+12,4,1,23.7,0.0,89.0,Cloudy,None,Koteshwor,140
+16,5,1,10.4,0.9,58.0,Cloudy,Religious Event,Pulchowk,237
+3,0,1,28.5,1.3,40.0,Cloudy,Religious Event,Koteshwor,212
+17,5,0,21.5,0.1,73.0,Cloudy,None,Pulchowk,168
+0,3,0,24.1,0.1,80.0,Cloudy,New Year Parade,Thamel,169
+15,2,0,31.5,0.6,64.0,Cloudy,New Year Parade,Thamel,191
+8,1,1,30.1,0.1,62.0,Foggy,Concert,Baneshwor,262
+22,2,0,20.0,0.4,69.0,Cloudy,None,Baneshwor,106
+9,1,0,18.7,2.8,87.0,Drizzle,None,Kalanki,191
+13,3,0,24.8,0.2,49.0,Cloudy,None,Bhaktapur,82
+18,3,1,20.3,0.6,68.0,Drizzle,None,Kalanki,208
+17,1,1,27.7,0.3,68.0,Clear,None,Pashupatinath,191
+17,1,1,21.8,0.9,68.0,Drizzle,None,Pashupatinath,208
+22,2,1,30.3,5.7,76.0,Drizzle,None,Kalanki,188
+13,3,0,16.2,0.3,42.0,Cloudy,None,Bhaktapur,90
+19,2,0,23.8,0.8,62.0,Drizzle,None,Koteshwor,181
+9,0,1,27.8,0.7,53.0,Cloudy,Public Festival,Jawalakhel,192
+14,6,0,11.8,0.1,86.0,Clear,None,Baneshwor,160
+10,4,0,31.9,0.2,80.0,Foggy,None,New Road,181
+1,0,0,22.8,0.1,46.0,Foggy,None,Pashupatinath,90
+4,1,0,26.2,1.0,78.0,Cloudy,New Year Parade,Pashupatinath,125
+19,5,0,13.7,0.0,45.0,Clear,None,Koteshwor,182
+3,4,0,20.6,0.3,76.0,Clear,None,Thamel,109
+16,3,1,11.7,0.3,64.0,Clear,None,Pashupatinath,179
+5,6,0,23.4,0.8,74.0,Cloudy,New Year Parade,Kalanki,147
+23,5,0,28.811300603058864,0.2,61.0,Cloudy,None,Thamel,138
+21,1,0,23.3,0.6,60.0,Cloudy,None,Pulchowk,105
+21,0,1,30.5,0.5,56.0,Foggy,None,Kalanki,131
+22,6,0,,1.8,44.0,Cloudy,Concert,Thamel,253
+9,3,0,29.1,1.4,84.0,Drizzle,None,Thamel,195
+20,5,1,14.0,0.3,84.0,Cloudy,Public Festival,Pashupatinath,239
+8,0,0,37.2,0.0,83.0,Foggy,Concert,New Road,264
+22,4,1,14.8,0.1,51.0,Clear,Religious Event,Koteshwor,192
+10,3,0,26.4,0.1,54.0,Foggy,None,Kalanki,107
+2,6,1,26.0,,57.0,Cloudy,None,Bhaktapur,141
+18,5,1,26.4,0.2,77.0,Foggy,None,Koteshwor,239
+11,4,1,12.3,0.1,57.0,Clear,None,Bhaktapur,125
+7,0,0,18.9,0.3,82.0,Foggy,None,Durbar Marg,206
+23,6,0,19.5,0.1,67.0,Clear,Public Festival,Kalanki,216
+2,0,1,13.5,1.0,55.0,Drizzle,New Year Parade,Pashupatinath,185
+11,4,0,,0.0,58.0,Cloudy,None,Pashupatinath,109
+12,1,0,16.1,0.8,50.0,Cloudy,None,Pulchowk,68
+7,1,0,27.5,3.3,68.0,Rainy,None,Thamel,262
+20,5,0,20.3,0.8,54.0,Drizzle,New Year Parade,New Road,278
+13,4,0,31.4,0.7,58.0,Drizzle,Public Festival,Durbar Marg,209
+6,4,1,36.4,1.3,67.0,Cloudy,None,Jawalakhel,146
+4,6,0,27.3,4.7,44.0,Drizzle,None,Baneshwor,171
+18,0,0,36.5,1.0,60.0,Drizzle,None,Durbar Marg,190
+1,4,1,11.3,0.3,51.0,Clear,Religious Event,Pulchowk,174
+12,5,1,11.1,0.9,61.0,Drizzle,New Year Parade,Jawalakhel,223
+18,1,1,26.3,0.2,56.0,Foggy,None,Baneshwor,212
+18,3,1,13.4,1.4,57.0,Drizzle,None,Pulchowk,245
+6,2,0,17.4,0.4,87.0,Clear,None,New Road,162
+21,0,0,30.1,,89.0,Drizzle,New Year Parade,New Road,220
+2,3,0,27.5,0.2,89.0,Clear,None,Thamel,75
+3,0,1,23.4,0.2,44.0,Foggy,None,Pashupatinath,99
+9,6,0,10.0,0.3,81.0,Clear,None,Durbar Marg,164
+17,4,1,12.4,0.1,,Foggy,None,Kalanki,180
+12,5,0,29.1,4.7,88.0,Drizzle,None,Baneshwor,201
+14,0,1,26.6,0.1,83.0,Clear,None,Thamel,160
+7,1,0,19.5,0.1,61.0,Clear,None,Jawalakhel,169
+18,0,0,21.8,2.3,42.0,Rainy,None,Bhaktapur,196
+14,1,1,15.3,0.3,65.0,Cloudy,None,Durbar Marg,177
+9,1,1,30.2,5.6,80.0,Rainy,New Year Parade,Pulchowk,271
+17,1,1,37.0,0.4,81.0,Clear,None,Pulchowk,172
+11,6,1,19.8,0.3,54.0,Foggy,Religious Event,Jawalakhel,200
+16,0,0,39.2,0.2,44.0,Cloudy,Public Festival,Pulchowk,174
+2,1,0,16.7,0.1,63.0,Cloudy,Concert,Baneshwor,145
+14,6,0,22.5,1.3,83.0,Cloudy,None,Thamel,208
+1,1,1,24.1,3.2,76.0,Rainy,None,Thamel,167
+8,2,1,26.3,0.7,42.0,Drizzle,None,Koteshwor,212
+12,3,0,18.2,3.2,63.0,Drizzle,None,Durbar Marg,179
+6,3,0,31.1,3.9,75.0,Rainy,New Year Parade,Jawalakhel,247
+11,0,1,29.6,0.4,88.0,Foggy,None,Thamel,167
+10,5,1,21.0,2.3,60.0,Rainy,Public Festival,Pulchowk,278
+17,3,1,38.6,0.0,65.0,Clear,Public Festival,Durbar Marg,269
+4,0,1,32.4,0.1,88.0,Clear,Religious Event,New Road,174
+18,3,0,38.3,0.1,46.0,Cloudy,None,Pulchowk,144
+20,6,0,16.7,0.5,43.0,Cloudy,None,New Road,155
+8,6,0,21.2,5.4,85.0,Drizzle,None,Thamel,271
+18,2,1,28.9,1.8,87.0,Drizzle,None,Kalanki,242
+18,0,0,30.9,0.6,77.0,Drizzle,None,Thamel,223
+18,0,1,25.5,1.2,71.0,Drizzle,None,Pulchowk,202
+8,2,1,16.1,,87.0,Drizzle,None,Bhaktapur,225
+19,5,0,19.6,0.2,48.0,Clear,Concert,Jawalakhel,222
+14,4,1,18.7,1.6,65.0,Drizzle,None,Pulchowk,10
+21,6,1,15.1,1.0,61.0,Drizzle,None,Baneshwor,184
+16,3,0,12.9,0.1,78.0,Clear,None,Koteshwor,163
+11,6,1,13.1,0.2,63.0,Foggy,None,Pulchowk,153
+4,0,1,38.9,1.3,50.0,Cloudy,Religious Event,Pashupatinath,160
+9,4,0,22.6,0.3,85.0,Cloudy,None,Bhaktapur,119
+18,0,0,29.0,0.2,64.0,Cloudy,None,Jawalakhel,128
+18,5,1,18.0,0.0,72.0,Cloudy,New Year Parade,Bhaktapur,253
+12,6,0,,0.0,51.0,Clear,None,Koteshwor,151
+20,4,1,17.2,0.3,88.0,Foggy,Public Festival,Jawalakhel,235
+16,3,1,24.0,0.1,54.0,Clear,Religious Event,Durbar Marg,243
+10,1,1,28.7,0.5,60.0,Cloudy,None,Baneshwor,133
+22,1,1,31.1,0.1,50.0,Cloudy,None,Jawalakhel,159
+16,0,1,18.6,1.0,72.0,Drizzle,,Kalanki,197
+7,4,0,25.5,0.5,56.0,Cloudy,Concert,Koteshwor,227
+8,6,1,22.6,1.5,63.0,Cloudy,None,Kalanki,207
+13,4,0,22.4,2.9,64.0,Rainy,Public Festival,Thamel,264
+5,0,1,37.3,0.6,42.0,Cloudy,Concert,Thamel,176
+13,0,0,18.5,0.7,46.0,Drizzle,None,Jawalakhel,131
+12,3,1,15.3,0.7,63.0,Cloudy,Concert,Pulchowk,185
+3,2,1,16.7,0.0,80.0,,None,New Road,149
+14,3,1,27.5,2.4,87.0,Drizzle,Concert,Bhaktapur,203
+23,6,0,23.0,0.3,87.0,Clear,None,New Road,134
+21,5,1,19.8,3.7,58.0,Drizzle,None,Jawalakhel,219
+23,4,1,19.9,0.3,49.0,Clear,None,New Road,155
+1,4,1,28.3,0.4,61.0,Cloudy,None,Bhaktapur,97
+4,0,0,28.5,3.5,78.0,Drizzle,None,Koteshwor,151
+10,0,1,36.7,0.9,55.0,Drizzle,None,Pulchowk,155
+15,3,0,21.4,0.3,47.0,Cloudy,Religious Event,Koteshwor,168
+3,1,1,16.3,1.3,68.0,Drizzle,None,Jawalakhel,128
+5,0,0,25.0,1.2,57.0,Drizzle,None,Thamel,133
+11,1,1,20.6,3.6,78.0,Drizzle,,Pashupatinath,186
+9,0,0,22.9,0.9,66.0,Cloudy,,Baneshwor,134
+4,2,0,36.1,0.2,49.0,Clear,Concert,Baneshwor,138
+10,1,1,30.1,1.0,52.0,Cloudy,None,Jawalakhel,126
+21,6,0,35.0,0.4,80.0,Clear,None,Jawalakhel,115
+10,1,0,24.4,0.8,70.0,Drizzle,None,Kalanki,116
+7,5,0,39.7,0.2,47.0,Cloudy,None,Bhaktapur,169
+23,3,1,25.0,0.2,69.0,Clear,None,Baneshwor,134
+16,6,0,22.5,0.2,62.0,Cloudy,None,Jawalakhel,177
+19,1,0,18.1,0.5,79.0,Cloudy,Public Festival,Koteshwor,254
+7,5,1,20.1,5.4,59.0,Rainy,Concert,Pulchowk,312
+4,3,0,31.7,1.0,83.0,Cloudy,None,Baneshwor,100
+11,4,1,34.6,0.0,50.0,Clear,None,Pulchowk,150
+13,3,1,22.9,1.3,64.0,Cloudy,None,Pashupatinath,149
+10,5,0,29.8,0.1,80.0,Foggy,None,Bhaktapur,140
+15,6,1,30.8,5.7,66.0,Rainy,None,Pulchowk,216
+16,1,1,20.2,0.8,46.0,Cloudy,None,New Road,178
+13,3,1,25.0,0.3,49.0,Cloudy,None,Thamel,161
+8,3,0,27.3,0.3,71.0,Foggy,Religious Event,Pashupatinath,225
+13,1,0,17.7,0.4,71.0,Foggy,None,Koteshwor,122
+19,2,0,18.4,0.7,56.0,Drizzle,New Year Parade,New Road,259
+11,6,0,17.3,0.5,40.0,Foggy,None,Jawalakhel,157
+6,1,1,24.8,0.5,55.0,Cloudy,Religious Event,New Road,248
+13,1,0,,0.2,69.0,Clear,New Year Parade,Jawalakhel,172
+12,6,1,22.5,0.0,51.0,Clear,None,Thamel,163
+7,5,0,11.0,0.0,52.0,Cloudy,Public Festival,Kalanki,240
+0,3,1,22.7,0.9,44.0,Drizzle,Concert,Koteshwor,202
+2,0,0,30.3,1.1,76.0,Drizzle,None,Jawalakhel,107
+19,1,0,20.7,1.5,85.0,Drizzle,Religious Event,New Road,296
+13,4,0,,0.0,74.0,Cloudy,None,Baneshwor,132
+8,5,1,19.7,1.5,83.0,Cloudy,None,Durbar Marg,252
+13,4,1,23.7,1.3,43.0,Cloudy,Concert,Kalanki,195
+0,3,1,38.9,0.2,63.0,Foggy,Public Festival,Durbar Marg,182
+18,0,1,25.1,0.1,64.0,Cloudy,None,Koteshwor,209
+3,5,1,32.5,0.6,46.0,Drizzle,New Year Parade,Baneshwor,225
+17,1,0,31.2,0.3,78.0,Foggy,None,Bhaktapur,168
+12,4,1,25.8,0.7,50.0,Drizzle,Religious Event,Kalanki,213
+9,5,1,21.6,0.5,78.0,Clear,None,Koteshwor,195
+19,3,0,36.5,0.4,63.0,Foggy,None,Jawalakhel,173
+15,4,1,26.3,0.4,76.0,Foggy,None,Pashupatinath,171
+22,3,0,20.5,0.6,42.0,Cloudy,Public Festival,Bhaktapur,141
+0,1,0,27.9,0.3,53.0,Clear,None,Baneshwor,88
+1,3,1,28.3,0.2,77.0,Foggy,Public Festival,Bhaktapur,145
+23,6,1,19.4,1.3,89.0,Drizzle,None,Kalanki,184
+9,5,1,30.0,0.1,60.0,Foggy,Concert,Bhaktapur,259
+9,4,0,35.6,0.7,51.0,Cloudy,None,Durbar Marg,157
+10,5,0,20.7,0.3,70.0,Foggy,Public Festival,Thamel,236
+10,3,0,23.4,0.3,65.0,Cloudy,None,Thamel,136
+9,5,0,23.1,0.1,78.0,Foggy,None,Pashupatinath,152
+10,0,0,31.1,5.9,58.0,Rainy,None,Jawalakhel,170
+7,2,0,16.7,1.4,49.0,Cloudy,None,Kalanki,153
+18,5,1,25.1,0.3,59.0,Foggy,None,Jawalakhel,271
+17,5,0,12.6,0.2,65.0,Foggy,None,Durbar Marg,236
+8,1,1,12.2,0.5,68.0,Clear,Public Festival,New Road,279
+18,6,1,30.8,,52.0,Rainy,None,Durbar Marg,302
+6,0,0,17.0,0.2,84.0,Clear,None,Thamel,157
+10,0,0,21.6,0.0,67.0,Foggy,Public Festival,Pashupatinath,174
+10,2,0,20.1,0.3,70.0,Foggy,None,Kalanki,120
+22,3,1,28.7,0.9,85.0,Cloudy,None,Koteshwor,162
+6,1,1,16.8,0.4,54.0,Cloudy,None,Pashupatinath,156
+22,6,1,22.9,0.1,80.0,Foggy,Religious Event,Bhaktapur,219
+0,6,1,29.9,4.9,53.0,Drizzle,Concert,Koteshwor,245
+17,1,1,31.0,0.0,42.0,Clear,New Year Parade,Durbar Marg,284
+14,2,0,20.8,0.3,52.0,Foggy,None,Baneshwor,143
+11,2,0,20.0,0.8,43.0,Drizzle,None,Pashupatinath,109
+12,0,1,23.8,0.2,64.0,Foggy,None,Koteshwor,144
+0,6,1,31.5,2.1,41.0,Drizzle,None,Jawalakhel,143
+3,0,1,16.5,1.0,55.0,Drizzle,Concert,Bhaktapur,183
+2,3,0,19.1,,42.0,Cloudy,None,Thamel,89
+10,0,1,17.1,0.5,,Foggy,None,Thamel,221
+10,6,1,19.3,1.5,82.0,Cloudy,None,Kalanki,174
+13,6,0,20.8,0.0,45.0,Clear,Concert,Pulchowk,166
+2,1,1,24.7,0.1,64.0,Cloudy,None,Jawalakhel,94
+13,1,0,27.3,0.5,46.0,Cloudy,None,Baneshwor,95
+10,3,0,30.4,0.1,85.0,Clear,None,Baneshwor,117
+5,5,0,27.5,0.2,79.0,Cloudy,None,Thamel,86
+5,6,0,20.4,0.0,89.0,Foggy,None,Baneshwor,123
+23,1,1,15.6,,62.0,Foggy,Concert,Pulchowk,181
+1,3,1,25.5,0.0,49.0,Cloudy,None,New Road,167
+13,1,0,24.3,0.7,49.0,Drizzle,None,Pulchowk,103
+8,5,1,37.2,1.4,65.0,Drizzle,None,Koteshwor,270
+11,2,1,20.3,0.1,42.0,Clear,Public Festival,Bhaktapur,207
+17,4,0,25.5,5.8,59.0,Drizzle,None,Pulchowk,185
+6,2,1,20.4,0.3,65.0,Foggy,Religious Event,Durbar Marg,255
+14,2,0,17.1,0.6,87.0,Drizzle,None,Pashupatinath,99
+18,2,1,22.6,0.1,64.0,Foggy,None,Thamel,206
+10,5,0,35.2,2.1,87.0,Rainy,None,Pashupatinath,182
+10,2,0,18.0,1.0,75.0,Cloudy,None,Pashupatinath,128
+17,1,0,29.9,1.3,58.0,Cloudy,None,Kalanki,137
+23,3,1,22.4,0.4,49.0,Cloudy,Religious Event,Pashupatinath,194
+21,3,1,19.5,0.1,70.0,Clear,New Year Parade,Kalanki,205
+13,6,1,19.7,0.2,66.0,Foggy,None,Jawalakhel,188
+5,2,0,16.3,0.3,48.0,Clear,New Year Parade,Baneshwor,124
+9,6,0,39.7,0.4,74.0,Cloudy,None,Pashupatinath,135
+0,5,0,29.6,0.2,61.0,Clear,None,Baneshwor,105
+5,1,0,,0.1,80.0,Clear,Concert,Jawalakhel,103
+11,0,1,15.9,0.1,84.0,Cloudy,None,Jawalakhel,134
+21,3,0,27.6,0.6,43.0,Cloudy,Concert,Baneshwor,190
+12,1,1,21.1,0.2,50.0,Cloudy,Religious Event,Kalanki,216
+19,3,0,33.4,1.8,48.0,Cloudy,New Year Parade,Durbar Marg,238
+19,1,0,28.9,0.1,81.0,Cloudy,None,Thamel,207
+19,4,1,17.3,0.4,55.0,Foggy,None,Pashupatinath,181
+6,0,0,33.8,0.2,60.0,Cloudy,None,Kalanki,134
+20,1,1,22.0,0.2,45.0,Cloudy,None,Pashupatinath,171
+1,2,1,25.0,0.2,63.0,Clear,None,Jawalakhel,81
+3,3,0,23.9,0.1,41.0,Foggy,Public Festival,Thamel,167
+5,2,0,21.2,0.7,46.0,Cloudy,None,Kalanki,68
+13,6,0,32.8,0.0,46.0,Cloudy,None,Baneshwor,119
+19,6,1,34.2,0.4,52.0,Cloudy,Religious Event,Baneshwor,298
+5,3,1,19.8,0.1,66.0,Clear,None,Koteshwor,95
+8,1,1,26.5,4.1,89.0,Rainy,None,Thamel,273
+3,6,1,26.5,1.0,51.0,Cloudy,None,Koteshwor,132
+21,2,1,23.1,,58.0,Drizzle,New Year Parade,Jawalakhel,219
+8,1,1,27.5,0.2,81.0,Cloudy,None,New Road,227
+9,5,0,15.0,0.9,41.0,Cloudy,Public Festival,Durbar Marg,258
+5,0,0,28.1,0.4,59.0,Foggy,None,Pashupatinath,111
+13,2,1,18.2,,62.0,Rainy,Public Festival,Thamel,289
+2,2,1,15.1,0.1,61.0,Clear,None,Baneshwor,81
+12,4,0,33.6,0.3,88.0,Foggy,Public Festival,Kalanki,173
+0,1,1,19.0,0.8,45.0,Cloudy,Concert,Koteshwor,150
+8,2,0,18.5,1.0,43.0,Cloudy,None,Durbar Marg,164
+13,2,0,,0.9,50.0,,None,Bhaktapur,132
+21,2,1,22.5,0.1,46.0,Cloudy,None,Kalanki,159
+21,1,1,31.1,1.5,60.0,Cloudy,None,New Road,194
+3,1,0,24.0,0.9,89.0,Cloudy,None,Koteshwor,60
+9,5,1,18.3,0.2,70.0,Foggy,None,Jawalakhel,181
+12,3,0,24.8,,42.0,Cloudy,None,Pashupatinath,112
+4,3,1,20.5,0.4,68.0,Foggy,Public Festival,Pulchowk,157
+12,0,0,26.6,1.8,67.0,Cloudy,None,Jawalakhel,139
+11,2,1,32.8,0.2,44.0,Cloudy,New Year Parade,Bhaktapur,185
+19,4,0,30.0,0.9,75.0,Cloudy,None,Thamel,173
+9,4,1,26.8,0.2,60.0,Cloudy,Concert,Kalanki,196
+19,6,0,10.9,0.4,89.0,Cloudy,None,Baneshwor,183
+18,2,0,17.5,0.0,78.0,Foggy,Public Festival,New Road,265
+6,3,1,34.1,1.5,60.0,Cloudy,None,New Road,197
+16,4,1,24.9,0.3,71.0,Cloudy,None,Pashupatinath,134
+9,6,1,22.6,0.4,80.0,Clear,None,Thamel,206
+17,6,1,28.3,2.2,45.0,Rainy,New Year Parade,Kalanki,320
+18,5,1,30.5,5.0,42.0,Drizzle,None,Thamel,312
+19,1,0,22.3,0.0,58.0,Foggy,None,Kalanki,147
+0,2,0,26.2,0.0,48.0,Foggy,None,Baneshwor,102
+11,0,1,23.7,0.6,85.0,Drizzle,None,Durbar Marg,200
+5,3,0,27.9,0.0,46.0,Clear,None,Thamel,118
+6,4,1,25.5,2.2,60.0,Rainy,Public Festival,Durbar Marg,307
+5,3,0,21.5,0.1,81.0,Clear,None,Baneshwor,116
+0,5,0,28.1,4.5,45.0,Drizzle,New Year Parade,Kalanki,214
+8,5,0,12.7,0.4,85.0,Cloudy,None,Thamel,181
+9,6,1,14.8,0.6,49.0,Cloudy,None,Jawalakhel,152
+20,5,1,21.0,0.8,48.0,Drizzle,None,Pulchowk,217
+18,6,0,28.5,0.3,52.0,Cloudy,None,New Road,171
+4,1,1,26.2,1.8,61.0,Cloudy,None,Baneshwor,126
+14,5,1,27.9,0.4,47.0,Cloudy,None,Pashupatinath,152
+10,6,1,33.0,1.1,62.0,Cloudy,None,Bhaktapur,199
+4,4,1,23.5,0.7,64.0,Drizzle,Religious Event,Pulchowk,155
+9,5,0,39.7,0.6,42.0,Cloudy,Religious Event,Bhaktapur,219
+23,6,0,19.9,0.5,42.0,Foggy,None,Kalanki,134
+8,5,0,15.0,0.3,53.0,Clear,None,Bhaktapur,168
+18,0,1,,0.6,65.0,Cloudy,None,Bhaktapur,170
+11,5,0,31.8,0.0,47.0,Foggy,None,Pashupatinath,119
+20,1,1,16.1,0.8,77.0,Cloudy,New Year Parade,Baneshwor,247
+10,1,1,25.0,0.3,72.0,Clear,None,Koteshwor,169
+23,6,0,15.6,0.5,78.0,,None,Koteshwor,106
+20,0,0,19.2,0.5,74.0,Cloudy,Public Festival,Baneshwor,205
+10,4,0,37.4,0.2,78.0,,New Year Parade,Thamel,219
+14,4,0,,0.4,68.0,Cloudy,Concert,Durbar Marg,192
+7,5,1,26.2,1.7,43.0,Drizzle,Religious Event,Jawalakhel,339
+8,0,0,17.2,0.0,78.0,Clear,None,Thamel,194
+6,1,0,28.5,0.7,55.0,Cloudy,None,Thamel,149
+10,6,0,23.9,1.4,73.0,Cloudy,None,Baneshwor,168
+15,1,0,21.2,0.6,57.0,Cloudy,None,Thamel,141
+18,3,0,23.0,0.1,41.0,Foggy,None,Koteshwor,204
+14,0,1,25.8,2.9,66.0,Drizzle,None,Bhaktapur,155
+10,4,1,28.9,0.0,87.0,Foggy,None,Jawalakhel,135
+7,2,1,24.5,1.3,61.0,Cloudy,None,Bhaktapur,200
+15,0,1,31.0,0.0,77.0,Cloudy,None,Baneshwor,154
+13,5,1,23.5,0.1,44.0,Cloudy,None,Jawalakhel,160
+5,1,0,23.1,0.4,47.0,Clear,None,Pulchowk,68
+10,6,1,10.0,0.8,44.0,Cloudy,Concert,Koteshwor,240
+21,1,1,18.1,0.5,43.0,Clear,Concert,Bhaktapur,198
+19,5,0,32.1,0.1,76.0,Foggy,Public Festival,Pulchowk,239
+7,2,1,32.0,0.1,77.0,Cloudy,None,New Road,181
+23,2,1,22.2,2.2,47.0,Drizzle,None,Kalanki,163
+13,0,1,16.4,0.1,77.0,Cloudy,None,Bhaktapur,135
+14,6,1,13.9,1.1,84.0,Drizzle,None,Pulchowk,347
+0,2,1,19.2,1.0,75.0,Cloudy,None,Durbar Marg,106
+6,4,1,33.2,0.5,54.0,Clear,None,Bhaktapur,147
+10,5,1,28.1,1.4,75.0,,Public Festival,Pashupatinath,251
+7,2,1,13.7,0.2,56.0,Clear,None,New Road,215
+8,4,1,25.3,1.2,41.0,Cloudy,None,Bhaktapur,200
+23,0,1,30.3,0.0,87.0,Clear,Religious Event,Koteshwor,182
+6,4,0,30.9,0.0,69.0,Clear,None,Jawalakhel,127
+21,2,1,18.2,0.1,61.0,Clear,New Year Parade,New Road,244
+11,6,1,15.0,1.4,48.0,Drizzle,None,Durbar Marg,237
+14,2,1,18.5,0.2,41.0,Foggy,Religious Event,Pulchowk,194
+19,5,0,16.6,0.6,82.0,Drizzle,None,Kalanki,189
+12,6,1,13.9,0.0,51.0,Foggy,None,Jawalakhel,142
+11,0,1,17.7,0.1,87.0,Foggy,Religious Event,Jawalakhel,199
+15,2,1,23.6,0.4,57.0,Foggy,None,Baneshwor,145
+17,6,0,25.9,0.3,82.0,Foggy,New Year Parade,Koteshwor,238
+14,4,0,24.2,0.2,68.0,Foggy,None,Pulchowk,94
+14,3,0,37.5,0.1,62.0,Clear,None,Koteshwor,119
+10,3,1,19.1,0.6,59.0,Cloudy,None,Thamel,162
+19,6,1,16.6,0.0,63.0,Clear,None,Kalanki,220
+4,2,0,36.4,0.5,81.0,Foggy,None,Durbar Marg,94
+3,5,1,19.6,0.9,46.0,Drizzle,Concert,Pashupatinath,236
+22,6,0,15.2,0.2,74.0,Clear,None,Bhaktapur,124
+3,0,0,26.9,0.2,64.0,Foggy,None,Baneshwor,73
+10,6,1,18.5,0.1,49.0,Foggy,None,Pulchowk,141
+5,3,1,15.8,0.1,40.0,Clear,New Year Parade,Bhaktapur,137
+14,0,1,24.6,0.1,57.0,Cloudy,Concert,Kalanki,205
+1,3,1,23.0,0.0,81.0,Clear,None,Kalanki,101
+18,6,0,18.2,0.5,59.0,Clear,None,Koteshwor,209
+23,4,0,24.7,0.0,42.0,Clear,None,Pashupatinath,137
+23,4,1,37.8,0.1,81.0,Cloudy,None,Baneshwor,122
+16,2,1,24.2,0.3,55.0,Foggy,None,Pashupatinath,153
+0,0,1,25.0,3.2,62.0,,New Year Parade,New Road,235
+11,2,0,24.9,3.8,75.0,Drizzle,None,Baneshwor,149
+20,5,1,30.4,1.7,51.0,Drizzle,Religious Event,New Road,308
+1,1,0,19.0,0.8,42.0,Drizzle,None,Bhaktapur,83
+15,0,0,24.3,0.5,44.0,Clear,New Year Parade,Thamel,196
+1,4,0,29.8,1.1,60.0,Cloudy,None,Bhaktapur,104
+13,1,0,23.1,0.0,40.0,Foggy,Concert,New Road,216
+3,6,0,11.8,0.1,60.0,Cloudy,None,Kalanki,68
+20,2,1,33.0,0.6,,Drizzle,Religious Event,Thamel,279
+15,0,0,30.1,3.0,48.0,Rainy,None,Koteshwor,173
+23,4,0,27.3,0.7,69.0,Drizzle,None,Durbar Marg,136
+2,3,0,11.8,0.4,69.0,Cloudy,None,Kalanki,52
+17,3,0,15.4,0.3,58.0,Cloudy,None,Pulchowk,161
+4,2,1,12.5,0.2,47.0,Cloudy,None,Koteshwor,119
+6,1,0,24.4,0.7,86.0,Drizzle,None,Baneshwor,172
+23,0,1,21.1,1.1,66.0,Drizzle,None,Pulchowk,165
+5,5,1,33.4,0.9,47.0,Cloudy,Religious Event,Bhaktapur,163
+10,3,1,22.0,0.5,41.0,Foggy,New Year Parade,Kalanki,199
+20,0,0,19.1,0.0,61.0,Clear,None,Thamel,144
+9,5,0,26.135194269346258,0.3,56.0,Cloudy,None,Pashupatinath,153
+18,3,1,38.1,0.4,47.0,Clear,None,Koteshwor,211
+12,3,0,30.9,2.8,76.0,Drizzle,None,Baneshwor,151
+23,2,1,24.2,0.6,50.0,Drizzle,None,Pashupatinath,164
+17,3,0,28.8,0.8,79.0,Cloudy,None,New Road,201
+13,5,0,27.6,0.5,51.0,Clear,None,Pashupatinath,121
+3,0,1,19.1,0.2,45.0,Cloudy,None,Kalanki,81
+17,0,0,24.4,4.8,45.0,Rainy,None,Durbar Marg,239
+0,1,1,25.8,0.6,44.0,Drizzle,Religious Event,Jawalakhel,181
+7,5,0,27.3,0.7,52.0,Drizzle,None,Bhaktapur,206
+20,5,0,25.4,0.0,81.0,Foggy,Public Festival,Durbar Marg,281
+8,0,1,24.4,0.6,78.0,Cloudy,Public Festival,Pashupatinath,228
+14,2,0,29.5,0.5,62.0,Clear,None,Jawalakhel,104
+21,2,0,22.6,0.8,60.0,Drizzle,Concert,Bhaktapur,199
+15,6,0,18.5,0.3,81.0,Cloudy,Public Festival,Kalanki,182
+18,1,0,36.1,0.2,72.0,Clear,None,Pulchowk,131
+4,3,0,18.7,0.1,79.0,Clear,None,Pulchowk,65
+10,0,0,37.1,0.2,88.0,Foggy,None,Koteshwor,127
+15,1,1,39.6,0.2,42.0,Clear,None,Koteshwor,148
+14,1,0,22.0,0.6,41.0,Cloudy,New Year Parade,Kalanki,187
+8,0,1,30.2,0.3,46.0,Foggy,None,Pashupatinath,209
+9,1,0,16.0,0.2,51.0,Foggy,None,Koteshwor,169
+11,1,1,24.7,1.6,71.0,Cloudy,None,Baneshwor,169
+8,6,1,26.7,0.3,68.0,,None,Kalanki,209
+21,6,1,28.7,0.3,76.0,Clear,None,Pashupatinath,168
+7,4,1,,0.5,69.0,Foggy,None,Pulchowk,202
+3,6,1,23.2,1.3,,Cloudy,None,Baneshwor,149
+18,6,0,11.6,0.6,73.0,Drizzle,Concert,New Road,278
+18,5,1,31.3,2.6,42.0,Rainy,None,Pashupatinath,291
+14,4,0,31.7,1.5,85.0,Cloudy,New Year Parade,Durbar Marg,189
+18,1,0,21.7,0.1,62.0,Clear,None,Kalanki,173
+0,5,1,39.8,0.2,42.0,Cloudy,Religious Event,New Road,210
+7,2,1,,0.5,49.0,Cloudy,None,Pulchowk,205
+5,1,1,28.8,1.4,55.0,Cloudy,Concert,Pashupatinath,174
+2,2,1,29.6,0.5,60.0,Cloudy,New Year Parade,Baneshwor,189
+20,3,1,21.4,0.4,66.0,Foggy,None,Kalanki,156
+6,2,1,25.8,0.5,45.0,Cloudy,Religious Event,Bhaktapur,195
+5,2,0,10.0,0.1,86.0,Clear,None,Jawalakhel,83
+22,5,1,28.0,0.1,78.0,Cloudy,None,Baneshwor,175
+6,0,0,23.2,2.3,43.0,Drizzle,None,New Road,201
+17,2,1,20.9,1.7,66.0,Cloudy,None,Pulchowk,190
+19,4,0,34.1,0.5,58.0,Clear,None,Thamel,179
+7,4,0,39.0,0.0,55.0,Clear,None,Durbar Marg,181
+7,1,1,18.8,0.4,81.0,Clear,None,Durbar Marg,223
+0,6,1,19.4,5.7,79.0,Drizzle,None,Koteshwor,198
+6,3,0,23.4,1.0,79.0,Cloudy,Religious Event,Pulchowk,172
+13,2,1,29.4,0.1,61.0,Cloudy,None,Baneshwor,115
+22,1,1,20.4,0.0,74.0,Foggy,None,Baneshwor,159
+16,5,1,28.7,,80.0,Clear,Concert,New Road,269
+22,5,0,22.2,2.0,54.0,Cloudy,None,Thamel,191
+14,4,1,21.3,2.6,42.0,Drizzle,None,Bhaktapur,168
+0,4,1,24.0,0.4,58.0,Cloudy,None,Bhaktapur,86
+2,5,1,23.1,0.3,56.0,Foggy,None,Pulchowk,122
+23,0,1,22.4,2.3,54.0,Rainy,Concert,Pashupatinath,231
+9,4,1,31.5,0.0,49.0,Clear,None,Jawalakhel,169
+13,1,1,15.7,0.5,52.0,Foggy,None,New Road,172
+18,0,0,11.9,0.0,55.0,Foggy,None,Bhaktapur,160
+23,1,0,,0.0,67.0,Clear,None,Pashupatinath,99
+23,0,1,15.7,0.4,68.0,Clear,Public Festival,Kalanki,177
+12,5,1,26.0,,49.0,Cloudy,None,Pulchowk,134
+11,1,1,22.0,1.1,57.0,Cloudy,None,Pulchowk,119
+12,1,0,22.5,0.4,66.0,Foggy,None,New Road,156
+18,1,1,26.3,0.9,44.0,Cloudy,None,Durbar Marg,223
+0,4,0,13.0,0.3,79.0,Foggy,None,Bhaktapur,67
+0,4,0,18.2,0.6,79.0,Cloudy,None,Thamel,97
+18,4,1,19.4,0.1,75.0,Clear,None,Koteshwor,178
+15,1,0,33.4,0.1,69.0,Clear,Concert,Koteshwor,171
+11,4,0,30.8,3.2,86.0,Rainy,None,Pashupatinath,150
+0,4,0,22.9,0.1,89.0,Cloudy,New Year Parade,New Road,181
+21,1,0,19.2,0.8,44.0,Cloudy,None,Bhaktapur,108
+19,2,1,18.3,3.4,40.0,Drizzle,New Year Parade,New Road,314
+7,2,0,24.9,0.2,70.0,Cloudy,None,Kalanki,134
+1,2,0,19.5,0.1,69.0,Foggy,New Year Parade,Jawalakhel,159
+18,2,0,11.4,1.1,85.0,Cloudy,None,New Road,178
+16,4,1,22.8,,65.0,Cloudy,None,Pashupatinath,127
+6,2,1,18.4,0.8,88.0,Cloudy,None,Pashupatinath,133
+0,3,0,37.5,0.2,69.0,Foggy,None,Kalanki,77
+9,3,1,10.3,0.0,65.0,Foggy,Concert,Baneshwor,267
+9,4,0,39.4,0.6,43.0,Drizzle,None,Thamel,188
+9,3,0,36.8,0.5,72.0,Foggy,None,Kalanki,130
+23,4,0,20.6,0.9,79.0,Drizzle,New Year Parade,Pashupatinath,198
+5,1,1,13.2,0.0,50.0,Foggy,None,Durbar Marg,124
+18,5,0,12.7,0.2,60.0,Cloudy,None,Baneshwor,141
+9,0,0,25.4,0.0,70.0,Clear,Concert,New Road,237
+12,0,0,20.9,0.2,83.0,Foggy,None,Pulchowk,124
+13,5,1,22.4,0.1,74.0,Foggy,Religious Event,Kalanki,231
+22,0,1,20.9,1.2,43.0,Cloudy,None,Durbar Marg,177
+15,2,0,30.6,4.0,63.0,Rainy,Public Festival,Bhaktapur,231
+21,5,0,21.2,0.5,80.0,Foggy,None,Bhaktapur,156
+15,0,0,29.2,1.4,64.0,Drizzle,Religious Event,Kalanki,199
+9,4,1,29.3,0.8,81.0,Cloudy,None,Baneshwor,155
+12,6,0,17.0,1.7,77.0,Cloudy,None,Jawalakhel,143
+1,3,1,22.2,0.0,63.0,Clear,None,Kalanki,115
+5,0,0,15.7,1.0,67.0,Cloudy,None,Pashupatinath,71
+23,1,1,13.0,0.2,54.0,Foggy,Concert,Durbar Marg,225
+23,2,0,12.4,0.8,,,None,Pulchowk,125
+5,2,1,18.5,0.3,65.0,Foggy,None,Kalanki,105
+4,2,0,26.8,0.5,45.0,Clear,None,New Road,123
+21,5,1,12.3,0.3,59.0,Cloudy,None,Durbar Marg,187
+19,4,1,20.8,0.1,51.0,Clear,None,New Road,238
+1,0,0,26.1,1.1,65.0,Drizzle,None,Bhaktapur,117
+23,2,1,22.8,0.1,64.0,Clear,Concert,Thamel,210
+12,0,0,31.7,0.8,69.0,Drizzle,New Year Parade,Koteshwor,208
+17,0,0,19.3,6.4,75.0,Drizzle,None,Koteshwor,213
+12,3,0,29.0,2.4,69.0,Drizzle,None,Pashupatinath,161
+15,1,1,39.1,0.3,86.0,Clear,None,Bhaktapur,132
+12,2,0,31.7,0.4,62.0,Foggy,None,Pulchowk,115
+4,0,1,23.3,1.2,89.0,Drizzle,Concert,New Road,205
+6,3,1,22.9,1.2,46.0,Cloudy,Public Festival,Kalanki,257
+14,2,1,23.0,0.4,52.0,Foggy,None,Jawalakhel,151
+6,1,0,18.4,0.0,46.0,Foggy,None,Koteshwor,149
+11,3,1,39.7,0.2,46.0,Foggy,None,Kalanki,139
+4,3,0,20.8,1.8,43.0,Cloudy,Public Festival,Thamel,170
+6,1,1,15.3,0.5,60.0,Foggy,,Jawalakhel,146
+13,1,1,14.1,0.1,72.0,Foggy,None,Koteshwor,146
+21,1,1,25.3,0.4,82.0,Foggy,None,Durbar Marg,170
+4,3,1,19.6,3.1,73.0,Rainy,Concert,Pashupatinath,230
+10,4,0,16.6,1.5,47.0,Drizzle,None,Thamel,164
+1,2,0,32.9,0.2,,Cloudy,None,Bhaktapur,68
+6,2,0,38.0,0.2,80.0,Foggy,Public Festival,Pashupatinath,198
+10,5,0,39.9,0.1,61.0,Cloudy,None,Jawalakhel,91
+5,1,0,18.2,0.5,54.0,Clear,None,Koteshwor,92
+13,1,1,28.9,0.1,83.0,Foggy,Concert,Baneshwor,217
+21,1,1,19.8,0.5,87.0,Clear,None,Kalanki,138
+15,3,1,15.0,0.1,86.0,Clear,None,New Road,167
+14,4,0,28.7,0.2,65.0,Clear,Religious Event,New Road,199
+2,2,0,18.5,0.1,80.0,Clear,None,Kalanki,68
+4,0,0,38.8,0.1,88.0,Cloudy,New Year Parade,New Road,138
+19,6,1,24.9,0.4,48.0,Foggy,Public Festival,Bhaktapur,264
+11,6,1,19.6,0.2,88.0,Foggy,None,Jawalakhel,138
+0,3,1,17.3,0.7,40.0,Drizzle,None,Pulchowk,131
+8,3,1,25.8,0.1,72.0,Clear,None,Pashupatinath,187
+21,0,1,20.7,0.6,55.0,Drizzle,New Year Parade,Koteshwor,233
+0,2,1,27.7,0.3,61.0,Cloudy,None,Thamel,136
+22,5,1,20.2,1.1,66.0,Cloudy,None,Jawalakhel,169
+13,3,1,26.7,,71.0,Cloudy,Concert,Pashupatinath,184
+9,2,0,30.7,0.0,67.0,Foggy,,New Road,173
+16,0,0,19.9,0.1,84.0,Clear,None,Bhaktapur,151
+11,0,0,22.1,1.1,69.0,Drizzle,New Year Parade,Thamel,250
+23,6,1,19.9,0.3,65.0,Clear,None,Pashupatinath,163
+20,6,1,22.0,0.2,59.0,Foggy,None,Bhaktapur,193
+6,5,0,21.2,0.3,73.0,Clear,New Year Parade,Thamel,229
+16,3,1,30.59999178872909,0.1,85.0,Clear,Concert,Pulchowk,243
+2,3,1,16.0,0.5,78.0,Cloudy,Public Festival,Koteshwor,169
+22,1,1,37.9,0.5,84.0,Foggy,New Year Parade,Pashupatinath,210
+5,4,0,17.3,0.4,85.0,Clear,Religious Event,Bhaktapur,128
+17,4,0,14.1,0.2,59.0,Foggy,Concert,Bhaktapur,238
+10,6,0,19.3,0.2,83.0,Cloudy,None,Koteshwor,143
+17,1,0,23.1,0.4,77.0,Cloudy,New Year Parade,Pulchowk,209
+9,1,1,23.5,0.2,43.0,,New Year Parade,Pulchowk,207
+9,6,0,,0.7,84.0,Drizzle,None,New Road,197
+23,0,1,17.1,1.0,78.0,Cloudy,None,Baneshwor,127
+10,4,1,17.7,0.6,82.0,Cloudy,Religious Event,Pashupatinath,189
+11,5,1,38.1,0.7,67.0,Cloudy,None,Pashupatinath,149
+10,4,0,22.9,0.2,66.0,Foggy,None,New Road,130
+13,3,1,34.3,1.0,47.0,Cloudy,None,Pashupatinath,157
+14,1,0,24.3,1.0,74.0,Cloudy,Concert,New Road,200
+12,6,0,30.3,1.1,85.0,Cloudy,None,Bhaktapur,120
+4,4,0,29.9,0.1,51.0,Clear,None,Pashupatinath,70
+4,2,1,27.7,0.0,70.0,Clear,None,Bhaktapur,79
+9,6,1,19.2,1.0,54.0,Drizzle,None,Pashupatinath,216
+13,3,0,21.1,0.1,60.0,Foggy,None,Baneshwor,152
+2,2,1,25.8,0.8,80.0,Drizzle,None,Pashupatinath,153
+6,3,1,19.1,0.9,61.0,Cloudy,None,New Road,171
+20,2,1,14.1,0.2,66.0,Foggy,None,Pulchowk,138
+10,5,1,16.4,0.6,50.0,Cloudy,None,Pashupatinath,123
+2,0,1,23.9,0.3,51.0,Cloudy,None,New Road,97
+22,1,1,24.3,1.5,50.0,Cloudy,None,Koteshwor,187
+10,5,0,17.3,1.1,61.0,Cloudy,Concert,Koteshwor,213
+19,1,0,25.0,1.6,67.0,Cloudy,Religious Event,Jawalakhel,228
+3,3,0,34.1,0.1,52.0,Clear,None,Pashupatinath,69
+19,5,1,13.2,0.0,56.0,Cloudy,None,Durbar Marg,213
+8,5,0,22.9,0.6,66.0,Drizzle,None,Durbar Marg,217
+20,0,1,32.1,0.2,69.0,Foggy,None,Bhaktapur,176
+8,2,1,26.3,0.0,51.0,Foggy,Concert,Durbar Marg,280
+19,4,0,33.2,0.2,40.0,Foggy,None,Durbar Marg,175
+16,6,1,22.8,0.5,88.0,Cloudy,None,Thamel,193
+9,2,0,23.6,1.3,81.0,Cloudy,None,Kalanki,181
+2,2,1,19.8,0.1,53.0,Cloudy,None,Jawalakhel,120
+5,4,1,30.1,0.0,76.0,Clear,Public Festival,Pulchowk,160
+6,5,1,36.1,0.2,73.0,Clear,None,New Road,224
+0,0,0,36.9,0.4,74.0,Foggy,None,Bhaktapur,77
+10,6,1,23.3,0.3,55.0,Foggy,None,New Road,183
+12,1,1,15.8,1.0,76.0,Cloudy,None,Koteshwor,160
+1,4,0,21.1,0.1,57.0,Cloudy,None,Baneshwor,72
+4,1,0,26.1,0.1,62.0,Foggy,None,New Road,101
+11,2,0,23.4,8.0,59.0,Drizzle,Public Festival,Kalanki,240
+17,0,1,23.9,1.1,42.0,Drizzle,None,Baneshwor,268
+6,3,0,17.7,0.4,47.0,Cloudy,None,Thamel,158
+20,5,0,12.9,0.1,48.0,Foggy,Concert,Pashupatinath,207
+1,0,0,29.4,1.0,51.0,Drizzle,Concert,Jawalakhel,133
+10,2,1,24.9,0.0,73.0,Clear,None,Pulchowk,125
+15,0,1,17.8,1.1,48.0,Drizzle,None,Thamel,213
+6,1,1,11.9,0.3,48.0,Cloudy,Religious Event,Jawalakhel,223
+5,3,0,18.8,0.2,67.0,Foggy,None,Koteshwor,108
+9,2,1,19.8,7.3,51.0,Rainy,Religious Event,New Road,313
+6,2,1,28.8,0.8,47.0,Drizzle,Public Festival,Thamel,263
+14,4,1,24.9,0.4,63.0,Clear,None,Kalanki,147
+3,5,0,22.4,0.7,44.0,Cloudy,Concert,Koteshwor,175
+9,2,1,10.9,0.1,75.0,Foggy,None,Koteshwor,194
+8,1,0,28.7,0.3,46.0,Clear,None,Bhaktapur,138
+10,1,1,24.7,2.9,52.0,Drizzle,None,Kalanki,175
+19,6,0,24.7,9.7,74.0,Drizzle,None,Pulchowk,220
+21,6,0,21.5,0.0,46.0,Foggy,None,Thamel,182
+0,4,0,13.0,0.3,82.0,Cloudy,Religious Event,Pashupatinath,144
+12,5,0,20.6,0.4,57.0,Clear,None,Durbar Marg,135
+13,5,1,18.7,0.2,44.0,Cloudy,None,Thamel,195
+9,6,0,14.9,0.2,53.0,Cloudy,None,Pashupatinath,125
+6,0,0,22.8,1.1,76.0,Drizzle,None,Baneshwor,200
+23,1,1,20.8,0.3,69.0,Cloudy,None,Koteshwor,150
+15,0,0,28.8,0.0,68.0,Clear,None,Kalanki,98
+0,0,1,30.3,0.0,76.0,Cloudy,None,Thamel,133
+18,0,0,38.7,0.5,61.0,Foggy,None,Pashupatinath,157
+6,6,1,20.3,0.3,46.0,Foggy,None,Durbar Marg,219
+7,5,1,13.2,0.0,68.0,Foggy,None,Koteshwor,236
+13,4,1,27.3,1.0,70.0,Drizzle,None,Baneshwor,210
+19,2,1,18.2,2.4,60.0,Rainy,None,New Road,299
+23,4,0,27.0,1.2,46.0,Cloudy,None,Koteshwor,152
+12,2,1,33.4,0.0,86.0,Cloudy,None,Pashupatinath,113
+21,4,1,24.3,0.4,62.0,Cloudy,None,Pulchowk,107
+4,2,1,18.5,0.8,80.0,Cloudy,Concert,Thamel,201
+10,4,0,34.0,0.2,44.0,Foggy,None,Bhaktapur,129
+18,1,0,21.8,3.6,89.0,Rainy,New Year Parade,Jawalakhel,275
+17,0,0,12.1,0.2,68.0,Cloudy,Concert,Durbar Marg,239
+21,5,1,19.1,5.7,58.0,Rainy,None,New Road,250
+17,3,1,26.3,0.5,71.0,Foggy,None,Kalanki,196
+22,6,0,24.6,0.5,67.0,Foggy,None,Bhaktapur,141
+22,6,0,13.2,0.0,64.0,Foggy,Public Festival,Bhaktapur,199
+2,5,1,22.7,0.9,62.0,Cloudy,None,Durbar Marg,159
+17,5,0,15.6,0.5,81.0,Clear,None,Pulchowk,213
+3,1,0,12.4,0.5,69.0,Clear,None,Baneshwor,89
+13,2,1,13.4,0.1,73.0,Foggy,None,New Road,178
+12,2,0,32.2,0.5,44.0,Cloudy,None,Pashupatinath,96
+20,4,0,22.4,1.2,59.0,Drizzle,None,New Road,212
+0,2,1,30.1,5.3,55.0,Rainy,None,Koteshwor,190
+19,2,1,24.0,0.1,68.0,Cloudy,None,Pashupatinath,186
+2,3,1,14.1,0.9,40.0,Drizzle,None,Baneshwor,111
+14,3,1,19.8,0.5,82.0,Foggy,New Year Parade,New Road,246
+9,4,1,24.1,1.0,53.0,Cloudy,None,Bhaktapur,113
+18,6,0,18.2,1.6,73.0,Drizzle,None,Pashupatinath,231
+8,5,1,18.9,0.7,68.0,Cloudy,None,Jawalakhel,176
+15,1,1,21.6,0.3,67.0,Clear,None,Koteshwor,164
+10,3,0,19.9,0.6,72.0,Drizzle,None,Pashupatinath,142
+7,0,1,24.7,0.5,67.0,Cloudy,None,Bhaktapur,168
+7,2,1,15.2,0.6,58.0,Cloudy,New Year Parade,Baneshwor,237
+5,1,0,13.1,0.2,63.0,Cloudy,None,Kalanki,73
+0,5,1,14.4,0.4,48.0,Cloudy,None,Pulchowk,141
+13,4,1,16.5,0.5,57.0,Clear,None,New Road,167
+15,3,0,19.5,0.4,64.0,Clear,None,Baneshwor,100
+18,1,0,23.1,0.2,42.0,Foggy,Religious Event,Jawalakhel,234
+8,3,0,18.8,0.0,45.0,Foggy,None,Jawalakhel,146
+1,1,0,28.1,0.3,55.0,Cloudy,None,Kalanki,78
+0,2,0,17.8,0.2,68.0,Clear,None,Pulchowk,50
+18,4,0,34.2,0.2,81.0,Clear,None,Durbar Marg,171
+15,6,0,21.8,0.6,45.0,Cloudy,None,Durbar Marg,157
+3,1,1,13.2,0.1,55.0,Clear,Concert,Baneshwor,190
+15,4,0,29.6,0.1,62.0,Clear,None,Kalanki,103
+20,2,0,31.4,1.5,65.0,Cloudy,None,Kalanki,139
+1,6,1,29.5,1.6,42.0,,None,New Road,200
+12,3,0,29.3,1.0,51.0,,None,Jawalakhel,73
+13,5,0,18.3,0.1,86.0,Foggy,None,Pashupatinath,141
+2,3,0,23.5,1.4,63.0,Drizzle,None,Bhaktapur,117
+20,0,1,25.1,0.4,41.0,Cloudy,None,New Road,177
+9,6,1,30.3,0.2,77.0,Cloudy,None,Kalanki,197
+22,4,0,29.0,2.9,76.0,Drizzle,None,Pashupatinath,135
+10,4,0,29.4,0.2,77.0,Foggy,None,Pulchowk,98
+9,4,0,,0.1,59.0,Cloudy,Concert,New Road,197
+9,1,1,19.0,1.3,75.0,Cloudy,None,Kalanki,204
+21,5,0,22.7,1.0,54.0,Cloudy,None,New Road,167
+22,4,1,26.9,0.2,75.0,Cloudy,None,Bhaktapur,101
+3,5,1,17.0,0.2,47.0,Clear,None,New Road,141
+5,5,1,34.3,1.4,66.0,Drizzle,None,Pulchowk,169
+18,3,1,23.1,0.3,56.0,Cloudy,None,Pulchowk,216
+3,3,1,24.8,1.4,83.0,Drizzle,None,Pulchowk,131
+15,3,1,30.4,1.3,72.0,Drizzle,None,Kalanki,171
+20,3,0,31.5,1.1,70.0,Cloudy,None,Baneshwor,177
+4,1,0,34.2,1.5,52.0,Drizzle,None,Baneshwor,132
+8,0,1,19.0,0.7,67.0,Drizzle,Public Festival,Durbar Marg,320
+1,5,0,19.9,0.2,64.0,Clear,None,Koteshwor,89
+23,2,1,20.8,6.5,65.0,Rainy,None,Koteshwor,18
+17,2,0,26.0,0.3,,Clear,None,New Road,160
+7,1,1,23.2,0.4,64.0,Foggy,None,Bhaktapur,170
+2,4,1,19.9,1.4,48.0,Drizzle,None,Kalanki,164
+7,1,1,21.0,1.2,71.0,Drizzle,Religious Event,Baneshwor,321
+0,1,1,28.8,0.9,88.0,Cloudy,None,Durbar Marg,129
+3,6,0,20.4,0.6,54.0,Cloudy,None,Kalanki,89
+19,6,1,14.1,1.0,41.0,Cloudy,None,Pashupatinath,197
+13,6,1,24.0,0.1,,Clear,None,Koteshwor,169
+12,6,1,23.4,0.0,61.0,Cloudy,None,Baneshwor,155
+19,6,1,25.1,0.6,76.0,Cloudy,None,New Road,226
+11,3,1,25.9,0.0,87.0,Foggy,None,Durbar Marg,181
+12,4,1,11.4,0.7,87.0,Drizzle,None,Baneshwor,181
+14,5,0,27.5,1.7,87.0,Cloudy,None,Thamel,201
+15,3,1,24.7,5.4,43.0,Rainy,None,New Road,211
+7,2,1,30.0,0.6,79.0,Cloudy,None,Durbar Marg,222
+18,5,0,24.1,0.0,60.0,Cloudy,None,Durbar Marg,202
+2,5,0,10.4,0.2,66.0,Foggy,New Year Parade,Pulchowk,173
+2,4,1,21.7,4.6,86.0,Rainy,None,Kalanki,201
+8,6,0,21.0,1.1,59.0,Cloudy,None,Jawalakhel,187
+2,1,0,11.8,1.3,62.0,Drizzle,None,Pashupatinath,135
+13,1,0,21.0,0.2,40.0,Clear,None,Baneshwor,124
+2,6,0,33.8,0.2,74.0,Clear,None,Pashupatinath,75
+17,6,1,25.5,0.6,64.0,Drizzle,None,Bhaktapur,224
+7,6,0,29.0,0.1,55.0,Clear,New Year Parade,Jawalakhel,247
+16,0,1,15.6,0.5,52.0,Clear,None,Bhaktapur,175
+4,1,1,26.5,0.1,48.0,Cloudy,None,Bhaktapur,83
+22,0,0,26.6,0.1,62.0,Foggy,None,Thamel,174
+2,3,0,19.5,0.8,42.0,Cloudy,None,Pashupatinath,66
+21,6,1,22.2,,47.0,Cloudy,Religious Event,Koteshwor,214
+18,5,1,,0.5,59.0,Foggy,Concert,Jawalakhel,258
+16,0,1,29.79878930425858,0.0,52.0,Clear,None,Kalanki,158
+11,6,1,20.8,0.2,54.0,Foggy,Public Festival,Kalanki,218
+9,2,0,21.6,0.3,87.0,Cloudy,None,Thamel,155
+6,3,0,28.1,0.2,82.0,Foggy,Concert,Pulchowk,210
+12,1,0,22.3,0.3,51.0,Clear,Religious Event,Pashupatinath,187
+12,3,1,30.2,0.4,66.0,Clear,None,Kalanki,144
+1,1,0,23.5,1.0,80.0,Cloudy,None,New Road,96
+14,3,1,24.2,0.1,53.0,Foggy,None,Jawalakhel,163
+17,3,0,25.1,2.8,46.0,Rainy,None,Durbar Marg,239
+9,4,0,13.8,0.7,48.0,Drizzle,None,Jawalakhel,130
+4,6,1,23.9265461908847,0.0,48.0,Clear,None,Pashupatinath,113
+0,3,1,27.0,0.6,58.0,Cloudy,None,New Road,112
+9,2,0,18.3,0.1,80.0,Cloudy,Public Festival,Jawalakhel,206
+21,5,0,15.4,0.1,83.0,Cloudy,New Year Parade,Durbar Marg,187
+23,4,0,25.9,0.1,84.0,Cloudy,None,Pashupatinath,80
+23,5,1,24.2,0.3,49.0,Clear,Concert,Baneshwor,225
+19,3,1,29.3,2.4,,Rainy,None,Pulchowk,223
+0,1,0,24.2,2.5,59.0,Rainy,None,Bhaktapur,133
+13,4,1,29.6,0.2,63.0,Clear,Concert,Thamel,206
+8,5,1,20.1,0.4,82.0,Clear,None,Bhaktapur,210
+21,3,0,22.8,0.1,57.0,Foggy,None,New Road,158
+19,5,1,30.3,0.5,43.0,Cloudy,None,Jawalakhel,207
+23,2,1,17.4,1.0,74.0,Cloudy,Concert,Durbar Marg,226
+0,3,1,30.4,0.9,60.0,Cloudy,Religious Event,Pashupatinath,145
+23,3,0,30.1,0.4,80.0,Cloudy,None,Bhaktapur,86
+17,1,0,26.9,0.4,79.0,Cloudy,New Year Parade,Jawalakhel,222
+16,2,1,23.7,4.2,54.0,Drizzle,None,Pulchowk,194
+2,1,0,18.2,0.7,68.0,Drizzle,New Year Parade,Kalanki,159
+12,6,1,28.1,1.2,53.0,Cloudy,None,Thamel,166
+10,2,0,29.2,0.4,87.0,Clear,None,Pashupatinath,93
+12,4,0,18.1,0.0,63.0,Cloudy,Religious Event,Durbar Marg,211
+19,6,0,29.8,0.0,74.0,Clear,None,Koteshwor,202
+12,6,0,14.5,0.1,60.0,Clear,None,Thamel,128
+4,4,1,21.3,1.5,49.0,Drizzle,Concert,Thamel,211
+0,3,0,20.1,0.7,45.0,Drizzle,None,New Road,120
+21,5,1,17.0,0.0,69.0,Clear,None,Pulchowk,158
+10,0,0,17.8,1.3,67.0,Drizzle,None,Durbar Marg,149
+5,3,1,18.7,0.3,87.0,Cloudy,None,Koteshwor,104
+16,0,1,27.7,0.3,81.0,Clear,None,Pulchowk,174
+5,5,0,,0.4,75.0,Foggy,None,Pulchowk,84
+1,3,1,19.4,0.6,51.0,Cloudy,Religious Event,Jawalakhel,139
+9,2,1,18.0,2.5,48.0,Rainy,Religious Event,New Road,301
+6,1,1,20.7,0.3,42.0,Foggy,None,Baneshwor,184
+1,4,0,29.6,0.6,56.0,Drizzle,Concert,Bhaktapur,141
+23,0,1,32.5,0.1,49.0,Foggy,None,Durbar Marg,146
+22,3,1,30.0,0.6,59.0,Drizzle,Religious Event,Durbar Marg,250
+15,5,0,26.8,0.6,40.0,Drizzle,None,New Road,187
+2,0,0,34.7,0.3,80.0,Cloudy,None,Pashupatinath,65
+14,5,1,,0.3,74.0,Cloudy,None,New Road,193
+23,5,1,37.7,0.1,85.0,Foggy,Concert,Thamel,249
+5,2,1,11.6,0.1,54.0,Cloudy,Religious Event,Bhaktapur,164
+1,1,0,26.6,3.3,84.0,,Concert,Kalanki,180
+1,6,0,20.9,0.2,48.0,Foggy,None,Koteshwor,85
+11,2,0,19.7,0.3,64.0,Cloudy,Concert,Durbar Marg,198
+4,2,1,21.0,1.5,76.0,Drizzle,None,Thamel,168
+14,5,1,25.8,5.3,58.0,Rainy,None,Thamel,236
+13,4,0,26.5,0.7,48.0,Cloudy,Concert,New Road,188
+18,1,1,30.9,0.4,43.0,Cloudy,New Year Parade,Durbar Marg,283
+21,4,1,20.6,1.3,,Cloudy,None,Durbar Marg,202
+1,1,1,22.9,0.3,56.0,Cloudy,None,Thamel,134
+2,6,1,27.4,0.2,63.0,Clear,None,Pulchowk,122
+19,5,0,30.5,0.2,89.0,Foggy,None,Jawalakhel,182
+9,6,0,27.7,0.3,62.0,Cloudy,None,New Road,183
+5,4,0,19.5,0.7,41.0,Cloudy,None,Durbar Marg,10
+3,1,1,20.2,0.2,63.0,Foggy,None,Pulchowk,115
+13,1,1,20.0,0.1,47.0,Foggy,None,Baneshwor,164
+9,2,0,24.3,0.1,87.0,Clear,New Year Parade,Durbar Marg,212
+2,6,1,,0.5,72.0,Clear,Religious Event,Baneshwor,228
+16,6,1,18.8,0.9,43.0,Cloudy,Religious Event,Baneshwor,255
+11,6,0,33.8,0.4,58.0,Clear,None,Durbar Marg,172
+17,2,0,23.4,,81.0,Clear,None,New Road,162
+5,4,0,23.6,0.2,43.0,Foggy,None,New Road,107
+12,6,1,15.1,0.6,77.0,Cloudy,None,Durbar Marg,172
+19,5,1,10.8,0.1,53.0,Foggy,None,Pashupatinath,197
+17,6,1,19.9,5.8,80.0,Drizzle,None,Durbar Marg,287
+1,0,1,17.7,0.3,57.0,Clear,None,Thamel,130
+21,2,1,19.8,2.7,59.0,Rainy,Public Festival,Baneshwor,292
+4,6,0,13.9,0.2,64.0,Foggy,None,Pashupatinath,81
+17,4,1,16.0,0.0,78.0,Foggy,Religious Event,Durbar Marg,273
+9,4,1,23.4,0.0,72.0,Clear,New Year Parade,Pulchowk,229
+21,1,1,24.9,0.5,76.0,Clear,None,Kalanki,143
+2,4,1,20.5,0.1,85.0,Cloudy,None,Pulchowk,101
+13,0,0,38.8,0.6,49.0,Cloudy,None,Baneshwor,132
+4,4,0,28.8,0.0,59.0,Clear,None,Pulchowk,59
+10,2,0,20.0,0.5,83.0,Foggy,None,Baneshwor,156
+7,0,1,21.0,0.2,47.0,Foggy,New Year Parade,Jawalakhel,245
+18,6,1,33.3,0.2,49.0,Clear,New Year Parade,Pulchowk,269
+13,0,1,38.7,0.0,61.0,Foggy,None,Baneshwor,164
+3,4,0,17.5,0.2,46.0,Cloudy,None,New Road,88
+12,4,0,27.5,0.6,79.0,Drizzle,None,Jawalakhel,161
+7,0,1,18.0,0.2,48.0,Clear,None,Koteshwor,217
+22,6,0,13.7,0.1,65.0,Cloudy,None,Bhaktapur,129
+5,5,0,20.7,2.1,80.0,Rainy,Religious Event,Koteshwor,226
+23,6,0,25.8,0.6,53.0,Drizzle,None,Durbar Marg,185
+19,5,1,26.7,0.3,74.0,Foggy,None,Bhaktapur,200
+12,4,1,27.8,0.1,59.0,Cloudy,None,Baneshwor,159
+22,3,1,19.0,1.4,56.0,Drizzle,Public Festival,Koteshwor,256
+6,5,1,,0.0,55.0,Foggy,None,Koteshwor,213
+3,5,0,21.8,0.2,54.0,Foggy,None,Durbar Marg,149
+23,0,0,23.4,3.6,88.0,Rainy,Religious Event,Baneshwor,219
+18,0,0,22.7,0.3,67.0,Foggy,None,Baneshwor,167
+10,1,1,18.5,0.7,66.0,Drizzle,New Year Parade,New Road,253
+10,3,1,24.3,0.6,80.0,Cloudy,Concert,Durbar Marg,229
+12,2,0,20.2,0.1,40.0,Cloudy,None,Pulchowk,69
+13,0,1,18.3,0.1,82.0,Cloudy,None,Thamel,149
+1,5,1,25.2,0.1,64.0,Clear,None,Pulchowk,335
+5,3,0,21.8,0.4,75.0,Foggy,None,Pashupatinath,79
+11,2,0,28.8,1.2,75.0,Drizzle,Religious Event,Pashupatinath,195
+12,2,0,31.5,3.4,50.0,Rainy,None,Bhaktapur,176
+0,6,0,20.6,0.3,46.0,Cloudy,None,Jawalakhel,81
+16,5,0,21.7,0.7,70.0,Cloudy,Religious Event,Baneshwor,249
+8,6,1,27.6,0.0,55.0,Clear,None,Baneshwor,208
+7,2,1,25.3,0.8,55.0,Drizzle,None,Jawalakhel,218
+0,1,0,20.7,1.3,57.0,Cloudy,None,Thamel,114
+15,1,0,,0.1,53.0,Foggy,None,Kalanki,100
+8,5,1,18.6,2.4,49.0,Drizzle,Religious Event,Baneshwor,336
+12,3,0,17.2,1.8,87.0,Cloudy,None,New Road,152
+11,3,0,37.7,0.1,71.0,Cloudy,None,Jawalakhel,108
+0,5,0,15.1,0.1,61.0,Foggy,Concert,Kalanki,150
+1,1,1,29.1,1.3,66.0,Drizzle,None,Jawalakhel,116
+14,5,0,20.9,0.6,86.0,Drizzle,None,Baneshwor,184
+21,5,0,15.4,0.1,83.0,Cloudy,None,Durbar Marg,195
+8,5,1,23.1,0.7,44.0,Drizzle,None,Durbar Marg,255
+19,0,0,20.4,0.1,65.0,Foggy,None,Durbar Marg,172
+1,3,1,15.2,0.2,65.0,Foggy,New Year Parade,Pashupatinath,181
+6,6,1,32.9,0.3,86.0,Clear,None,Koteshwor,201
+7,4,1,21.8,0.1,46.0,Cloudy,Religious Event,Pashupatinath,249
+17,5,0,21.8,0.7,71.0,Drizzle,New Year Parade,Pulchowk,283
+6,1,0,29.8,0.4,45.0,Foggy,None,Bhaktapur,132
+6,6,0,26.7,1.6,74.0,Drizzle,None,Thamel,230
+21,3,0,23.9,0.3,58.0,Clear,None,Durbar Marg,154
+11,5,1,28.5,2.3,49.0,Rainy,Concert,Pashupatinath,248
+12,0,0,29.9,0.8,63.0,Drizzle,None,Kalanki,148
+3,0,0,24.9,0.3,84.0,Clear,None,Baneshwor,93
+13,1,0,23.3,2.7,45.0,Drizzle,Concert,Koteshwor,237
+17,5,0,29.4,3.9,89.0,Drizzle,None,Pashupatinath,211
+8,2,1,19.4,0.6,45.0,Drizzle,None,Pulchowk,221
+12,6,1,15.5,0.4,65.0,Foggy,None,Bhaktapur,160
+1,1,0,27.0,7.2,42.0,Drizzle,Concert,Thamel,226
+16,1,0,22.2,0.0,68.0,Clear,New Year Parade,Durbar Marg,223
+17,4,0,26.6,0.1,82.0,Foggy,None,Pulchowk,176
+8,2,0,27.1,0.6,40.0,Drizzle,None,Durbar Marg,205
+4,6,0,16.4,0.1,85.0,Foggy,None,Pashupatinath,91
+2,3,0,30.3,0.2,50.0,Cloudy,None,Pulchowk,52
+10,0,0,19.0,0.0,42.0,Clear,New Year Parade,Thamel,216
+2,2,0,18.3,0.3,68.0,Clear,Public Festival,Baneshwor,137
+14,6,1,15.5,1.4,42.0,Drizzle,Religious Event,New Road,295
+12,5,0,36.1,0.1,54.0,Cloudy,None,Baneshwor,144
+17,6,0,28.0,0.2,80.0,Cloudy,None,Baneshwor,204
+4,1,1,11.5,0.6,73.0,Cloudy,None,Thamel,138
+16,3,1,22.5,0.0,41.0,Clear,None,Thamel,174
+21,2,0,25.8,5.0,59.0,Drizzle,None,Baneshwor,169
+11,5,1,27.7,0.0,48.0,Cloudy,None,Baneshwor,155
+7,3,0,38.8,0.1,50.0,Foggy,None,New Road,227
+11,5,0,20.6,0.3,53.0,Cloudy,Public Festival,Thamel,214
+17,5,0,26.6,1.5,44.0,Drizzle,None,Durbar Marg,259
+13,4,1,28.9,3.8,81.0,Rainy,Concert,Bhaktapur,256
+2,0,1,10.0,0.2,45.0,Clear,Religious Event,Jawalakhel,155
+3,4,0,29.5,0.6,83.0,Cloudy,Concert,Jawalakhel,106
+15,3,0,18.8,0.2,53.0,Cloudy,Concert,Jawalakhel,174
+20,0,1,30.2,0.3,65.0,Clear,None,Baneshwor,164
+4,5,1,25.0,0.1,57.0,Foggy,None,Koteshwor,173
+20,5,1,28.4,2.8,73.0,Drizzle,None,Durbar Marg,257
+11,4,1,27.0,0.1,68.0,Cloudy,None,New Road,181
+23,6,1,23.6,0.3,67.0,Clear,None,Pulchowk,133
+2,3,0,24.9,1.7,75.0,Cloudy,Public Festival,Bhaktapur,149
+11,6,1,22.7,0.0,88.0,Clear,None,Durbar Marg,178
+23,5,1,39.1,0.0,62.0,Foggy,Religious Event,Durbar Marg,254
+23,0,0,29.6,6.0,71.0,Drizzle,None,Pulchowk,134
+9,4,0,20.3,0.5,55.0,Foggy,None,Durbar Marg,141
+17,5,0,25.9,0.0,80.0,Cloudy,Concert,Pashupatinath,239
+19,6,0,29.0,0.2,63.0,Clear,None,Thamel,202
+9,1,0,27.9,1.1,87.0,Drizzle,Religious Event,Durbar Marg,262
+16,2,1,16.0,0.1,58.0,Cloudy,Concert,Baneshwor,220
+2,0,1,26.5,1.3,83.0,Drizzle,None,Koteshwor,152
+6,1,0,15.5,0.5,78.0,,None,Kalanki,131
+20,2,0,20.9,1.3,56.0,Cloudy,New Year Parade,Baneshwor,229
+19,6,1,30.1,0.0,40.0,Cloudy,None,Jawalakhel,194
+13,6,0,13.9,0.1,41.0,Clear,None,Thamel,151
+0,4,0,38.2,0.0,76.0,Cloudy,None,Bhaktapur,69
+19,4,0,25.1,0.0,89.0,Foggy,None,Pashupatinath,176
+20,5,1,37.6,1.1,72.0,Cloudy,New Year Parade,Kalanki,266
+0,4,0,22.1,1.7,44.0,Cloudy,None,New Road,110
+4,0,0,38.4,0.1,51.0,Foggy,None,Baneshwor,122
+16,5,1,19.3,0.1,40.0,Foggy,None,Durbar Marg,225
+12,4,1,35.1,2.1,80.0,Rainy,None,Kalanki,203
+6,1,0,21.1,0.4,63.0,Foggy,None,Bhaktapur,138
+2,1,1,29.0,0.7,66.0,Cloudy,None,Baneshwor,98
+2,2,0,20.8,0.4,51.0,Clear,None,Kalanki,57
+23,0,1,12.2,0.5,74.0,Cloudy,None,Kalanki,130
+13,3,0,23.4,1.4,80.0,Drizzle,Public Festival,Thamel,259
+1,1,0,24.5,0.2,89.0,Cloudy,None,Koteshwor,72
+2,6,0,24.2,0.1,88.0,Clear,New Year Parade,New Road,170
+23,1,0,23.8,0.4,72.0,Clear,None,New Road,127
+11,0,1,24.2,0.6,60.0,Cloudy,None,Pashupatinath,129
+20,6,1,28.6,0.5,51.0,Foggy,None,Bhaktapur,183
+19,1,1,36.9,0.9,59.0,Drizzle,None,Pulchowk,189
+17,0,1,23.8,0.6,52.0,Cloudy,None,Pashupatinath,182
+21,4,0,22.7,2.4,51.0,Rainy,None,New Road,190
+19,5,0,13.9,0.4,55.0,Clear,Public Festival,Thamel,257
+19,6,0,20.7,0.6,64.0,Drizzle,Religious Event,Koteshwor,264
+5,0,1,21.9,0.1,45.0,Foggy,Public Festival,Koteshwor,178
+22,4,1,28.6,0.0,52.0,Foggy,None,Jawalakhel,148
+20,4,1,23.4,0.6,43.0,Cloudy,None,New Road,184
+18,3,0,27.7,0.5,74.0,Cloudy,None,Pulchowk,169
+0,6,1,29.9,0.1,71.0,Clear,New Year Parade,Bhaktapur,171
+7,2,0,18.2,0.3,72.0,Cloudy,None,Thamel,179
+13,4,0,,1.6,41.0,Drizzle,None,Baneshwor,176
+14,6,1,16.0,0.5,78.0,Foggy,None,Durbar Marg,194
+9,4,0,26.8,0.4,82.0,Cloudy,Religious Event,Durbar Marg,228
+16,1,0,24.8,0.2,42.0,Clear,Public Festival,Baneshwor,206
+4,5,1,35.9,0.3,51.0,Clear,None,Bhaktapur,124
+12,4,1,27.5,0.4,70.0,Cloudy,New Year Parade,Jawalakhel,186
+12,4,1,29.5,0.2,85.0,Cloudy,None,Durbar Marg,156
+0,4,1,22.8,1.4,62.0,Drizzle,Concert,Durbar Marg,214
+16,2,1,17.8,0.1,65.0,Cloudy,Religious Event,Kalanki,204
+17,1,0,21.3,0.7,61.0,Cloudy,None,Thamel,171
+0,6,0,26.8,2.6,73.0,Rainy,None,Jawalakhel,109
+13,4,1,23.3,2.0,64.0,Drizzle,New Year Parade,Kalanki,225
+16,1,0,,1.0,48.0,Drizzle,Religious Event,Thamel,245
+1,0,1,14.5,,84.0,Foggy,None,Baneshwor,115
+9,5,0,24.5,1.3,75.0,Drizzle,None,Bhaktapur,179
+20,4,0,21.3,1.5,,Cloudy,None,Thamel,184
+23,2,0,26.1,0.2,47.0,Cloudy,None,Pashupatinath,109
+14,3,1,20.3,0.1,71.0,Clear,None,Pashupatinath,125
+4,5,1,,0.8,45.0,Drizzle,None,New Road,182
+0,4,0,29.0,1.9,55.0,Cloudy,New Year Parade,Bhaktapur,147
+18,5,0,30.8,0.0,73.0,Clear,None,Jawalakhel,202
+21,4,1,21.9,,53.0,Clear,None,Pashupatinath,140
+7,0,0,30.3,0.2,83.0,Cloudy,Concert,Durbar Marg,261
+11,3,0,26.1,3.0,56.0,Rainy,None,Durbar Marg,188
+5,5,0,22.5,0.2,67.0,Foggy,None,Kalanki,98
+3,1,1,19.8,0.2,88.0,Foggy,Religious Event,Bhaktapur,147
+14,3,1,20.2,3.1,89.0,Rainy,None,Pashupatinath,209
+2,5,1,20.2,0.4,65.0,Cloudy,None,Bhaktapur,112
+18,2,0,28.1,0.0,74.0,Cloudy,None,Thamel,197
+3,3,1,38.8,0.9,42.0,,None,Durbar Marg,168
+21,2,0,24.6,1.0,55.0,Cloudy,None,Bhaktapur,67
+14,5,1,21.5,1.9,44.0,Drizzle,None,Bhaktapur,181
+20,0,1,28.8,0.3,71.0,Clear,None,Pulchowk,153
+16,3,0,28.6,0.3,58.0,Foggy,Public Festival,Durbar Marg,245
+13,6,0,28.9,0.9,45.0,Drizzle,Concert,Jawalakhel,202
+21,2,1,11.5,,47.0,Cloudy,None,Pashupatinath,115
+23,0,1,25.3,0.0,55.0,Cloudy,New Year Parade,Pashupatinath,187
+15,5,0,31.7,4.1,57.0,Drizzle,None,Kalanki,205
+16,6,0,10.7,,85.0,Cloudy,Public Festival,Jawalakhel,201
+4,0,0,30.0,0.1,76.0,Clear,None,New Road,102
+21,1,0,30.7,0.5,85.0,Foggy,Religious Event,Thamel,206
+10,4,1,18.0,0.3,51.0,Foggy,None,Koteshwor,161
+4,5,0,25.6,0.1,67.0,Clear,Concert,New Road,172
+18,3,1,13.5,0.3,83.0,Foggy,None,Pulchowk,172
+7,3,1,20.7,0.4,44.0,Clear,None,Thamel,201
+10,6,0,26.8,0.1,60.0,Foggy,None,Koteshwor,222
+22,5,1,27.0,1.0,46.0,Drizzle,None,Koteshwor,178
+10,6,0,20.6,1.2,61.0,Cloudy,None,Jawalakhel,143
+16,3,0,24.8,5.2,66.0,Rainy,None,Bhaktapur,235
+7,4,1,27.6,0.2,81.0,Cloudy,None,Jawalakhel,173
+21,1,0,24.1,0.2,79.0,Cloudy,None,Baneshwor,107
+19,0,1,26.9,4.2,84.0,Drizzle,None,Bhaktapur,231
+19,4,1,31.4,4.0,40.0,Rainy,Concert,New Road,357
+16,4,0,23.1,1.8,70.0,Drizzle,Religious Event,Jawalakhel,223
+0,3,0,20.5,1.2,65.0,Cloudy,None,Pulchowk,86
+0,5,1,24.9,0.4,65.0,Cloudy,Religious Event,Pashupatinath,174
+18,0,0,22.2,0.7,79.0,Drizzle,None,Jawalakhel,159
+5,6,1,37.2,1.1,49.0,Cloudy,None,Jawalakhel,147
+12,3,1,17.0,1.9,83.0,Drizzle,None,Koteshwor,226
+9,1,0,23.2,0.0,77.0,Foggy,None,Koteshwor,168
+8,6,1,22.6,0.5,65.0,Clear,None,Koteshwor,205
+3,2,1,19.2,0.1,49.0,Cloudy,None,New Road,124
+5,4,1,31.6,0.3,53.0,Clear,Religious Event,Kalanki,185
+5,4,0,20.2,3.2,79.0,Rainy,Concert,New Road,246
+16,4,1,13.6,0.2,86.0,Clear,New Year Parade,Jawalakhel,228
+22,3,1,21.6,0.3,67.0,Clear,Public Festival,Jawalakhel,208
+8,3,1,12.8,0.3,70.0,Foggy,None,Pashupatinath,211
+21,2,1,27.6,0.2,81.0,Clear,None,Koteshwor,144
+3,5,0,11.6,0.9,47.0,Cloudy,None,Bhaktapur,88
+1,1,1,22.1,,58.0,Cloudy,New Year Parade,New Road,194
+6,3,1,14.3,0.3,62.0,Cloudy,None,Baneshwor,341
+6,0,0,26.4,1.0,88.0,Cloudy,None,Durbar Marg,139
+13,3,0,19.0,0.6,59.0,Cloudy,None,New Road,125
+1,0,1,29.9,0.7,87.0,Drizzle,None,Baneshwor,170
+1,6,1,27.5,1.2,80.0,Cloudy,,Jawalakhel,110
+3,5,1,15.6,0.0,66.0,Foggy,Concert,Pashupatinath,185
+0,2,1,22.6,0.4,88.0,Clear,Religious Event,Kalanki,143
+5,1,1,23.0,3.2,66.0,Drizzle,None,New Road,151
+18,4,1,26.0,,80.0,Drizzle,None,Bhaktapur,241
+4,3,1,28.7,0.2,42.0,Foggy,Religious Event,Jawalakhel,159
+20,2,1,29.7,0.2,52.0,Cloudy,Religious Event,Bhaktapur,230
+16,1,1,13.7,0.0,82.0,Clear,Public Festival,New Road,261
+0,1,0,10.1,1.4,71.0,Drizzle,None,Pulchowk,93
+11,5,0,15.1,0.1,46.0,Clear,Concert,Baneshwor,193
+10,6,1,19.2,0.1,66.0,Clear,None,New Road,160
+15,0,0,18.5,0.1,41.0,Foggy,New Year Parade,Pulchowk,186
+9,2,1,28.3,0.8,79.0,Cloudy,None,Durbar Marg,162
+13,3,1,30.3,0.6,53.0,Cloudy,None,Thamel,126
+4,2,0,22.4,0.4,56.0,Cloudy,None,Baneshwor,115
+16,1,0,17.4,0.5,67.0,Foggy,None,Baneshwor,148
+4,1,0,21.1,0.6,66.0,Cloudy,None,Thamel,106
+12,5,0,16.5,0.3,78.0,Foggy,,Pulchowk,140
+15,1,0,26.2,0.1,84.0,Cloudy,None,Bhaktapur,101
+15,3,0,24.0,0.8,44.0,,Religious Event,Pashupatinath,176
+14,2,1,31.3,0.3,45.0,Foggy,None,Pashupatinath,166
+4,3,0,21.5,1.2,60.0,Cloudy,,Baneshwor,115
+16,6,1,31.3,4.0,54.0,Rainy,Public Festival,Thamel,331
+17,6,0,23.6,1.7,69.0,Drizzle,None,Bhaktapur,197
+2,3,0,26.2,0.4,45.0,Cloudy,Concert,Koteshwor,138
+20,4,0,24.6,0.1,87.0,Cloudy,None,Bhaktapur,137
+18,4,0,19.3,0.5,42.0,Clear,Public Festival,New Road,256
+21,6,0,28.7,1.3,69.0,Drizzle,None,Bhaktapur,171
+7,1,1,32.6,0.9,54.0,Drizzle,Concert,New Road,305
+17,2,1,30.6,7.5,85.0,Rainy,None,Pashupatinath,246
+23,5,1,16.9,0.9,,Drizzle,Religious Event,Durbar Marg,264
+0,4,1,31.1,0.4,56.0,Cloudy,None,Pashupatinath,98
+19,5,0,16.1,1.1,80.0,Cloudy,None,Koteshwor,215
+14,0,0,24.4,0.3,52.0,Cloudy,None,Thamel,122
+10,1,1,30.0,2.4,67.0,Rainy,None,New Road,208
+4,4,0,,0.1,50.0,Clear,None,Baneshwor,93
+4,6,1,27.3,4.8,60.0,Rainy,None,Bhaktapur,193
+1,0,1,30.2,2.8,83.0,Drizzle,None,Jawalakhel,122
+18,3,1,23.0,0.7,47.0,Cloudy,Religious Event,Bhaktapur,222
+7,5,1,17.7,1.3,83.0,Drizzle,None,Pulchowk,220
+9,1,1,12.0,0.1,57.0,Foggy,Religious Event,Baneshwor,262
+14,0,1,28.5,1.6,72.0,Drizzle,New Year Parade,Thamel,242
+4,5,0,36.8,0.4,50.0,Foggy,None,Pulchowk,139
+6,3,1,26.1,0.1,58.0,Clear,None,Durbar Marg,207
+0,4,1,23.1,6.4,62.0,Rainy,None,Koteshwor,197
+15,0,0,19.0,0.4,84.0,Cloudy,None,Bhaktapur,112
+23,1,0,22.1,1.5,50.0,Drizzle,None,Pashupatinath,151
+13,3,0,22.4,0.9,68.0,Drizzle,None,Baneshwor,147
+3,0,1,23.4,5.5,61.0,Rainy,None,Bhaktapur,130
+1,0,0,25.9,1.3,42.0,Drizzle,Public Festival,Durbar Marg,224
+6,4,0,23.2,0.3,69.0,Cloudy,None,Kalanki,137
+12,2,0,11.5,1.2,50.0,Drizzle,None,Pulchowk,129
+16,0,0,24.1,0.1,40.0,Clear,None,Pulchowk,136
+0,6,1,24.2,0.1,54.0,Cloudy,Religious Event,Bhaktapur,179
+4,4,1,24.7,6.2,52.0,Rainy,None,Koteshwor,178
+6,5,1,26.0,0.3,43.0,Foggy,None,Baneshwor,234
+23,5,0,27.0,0.1,76.0,Foggy,Religious Event,Bhaktapur,198
+22,4,1,22.1,1.7,63.0,Drizzle,None,Pashupatinath,172
+3,1,1,25.9,0.2,49.0,Cloudy,Religious Event,Jawalakhel,136
+11,3,1,29.7,0.1,69.0,Clear,Religious Event,Baneshwor,211
+23,6,0,19.4,0.4,73.0,Clear,New Year Parade,Kalanki,187
+3,2,0,22.0,5.6,78.0,Rainy,None,Pulchowk,120
+1,1,0,31.6,0.1,54.0,Foggy,New Year Parade,Kalanki,151
+13,6,0,21.2,1.4,84.0,Drizzle,None,Pulchowk,148
+16,5,0,33.9,0.3,58.0,Cloudy,None,Bhaktapur,125
+21,5,0,24.5,0.2,82.0,Foggy,Religious Event,Thamel,222
+7,0,0,21.3,0.5,58.0,Foggy,None,Kalanki,174
+15,4,1,29.7,0.1,49.0,Cloudy,Religious Event,Koteshwor,199
+2,2,1,23.3,0.8,51.0,Cloudy,None,Bhaktapur,55
+7,2,1,18.7,1.0,83.0,Drizzle,Religious Event,Pashupatinath,286
+11,6,0,28.4,0.2,65.0,Cloudy,None,New Road,135
+3,6,0,16.8,0.0,61.0,Clear,None,Kalanki,107
+17,1,0,27.1,0.3,72.0,Cloudy,None,Baneshwor,201
+15,1,1,12.7,0.7,56.0,Drizzle,None,New Road,183
+14,0,0,16.1,0.6,51.0,Drizzle,New Year Parade,Pashupatinath,185
+2,1,0,29.1,2.0,69.0,Cloudy,None,Thamel,111
+14,5,0,31.9,0.3,74.0,Clear,Religious Event,New Road,182
+16,2,1,28.7,0.1,50.0,Clear,Concert,Baneshwor,251
+22,1,0,13.0,1.6,65.0,Cloudy,None,Jawalakhel,129
+16,5,1,30.8,2.5,76.0,Drizzle,Religious Event,Pashupatinath,297
+0,1,0,15.1,0.9,46.0,Cloudy,None,Durbar Marg,85
+19,3,0,20.4,0.8,60.0,Cloudy,Public Festival,Kalanki,228
+4,0,1,11.5,0.2,81.0,Foggy,None,Bhaktapur,99
+22,6,1,11.0,1.4,89.0,Drizzle,None,Pulchowk,191
+12,3,1,15.6,0.7,69.0,Cloudy,New Year Parade,Baneshwor,202
+3,0,1,27.0,,45.0,Drizzle,None,Pulchowk,147
+1,0,1,23.7,1.1,75.0,Drizzle,Religious Event,Koteshwor,232
+0,2,0,13.0,0.3,64.0,Cloudy,New Year Parade,Pulchowk,130
+19,4,0,30.1,0.0,86.0,Foggy,Public Festival,Kalanki,213
+19,4,1,27.8,0.4,51.0,Foggy,None,Pashupatinath,190
+18,3,0,21.6,1.4,88.0,Cloudy,None,Pulchowk,156
+3,3,1,18.6,1.1,72.0,Drizzle,None,Pulchowk,157
+1,3,1,29.4,1.0,54.0,Drizzle,None,Bhaktapur,118
+10,3,0,16.9,1.0,69.0,Cloudy,None,Baneshwor,120
+19,3,0,15.6,0.5,79.0,Foggy,Religious Event,Bhaktapur,214
+13,6,0,14.2,0.4,,Clear,None,Jawalakhel,128
+14,6,0,19.1,1.5,56.0,Drizzle,None,Bhaktapur,160
+21,5,0,22.2,0.4,44.0,Clear,New Year Parade,Durbar Marg,217
+11,5,1,20.5,0.0,71.0,Clear,None,Pashupatinath,179
+0,5,1,18.8,0.2,85.0,Clear,Public Festival,Pulchowk,172
+9,4,0,23.2,0.1,86.0,Clear,None,New Road,132
+16,4,0,23.2,0.2,59.0,Foggy,None,Thamel,307
+0,2,0,27.7,,54.0,Cloudy,None,Baneshwor,122
+5,6,0,29.5,0.2,82.0,Foggy,None,Koteshwor,139
+12,0,0,17.3,0.0,50.0,Foggy,Religious Event,Bhaktapur,354
+17,4,0,19.8,0.7,65.0,Cloudy,None,Pashupatinath,170
+21,5,0,33.1,0.5,60.0,Clear,None,Durbar Marg,161
+22,0,1,17.1,0.3,82.0,Foggy,None,New Road,158
+13,0,1,28.4,1.0,43.0,Drizzle,None,Jawalakhel,163
+17,1,1,19.5,1.4,70.0,,None,Pashupatinath,214
+18,6,1,23.9,0.2,41.0,Cloudy,None,Koteshwor,205
+13,5,1,28.5,0.5,81.0,Cloudy,None,Pulchowk,175
+19,3,0,37.5,1.0,58.0,Cloudy,None,Bhaktapur,123
+2,3,0,18.1,0.7,61.0,Cloudy,None,Bhaktapur,65
+5,2,0,27.3,0.7,56.0,Cloudy,None,Bhaktapur,62
+0,4,0,26.8,0.6,42.0,Cloudy,None,Jawalakhel,54
+7,4,0,19.1,4.2,82.0,,Public Festival,Pashupatinath,290
+4,6,1,16.1,0.6,67.0,Cloudy,None,Baneshwor,128
+2,2,0,22.9,0.3,57.0,Clear,None,Durbar Marg,112
+11,5,0,28.4,0.1,47.0,Foggy,None,Durbar Marg,192
+6,3,1,12.9,0.2,87.0,Cloudy,None,Durbar Marg,198
+1,2,1,13.7,0.6,77.0,Cloudy,None,Thamel,135
+5,2,1,34.7,0.3,,Cloudy,None,Baneshwor,23
+10,5,0,25.4,0.4,83.0,Foggy,None,Thamel,144
+18,3,1,13.2,0.0,42.0,Cloudy,Public Festival,Baneshwor,245
+16,1,1,23.1,0.6,73.0,Drizzle,Public Festival,Jawalakhel,255
+4,0,1,17.2,1.0,57.0,Cloudy,None,Jawalakhel,100
+3,6,0,38.5,0.6,52.0,Drizzle,Public Festival,Pulchowk,189
+17,3,0,19.9,1.8,55.0,Cloudy,None,Jawalakhel,207
+12,4,1,10.8,1.5,72.0,Cloudy,None,Pulchowk,155
+10,6,0,15.4,0.4,73.0,Clear,None,Koteshwor,156
+21,1,0,31.4,0.6,83.0,Cloudy,None,Kalanki,103
+22,0,1,24.0,0.3,,Clear,None,Kalanki,143
+21,5,0,,0.0,85.0,Foggy,None,Jawalakhel,91
+12,1,1,31.3,0.1,63.0,Clear,None,Bhaktapur,117
+3,4,1,36.6,0.0,53.0,Cloudy,None,Kalanki,107
+15,0,0,24.2,0.5,52.0,Foggy,Religious Event,Bhaktapur,184
+9,4,1,28.9,0.7,68.0,Drizzle,None,Kalanki,187
+12,5,1,28.0,0.9,75.0,Cloudy,None,Thamel,183
+10,6,1,20.8,0.2,60.0,Clear,None,Pulchowk,160
+10,3,1,29.2,8.9,57.0,Drizzle,None,Thamel,201
+18,3,1,32.0,1.4,48.0,Drizzle,None,Jawalakhel,239
+19,0,1,16.3,1.0,80.0,Drizzle,Religious Event,Pulchowk,277
+12,3,0,,0.0,42.0,Cloudy,None,Pulchowk,101
+1,0,1,30.6,0.2,85.0,Foggy,None,Durbar Marg,108
+1,0,1,20.5,0.0,55.0,Clear,None,Bhaktapur,63
+9,1,1,21.8,0.3,80.0,Cloudy,Public Festival,Pulchowk,227
+12,1,1,24.9,0.2,59.0,Cloudy,None,Baneshwor,172
+5,2,0,15.9,1.2,68.0,Cloudy,Religious Event,Jawalakhel,156
+16,5,1,16.8,0.5,87.0,Clear,New Year Parade,Baneshwor,254
+15,4,1,22.4,2.4,81.0,Drizzle,Concert,Durbar Marg,234
+2,1,1,28.2,9.1,53.0,Rainy,Religious Event,Pashupatinath,230
+4,5,1,27.2,0.7,45.0,Drizzle,None,Kalanki,147
+2,1,0,26.8,,54.0,Clear,None,Pulchowk,88
+7,5,1,24.2,0.0,61.0,Clear,None,Koteshwor,245
+23,3,0,26.0,4.2,86.0,Drizzle,Concert,New Road,26
+5,2,0,16.6,0.7,50.0,Drizzle,None,Pulchowk,92
+11,6,1,15.6,0.5,40.0,Clear,Public Festival,Pulchowk,226
+9,5,1,28.0,0.3,82.0,Foggy,None,Bhaktapur,197
+6,6,0,21.6,0.2,56.0,Clear,Concert,Pashupatinath,219
+9,6,1,12.4,0.2,84.0,Cloudy,None,Kalanki,202
+6,1,1,25.3,2.1,78.0,Drizzle,None,Durbar Marg,224
+17,4,1,20.2,1.0,82.0,Drizzle,Religious Event,Thamel,325
+20,4,0,10.3,0.5,58.0,Foggy,Concert,Thamel,247
+8,2,0,14.6,1.4,48.0,Cloudy,None,Durbar Marg,195
+10,5,0,33.3,0.6,52.0,Drizzle,None,Durbar Marg,189
+9,0,0,21.4,0.2,66.0,Foggy,None,Kalanki,132
+14,3,1,10.9,0.1,64.0,Cloudy,None,Bhaktapur,132
+8,2,1,33.9,1.4,67.0,Cloudy,None,Thamel,231
+17,1,1,19.0,1.9,72.0,Cloudy,None,Durbar Marg,256
+14,5,0,24.9,0.0,73.0,Foggy,Religious Event,Durbar Marg,237
+20,4,0,19.3,0.5,70.0,Foggy,None,Jawalakhel,133
+16,5,1,26.7,0.3,53.0,Foggy,None,Kalanki,182
+18,4,0,22.5,0.2,64.0,Cloudy,Religious Event,Pashupatinath,232
+18,5,0,28.6,4.6,85.0,Rainy,None,Pashupatinath,216
+21,1,1,28.9,0.5,41.0,Clear,None,Baneshwor,139
+23,4,1,34.2,0.5,42.0,Clear,None,Durbar Marg,160
+17,5,0,29.7,0.6,61.0,Drizzle,None,Durbar Marg,213
+18,6,0,,0.0,60.0,Clear,Public Festival,Thamel,292
+12,6,0,26.5,1.2,60.0,Drizzle,,Jawalakhel,190
+1,5,0,29.1,0.2,62.0,Clear,None,Baneshwor,100
+0,1,0,26.9,0.5,45.0,Clear,None,Jawalakhel,52
+12,3,1,25.1,1.5,83.0,Drizzle,None,Thamel,212
+16,6,1,24.5,0.7,51.0,Drizzle,None,Baneshwor,218
+9,1,1,24.0,0.4,78.0,Clear,None,Durbar Marg,191
+17,2,1,22.1,0.2,58.0,Foggy,New Year Parade,Pashupatinath,400
+17,5,0,25.8,1.1,85.0,Cloudy,None,Koteshwor,227
+10,6,0,14.9,1.5,41.0,Drizzle,None,Thamel,207
+14,6,1,19.1,0.2,55.0,Clear,None,Pulchowk,151
+10,5,1,26.6,1.2,76.0,Drizzle,None,Thamel,229
+13,3,1,20.9,5.4,53.0,Drizzle,None,Thamel,225
+20,3,1,23.0,0.0,68.0,Clear,Concert,Pulchowk,203
+0,6,1,32.1,0.8,78.0,Drizzle,None,Koteshwor,145
+8,6,1,13.9,0.1,88.0,Foggy,None,New Road,233
+17,6,0,27.9,1.8,55.0,Cloudy,None,Pulchowk,160
+17,1,1,25.8,2.6,42.0,Rainy,None,Pashupatinath,239
+0,4,0,19.8,2.2,50.0,Rainy,None,Pashupatinath,120
+7,3,0,21.7,0.3,,Clear,None,Pulchowk,146
+11,6,1,21.5,0.1,67.0,Cloudy,None,Baneshwor,176
+18,3,1,11.0,0.1,65.0,Foggy,None,Bhaktapur,183
+0,0,0,24.5,6.1,87.0,Drizzle,None,Jawalakhel,127
+18,4,0,24.4,0.9,87.0,Drizzle,None,Baneshwor,215
+17,6,0,32.1,0.4,51.0,Clear,Public Festival,New Road,256
+10,4,1,11.7,,41.0,Cloudy,None,Pulchowk,102
+22,0,0,29.7,0.3,84.0,Cloudy,None,Bhaktapur,88
+2,0,0,31.3,0.2,48.0,Clear,None,Koteshwor,97
+12,1,1,37.2,0.3,59.0,Clear,None,Koteshwor,149
+15,2,0,30.2,0.9,87.0,Drizzle,Religious Event,New Road,198
+8,1,0,38.9,0.1,48.0,Foggy,None,Pashupatinath,160
+1,2,1,15.1,0.2,69.0,Clear,Concert,Bhaktapur,175
+11,3,0,22.0,0.1,45.0,Foggy,None,Kalanki,117
+7,5,1,26.3,2.9,61.0,Drizzle,Public Festival,Bhaktapur,308
+6,6,0,35.2,0.2,52.0,Cloudy,Concert,Jawalakhel,196
+19,2,1,24.7,0.2,86.0,Clear,None,Jawalakhel,209
+20,6,0,29.0,0.1,79.0,Foggy,None,Pashupatinath,172
+7,0,0,24.3,2.7,63.0,Rainy,None,Jawalakhel,208
+11,0,1,13.4,0.1,61.0,Clear,New Year Parade,Baneshwor,223
+3,4,1,20.3,0.2,64.0,Foggy,None,Pashupatinath,131
+3,6,0,20.9,0.9,89.0,Drizzle,None,Thamel,138
+23,2,0,20.4,2.1,70.0,Rainy,Concert,Durbar Marg,249
+1,0,1,21.8,0.1,78.0,Cloudy,None,Thamel,108
+0,3,1,18.2,0.1,62.0,Foggy,None,Pulchowk,127
+17,5,1,37.6,0.3,81.0,Clear,Concert,Koteshwor,265
+16,3,1,23.7,0.4,59.0,Cloudy,None,Koteshwor,180
+8,2,1,,0.3,43.0,Cloudy,New Year Parade,Koteshwor,257
+23,4,0,22.3,,58.0,Rainy,New Year Parade,Durbar Marg,246
+23,6,0,21.4,0.4,75.0,Cloudy,None,Bhaktapur,139
+11,6,1,20.5,0.1,73.0,Foggy,None,Pashupatinath,166
+9,1,1,18.1,1.3,49.0,Cloudy,None,Durbar Marg,207
+10,6,0,24.5,3.4,65.0,Rainy,None,Pulchowk,190
+17,3,0,24.9,5.3,84.0,Drizzle,None,Jawalakhel,194
+7,5,1,30.9,0.1,62.0,Foggy,None,Jawalakhel,229
+9,1,1,22.3,0.9,84.0,Cloudy,Religious Event,Kalanki,210
+5,3,1,21.8,2.8,62.0,Drizzle,None,Baneshwor,143
+7,4,0,23.1,0.8,49.0,Cloudy,Religious Event,Pulchowk,231
+22,0,1,37.2,0.1,71.0,Cloudy,None,New Road,159
+2,2,1,15.4,0.3,89.0,Clear,None,Thamel,127
+19,0,1,26.1,1.2,83.0,Drizzle,None,Pulchowk,211
+23,0,0,18.6,0.0,71.0,Clear,New Year Parade,Pashupatinath,183
+16,3,0,10.5,0.1,74.0,,None,Pulchowk,112
+22,3,1,13.2,1.0,42.0,Drizzle,None,Thamel,211
+12,5,1,17.7,0.5,76.0,Cloudy,Religious Event,Baneshwor,221
+21,1,0,14.7,0.9,70.0,Drizzle,None,New Road,171
+18,2,0,18.7,0.1,60.0,Clear,New Year Parade,Baneshwor,203
+10,0,1,20.2,0.3,78.0,Foggy,Religious Event,Koteshwor,235
+8,3,1,14.4,0.3,79.0,Cloudy,None,Pashupatinath,179
+3,6,1,23.2,0.4,42.0,Clear,None,Jawalakhel,345
+22,5,1,25.0,0.2,84.0,Clear,New Year Parade,Thamel,234
+0,3,1,25.1,0.2,67.0,Cloudy,New Year Parade,Durbar Marg,178
+22,4,0,15.0,0.0,69.0,Cloudy,None,Thamel,115
+6,3,0,37.1,0.2,77.0,Clear,None,Pulchowk,108
+20,4,0,17.1,0.6,82.0,Cloudy,Concert,Jawalakhel,206
+11,2,0,33.7,0.0,50.0,Foggy,None,Bhaktapur,116
+1,2,1,21.3,0.1,81.0,Clear,None,Pashupatinath,89
+18,4,0,18.3,0.6,88.0,Cloudy,None,Jawalakhel,145
+1,0,1,29.9,4.7,65.0,Drizzle,None,Durbar Marg,165
+15,4,1,23.9,0.6,81.0,Drizzle,Religious Event,Pulchowk,217
+18,5,1,22.2,0.3,61.0,Clear,None,Pashupatinath,201
+14,3,0,30.2,1.5,67.0,Cloudy,None,Bhaktapur,132
+20,2,0,20.2,0.5,68.0,Cloudy,None,Kalanki,133
+10,2,0,30.1,3.4,46.0,Rainy,None,Pashupatinath,165
+17,2,0,13.8,1.0,61.0,Drizzle,Concert,Durbar Marg,281
+18,5,1,22.6,1.1,62.0,Cloudy,None,Bhaktapur,212
+2,0,0,22.1,0.2,40.0,Foggy,Public Festival,Thamel,155
+11,1,0,28.6,0.6,62.0,Cloudy,None,Bhaktapur,99
+3,0,1,19.2,0.7,79.0,Cloudy,None,Bhaktapur,101
+19,0,1,38.3,0.6,80.0,,None,Koteshwor,185
+17,6,1,22.2,0.1,84.0,Foggy,New Year Parade,Bhaktapur,288
+18,5,1,33.3,0.3,42.0,Clear,None,Durbar Marg,255
+7,3,0,21.8,0.6,63.0,Drizzle,None,New Road,200
+16,1,0,25.9,1.0,79.0,Cloudy,New Year Parade,Koteshwor,215
+4,0,1,17.7,0.1,50.0,Clear,Concert,Durbar Marg,172
+22,6,0,27.5,1.5,80.0,Drizzle,None,Bhaktapur,188
+3,5,0,15.7,0.8,57.0,Cloudy,New Year Parade,Jawalakhel,157
+18,3,0,24.8,0.1,88.0,Foggy,None,Baneshwor,181
+3,4,1,15.4,0.8,56.0,Cloudy,None,Jawalakhel,97
+2,5,1,21.8,0.1,42.0,Foggy,Concert,Baneshwor,193
+12,4,0,11.7,0.0,78.0,Cloudy,Public Festival,Jawalakhel,127
+22,4,0,16.3,1.3,85.0,Cloudy,None,Bhaktapur,117
+16,4,1,25.7,1.1,55.0,Cloudy,None,Pulchowk,196
+1,5,0,24.4,0.3,60.0,Clear,Public Festival,Bhaktapur,127
+0,0,0,,0.9,61.0,Cloudy,None,Durbar Marg,80
+4,5,0,11.5,0.2,60.0,Cloudy,None,Pulchowk,98
+15,2,0,15.2,0.8,57.0,Drizzle,None,New Road,143
+18,4,0,,1.1,70.0,Drizzle,New Year Parade,Bhaktapur,257
+1,5,0,24.3,3.3,58.0,Drizzle,Concert,Durbar Marg,241
+4,1,1,32.0,2.0,79.0,Cloudy,Concert,Baneshwor,188
+7,2,0,21.7,0.2,68.0,Clear,None,Kalanki,162
+10,0,1,20.4,0.2,47.0,Cloudy,None,Thamel,173
+11,5,0,21.3,4.7,41.0,Drizzle,None,Kalanki,164
+18,0,0,24.3,0.4,50.0,Clear,Concert,Koteshwor,219
+2,3,0,20.3,0.5,65.0,,None,Koteshwor,74
+1,6,0,25.9,0.2,72.0,Clear,New Year Parade,Pulchowk,149
+7,6,1,14.2,0.4,78.0,Foggy,None,Bhaktapur,212
+4,4,0,20.0,0.3,86.0,Clear,None,Thamel,103
+16,0,1,30.6,0.2,46.0,Foggy,Public Festival,Kalanki,215
+14,6,0,22.8,0.3,71.0,Clear,Concert,Baneshwor,204
+18,4,1,39.0,2.9,58.0,Drizzle,None,Koteshwor,260
+9,6,1,22.3,0.6,60.0,Drizzle,None,Kalanki,204
+19,1,1,18.1,0.1,41.0,Clear,None,Koteshwor,243
+19,6,0,18.1,0.3,43.0,Foggy,None,Thamel,377
+12,1,1,19.7,0.1,83.0,Clear,Public Festival,Bhaktapur,207
+13,6,0,17.4,0.4,68.0,Cloudy,Religious Event,Durbar Marg,190
+13,5,0,34.9,0.1,45.0,Foggy,None,New Road,159
+8,5,0,20.7,0.1,55.0,Foggy,None,Jawalakhel,145
+20,0,1,20.6,,72.0,Foggy,None,Kalanki,330
+23,2,0,28.0,0.7,56.0,Cloudy,None,Jawalakhel,72
+10,6,0,29.8,0.8,48.0,Cloudy,Concert,New Road,201
+21,0,1,15.1,0.0,52.0,Clear,None,Durbar Marg,166
+1,6,0,22.9,0.7,50.0,Drizzle,Religious Event,Jawalakhel,154
+15,3,0,28.0,0.4,80.0,Foggy,None,Pashupatinath,144
+23,3,1,19.6,1.7,52.0,Cloudy,Public Festival,Koteshwor,231
+22,5,1,28.6,0.5,52.0,Clear,None,Durbar Marg,180
+13,2,1,24.4,2.2,55.0,Drizzle,None,Koteshwor,188
+16,3,0,19.8,1.6,82.0,Drizzle,Concert,Baneshwor,232
+5,2,1,31.2,0.6,76.0,Drizzle,None,Thamel,165
+18,2,1,20.0,1.0,83.0,Cloudy,None,Kalanki,155
+19,1,1,32.8,0.9,40.0,Cloudy,None,Pashupatinath,207
+5,0,0,24.9,,63.0,Cloudy,Religious Event,Bhaktapur,120
+7,2,0,29.5,0.1,59.0,Clear,None,Pulchowk,385
+8,5,0,17.7,0.2,58.0,Clear,None,Pulchowk,240
+10,2,0,10.8,0.0,45.0,Cloudy,None,Durbar Marg,121
+21,6,1,29.5,1.4,49.0,Drizzle,New Year Parade,Thamel,277
+17,5,0,25.2,1.7,51.0,Cloudy,Concert,Baneshwor,260
+2,2,1,21.3,0.2,86.0,Foggy,None,Bhaktapur,98
+6,2,1,26.8,0.9,54.0,Cloudy,Public Festival,Pulchowk,243
+8,6,1,15.1,1.4,48.0,Drizzle,None,Bhaktapur,244
+20,6,0,29.2,3.0,85.0,Drizzle,Concert,Durbar Marg,271
+14,3,1,23.0,0.1,69.0,Foggy,None,New Road,172
+13,1,0,20.4,0.0,69.0,Clear,None,Thamel,137
+20,6,0,37.7,0.6,89.0,Drizzle,New Year Parade,Thamel,251
+11,2,0,24.6,0.2,84.0,Clear,Public Festival,Bhaktapur,179
+23,1,0,37.6,0.7,68.0,Drizzle,None,Durbar Marg,156
+3,3,0,27.1,0.8,77.0,Drizzle,New Year Parade,Durbar Marg,164
+12,4,0,30.7,0.0,80.0,Clear,Concert,Baneshwor,185
+6,3,1,32.6,2.2,59.0,Rainy,None,Kalanki,212
+5,5,0,20.0,0.5,81.0,Foggy,Public Festival,Durbar Marg,218
+11,1,1,37.1,0.3,50.0,Foggy,Concert,Bhaktapur,189
+5,1,1,17.5,0.0,75.0,Foggy,None,Jawalakhel,105
+19,4,0,14.5,0.4,59.0,Cloudy,None,Pashupatinath,143
+22,5,0,33.5,0.0,46.0,Clear,None,Kalanki,93
+13,0,1,14.4,0.0,84.0,Cloudy,None,Thamel,159
+17,3,0,25.4,0.1,43.0,Cloudy,None,Baneshwor,195
+16,6,0,26.3,0.8,63.0,Cloudy,None,Thamel,164
+15,0,0,24.0,0.0,86.0,Clear,None,Jawalakhel,85
+7,4,0,23.8,1.2,89.0,Cloudy,Public Festival,Pulchowk,236
+17,6,1,30.2,12.2,52.0,Drizzle,None,Pashupatinath,260
+8,1,0,18.5,0.1,88.0,Clear,Concert,Bhaktapur,220
+5,5,0,14.4,1.0,40.0,Cloudy,None,Bhaktapur,84
+11,4,0,18.6,0.6,68.0,Drizzle,Religious Event,Kalanki,178
+1,3,0,21.5,0.1,59.0,Clear,None,Thamel,107
+12,1,1,21.2,0.0,64.0,Clear,New Year Parade,Jawalakhel,186
+1,2,1,19.3,0.3,51.0,Cloudy,None,Durbar Marg,117
+0,3,1,19.1,0.4,76.0,Foggy,New Year Parade,Jawalakhel,184
+10,1,0,24.9,0.1,42.0,Clear,Concert,Kalanki,178
+21,0,1,29.8,2.3,87.0,Rainy,None,Pashupatinath,197
+21,2,1,17.7,1.2,88.0,Cloudy,Public Festival,Thamel,233
+11,2,1,12.9,0.4,62.0,Clear,New Year Parade,New Road,237
+2,3,1,23.2,0.1,52.0,Clear,None,New Road,124
+10,3,1,14.8,0.2,71.0,Foggy,New Year Parade,Koteshwor,228
+23,3,0,23.2,1.0,62.0,Cloudy,None,New Road,129
+5,0,1,14.1,0.1,40.0,Clear,None,Bhaktapur,112
+13,1,0,18.0,0.1,59.0,Foggy,Public Festival,Baneshwor,171
+4,5,0,17.6,0.7,87.0,Cloudy,None,Durbar Marg,124
+18,1,1,19.4,0.3,88.0,Cloudy,None,Pashupatinath,185
+2,1,1,23.6,0.5,51.0,Clear,None,Kalanki,104
+2,1,1,22.4,2.1,44.0,Drizzle,None,Koteshwor,157
+5,1,1,21.4,3.0,66.0,Rainy,None,New Road,183
+22,4,1,30.2,1.2,88.0,Cloudy,None,Durbar Marg,191
+20,5,1,29.4,0.2,84.0,Clear,None,Kalanki,173
+10,2,0,19.4,0.0,81.0,Foggy,Religious Event,Bhaktapur,182
+7,0,0,12.6,0.0,60.0,Clear,None,Baneshwor,191
+11,6,0,39.5,0.3,43.0,Cloudy,Religious Event,Pulchowk,183
+18,5,1,35.0,0.4,62.0,Cloudy,None,Thamel,230
+0,1,1,22.7,2.8,,Drizzle,None,Jawalakhel,110
+21,6,1,30.3,1.6,51.0,Cloudy,None,Pashupatinath,339
+2,3,0,20.9,2.0,57.0,Cloudy,None,Thamel,132
+8,6,1,22.7,0.3,76.0,Clear,None,New Road,231
+10,5,0,31.8,3.3,47.0,Rainy,None,Kalanki,177
+8,4,1,19.2,0.2,72.0,Cloudy,None,Baneshwor,212
+20,4,1,22.6,0.8,61.0,Cloudy,None,Durbar Marg,197
+1,5,1,19.7,1.7,87.0,Drizzle,None,New Road,195
+3,1,0,27.1,5.3,61.0,Drizzle,Public Festival,Pulchowk,200
+7,0,1,26.6,1.9,83.0,Cloudy,None,New Road,223
+9,3,1,21.2,0.1,87.0,Cloudy,Religious Event,Pulchowk,185
+23,1,1,28.1,1.0,49.0,Drizzle,Religious Event,Koteshwor,228
+3,3,0,26.5,0.4,71.0,Foggy,Religious Event,Pulchowk,140
+18,3,1,15.8,0.1,43.0,Foggy,Public Festival,Pulchowk,268
+0,4,0,23.5,0.5,67.0,Clear,None,New Road,78
+16,3,0,21.8,0.6,46.0,Drizzle,Religious Event,Baneshwor,235
+7,1,0,12.8,0.1,83.0,Foggy,None,Thamel,210
+22,1,0,28.4,2.2,60.0,Rainy,None,Pulchowk,150
+16,2,0,37.0,0.7,54.0,Cloudy,None,Pashupatinath,139
+18,1,0,16.4,0.1,45.0,Clear,None,Pulchowk,140
+8,4,1,36.4,2.7,43.0,Drizzle,Concert,Koteshwor,318
+7,4,0,17.1,0.8,79.0,Drizzle,Religious Event,Baneshwor,244
+4,6,0,21.8,0.5,88.0,Foggy,Religious Event,Kalanki,178
+11,4,1,19.9,1.3,53.0,Cloudy,None,Pashupatinath,184
+0,4,1,14.1,0.2,45.0,Foggy,None,Baneshwor,118
+8,5,1,22.3,0.2,78.0,Clear,None,New Road,222
+12,3,0,22.8,0.5,88.0,Clear,None,Jawalakhel,108
+17,2,0,25.1,0.1,63.0,Cloudy,Concert,Kalanki,207
+5,5,0,10.2,0.1,52.0,Clear,None,Pashupatinath,90
+9,1,1,24.0,1.3,46.0,Drizzle,New Year Parade,Pulchowk,273
+7,5,1,22.1,0.0,43.0,Foggy,Public Festival,Jawalakhel,300
+0,0,1,20.9,0.1,58.0,Foggy,Public Festival,Koteshwor,201
+1,1,0,21.2,0.8,70.0,Cloudy,New Year Parade,Pashupatinath,157
+8,1,0,37.2,0.7,67.0,Drizzle,New Year Parade,Bhaktapur,214
+7,4,1,23.2,0.0,89.0,Clear,None,Jawalakhel,164
+19,2,1,27.3,2.3,41.0,Drizzle,None,New Road,249
+23,6,0,16.6,0.2,84.0,Clear,None,Bhaktapur,161
+19,6,0,18.2,0.3,43.0,Clear,None,New Road,219
+12,4,0,24.2,0.4,61.0,Clear,Concert,Thamel,210
+7,1,1,26.3,0.5,87.0,Cloudy,None,Baneshwor,174
+0,2,1,34.8,1.1,60.0,Cloudy,None,Baneshwor,156
+11,6,0,24.3,3.3,48.0,Drizzle,None,Pashupatinath,186
+19,4,1,25.9,0.6,55.0,Drizzle,New Year Parade,Bhaktapur,259
+8,5,1,26.4,0.0,40.0,Clear,None,Bhaktapur,209
+7,5,1,30.6,1.7,57.0,,None,Durbar Marg,283
+4,6,1,23.8,0.0,48.0,Clear,None,Pashupatinath,107
+4,0,0,30.2,2.4,89.0,,None,Koteshwor,109
+23,6,0,19.5,0.3,64.0,Cloudy,Concert,Bhaktapur,170
+9,0,1,14.9,0.0,43.0,Cloudy,Public Festival,Pulchowk,219
+21,4,1,12.9,0.3,79.0,Cloudy,None,Pashupatinath,98
+10,6,1,19.2,1.6,53.0,Drizzle,None,Koteshwor,212
+5,2,0,26.6,7.6,45.0,Drizzle,None,Durbar Marg,147
+17,6,1,29.5,0.7,84.0,Cloudy,None,New Road,207
+16,6,0,20.0,2.4,45.0,Rainy,None,Thamel,232
+18,6,1,31.6,2.2,78.0,Drizzle,Religious Event,Pulchowk,301
+16,5,0,26.6,0.4,79.0,Cloudy,None,Durbar Marg,150
+14,4,0,23.4,0.4,81.0,Clear,None,Baneshwor,137
+1,0,1,24.7,0.3,78.0,Clear,Public Festival,Koteshwor,182
+1,5,0,23.2,0.1,58.0,Clear,Public Festival,Pulchowk,145
+22,0,0,24.2,0.1,86.0,Cloudy,None,Koteshwor,104
+19,2,1,20.9,0.7,70.0,Cloudy,New Year Parade,Pashupatinath,258
+3,1,0,25.1,0.2,64.0,Cloudy,Religious Event,Durbar Marg,129
+7,4,1,26.5,0.7,54.0,Drizzle,None,Pulchowk,195
+4,1,0,19.1,0.0,61.0,Clear,None,New Road,102
+21,6,1,24.6,0.6,,Drizzle,New Year Parade,Jawalakhel,234
+6,1,1,29.8,0.5,44.0,Cloudy,None,Thamel,193
+9,4,1,31.8,0.2,71.0,Clear,None,Thamel,187
+5,0,1,30.7,0.6,65.0,Cloudy,None,New Road,387
+14,3,1,25.2,0.2,55.0,Cloudy,None,Durbar Marg,182
+5,4,1,27.6,0.5,60.0,Clear,None,Pashupatinath,99
+15,3,1,29.5,0.1,69.0,Clear,Concert,Thamel,231
+13,0,1,24.0,0.8,79.0,Drizzle,None,Koteshwor,181
+4,0,1,29.8,1.1,87.0,Drizzle,None,Baneshwor,141
+2,2,1,20.1,0.1,49.0,Clear,None,New Road,151
+10,6,1,17.3,0.5,56.0,Cloudy,None,Bhaktapur,150
+20,3,0,26.8,0.5,63.0,Foggy,Concert,Thamel,223
+13,3,0,,0.0,49.0,Foggy,None,Jawalakhel,120
+0,5,1,19.8,1.0,52.0,Drizzle,None,Baneshwor,166
+7,5,0,13.2,0.8,78.0,Cloudy,None,Durbar Marg,170
+22,6,0,12.2,0.3,78.0,Foggy,None,Bhaktapur,152
+3,6,0,,0.5,47.0,Cloudy,New Year Parade,New Road,153
+17,1,1,29.6,0.9,54.0,Cloudy,Religious Event,Thamel,245
+3,6,0,25.7,1.2,77.0,Cloudy,None,Thamel,115
+12,2,1,16.0,0.6,66.0,Drizzle,None,Kalanki,150
+5,4,1,26.0,1.4,64.0,Cloudy,None,New Road,154
+16,2,1,24.4,0.5,77.0,Cloudy,Public Festival,Pulchowk,223
+23,0,1,18.9,0.6,87.0,Drizzle,None,Bhaktapur,154
+3,4,0,27.3,4.1,81.0,Rainy,None,Durbar Marg,183
+5,0,1,12.3,0.4,51.0,Clear,None,Koteshwor,94
+8,4,0,21.2,0.4,60.0,Cloudy,New Year Parade,Baneshwor,225
+15,6,1,29.6,0.1,45.0,Cloudy,None,Koteshwor,175
+19,2,0,16.7,0.4,79.0,Foggy,New Year Parade,Jawalakhel,227
+2,6,0,15.5,1.2,52.0,Cloudy,Concert,Pulchowk,149
+0,5,0,16.5,0.1,63.0,Clear,None,Durbar Marg,119
+23,1,1,25.2,0.9,62.0,Cloudy,None,Baneshwor,126
+0,2,0,32.9,2.1,42.0,Rainy,None,Jawalakhel,134
+7,4,0,37.7,0.4,52.0,Foggy,Public Festival,Koteshwor,244
+5,5,0,15.0,0.1,52.0,Cloudy,None,Kalanki,94
+5,6,1,29.7,1.9,85.0,Drizzle,Concert,Jawalakhel,213
+18,4,0,18.3,0.5,76.0,Cloudy,None,Bhaktapur,153
+12,5,0,15.1,0.4,89.0,Cloudy,None,Baneshwor,135
+16,2,0,27.7,0.7,83.0,Drizzle,None,Baneshwor,161
+7,3,1,12.2,0.1,63.0,Clear,Concert,Bhaktapur,258
+21,4,0,21.4,0.2,48.0,Clear,Concert,Baneshwor,174
+21,4,0,24.9,0.1,46.0,Clear,None,Koteshwor,139
+23,6,0,25.7,1.9,75.0,Cloudy,New Year Parade,Kalanki,182
+15,3,1,15.0,0.6,57.0,Drizzle,None,New Road,200
+18,1,0,13.2,0.2,53.0,Foggy,Concert,Baneshwor,238
+19,1,1,18.9,2.7,50.0,Drizzle,None,Jawalakhel,232
+22,0,1,23.5,0.1,51.0,Foggy,Concert,Jawalakhel,213
+22,2,1,20.9,0.8,46.0,Drizzle,New Year Parade,Bhaktapur,223
+22,3,1,21.5,2.4,,Drizzle,None,Bhaktapur,198
+19,6,1,22.6,0.8,40.0,Drizzle,None,Durbar Marg,258
+9,4,0,23.7,0.5,58.0,Cloudy,None,Pulchowk,30
+20,0,1,39.8,0.1,65.0,Clear,None,Koteshwor,192
+0,3,1,29.1,1.1,63.0,Drizzle,Public Festival,Kalanki,199
+18,2,0,26.5,0.1,82.0,Foggy,None,Pashupatinath,168
+0,4,0,27.1,1.0,40.0,Cloudy,Public Festival,Pulchowk,122
+17,2,1,18.0,1.9,49.0,Cloudy,None,Jawalakhel,200
+6,6,1,12.9,0.5,42.0,Cloudy,None,Pulchowk,162
+14,4,1,23.7,0.5,76.0,Cloudy,New Year Parade,Kalanki,183
+9,6,0,25.1,0.0,43.0,Cloudy,None,Koteshwor,174
+5,5,1,13.3,0.1,45.0,Cloudy,New Year Parade,Thamel,203
+5,3,0,26.5,2.3,,Rainy,None,Pulchowk,124
+17,4,0,12.0,0.2,73.0,,None,Jawalakhel,182
+8,2,0,24.2,0.4,74.0,Clear,None,Jawalakhel,167
+18,4,0,18.8,0.8,52.0,,None,Jawalakhel,154
